@@ -1,6 +1,6 @@
 # Learnings from Zernio insights (maintained by the daily agent; read at the start of every run)
 
-Last updated: 2026-11-28 (seed). Status: TOO EARLY. Almost every post has 0-6 views, so nothing below is a rule yet.
+Last updated: 2026-11-29. Status: TOO EARLY. Almost every post has 0-6 views, so nothing below is a rule yet.
 
 ## Confirmed (n >= 5 per side, gap >= 30%)
 - none yet
@@ -15,3 +15,4 @@ Last updated: 2026-11-28 (seed). Status: TOO EARLY. Almost every post has 0-6 vi
 
 ## Changes applied
 - none
+- 2026-11-29: refreshed from Zernio (Instagram, 60 days): all posts still 0-210 views, reach tracks account size, no per-video duration field in the summary view. Nothing applied; no experiment run (both videos used the standard formula: story = cut-paper, how-to = sketchnote).

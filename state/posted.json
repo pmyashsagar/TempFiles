@@ -17,7 +17,7 @@
    "post_id": "1470896674442200"
   }
  },
- "_last_run": "2026-11-28T01:56:20Z",
+ "_last_run": "2026-11-29T01:54:49Z",
  "december-journaling-prompts": {
   "status": "considered",
   "date": "2026-11-27"
@@ -118,6 +118,58 @@
   },
   "facebook": {
    "post_id": "1684846889697050"
+  }
+ },
+ "notion-for-journaling": {
+  "status": "considered",
+  "date": "2026-11-29"
+ },
+ "family-christmas-letter-template": {
+  "status": "considered",
+  "date": "2026-11-29"
+ },
+ "dorothy-wordsworth-journal": {
+  "status": "posted",
+  "date": "2026-11-29",
+  "branch": "v-20261129-dorothy-wordsworth-journal (not deleted: deletion refused)",
+  "style": "cut-paper + sketchnote",
+  "instagram": {
+   "via": "zernio",
+   "post_id": "6b0b8f38743e33115c90a115",
+   "cover": true
+  },
+  "youtube": {
+   "via": "zernio",
+   "post_id": "6b0b8f41743e33115c90a12d",
+   "video_id": "VYicJcUsy28",
+   "url": "https://www.youtube.com/watch?v=VYicJcUsy28",
+   "ai_label": true,
+   "cover": true
+  },
+  "facebook": {
+   "post_id": "2308528070057579"
+  }
+ },
+ "word-of-the-year-journal": {
+  "status": "posted",
+  "date": "2026-11-29",
+  "branch": "v-20261129-word-of-the-year-journal (not deleted: deletion refused)",
+  "style": "sketchnote",
+  "instagram": {
+   "via": "zernio",
+   "post_id": "6b0b91bf743e33115c90a6f3",
+   "cover": true
+  },
+  "youtube": {
+   "via": "zernio",
+   "post_id": "6b0b91c2215a1b72838c5222",
+   "video_id": "BK3vh7kmQNg",
+   "url": "https://www.youtube.com/watch?v=BK3vh7kmQNg",
+   "ai_label": true,
+   "cover": true
+  },
+  "facebook": {
+   "post_id": "1765014304569942"
   }
  }
 }
