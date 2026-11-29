@@ -55,6 +55,10 @@ window.__ready=(async()=>{
   document.getElementById('cv').getContext('2d').drawImage(im,0,${cy0},1080,${cropH},0,0,${cardW},${cardH});
   const h=document.getElementById('hook'),c=document.getElementById('card');
   c.style.top=(h.getBoundingClientRect().bottom+54)+'px';
+  // centre the tag+hook+card block between the safe-band top and the brand line when the picture is short
+  const br=document.querySelector('.brand').getBoundingClientRect().top, cb=c.getBoundingClientRect().bottom;
+  const shift=Math.max(0,Math.min(150,Math.round((br-40-cb)/2)));
+  if(shift){for(const e of [document.querySelector('.tag'),h,c]){if(e)e.style.top=(parseFloat(getComputedStyle(e).top)+shift)+'px';}}
   return true;})();
 </script></body>`;
 const browser = await chromium.launch();

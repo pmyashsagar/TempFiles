@@ -18,12 +18,20 @@ Use the caption, hashtags and metadata exactly as in meta.json.
 ## 2a. COVER IMAGE (every Reel / Short gets one; skip silently only if `meta.cover` is null)
 Public cover URL: `https://raw.githubusercontent.com/pmyashsagar/TempFiles/<branch>/cover.jpg` (check HTTP 200, JPEG, under 8 MB, like the video). Pass it on every route:
 - Zernio Instagram: use `posts_create_post` (not the simple `posts_create`) with `media_items=[{"type":"video","url":<video>,"instagramThumbnail":<cover>}]`.
+- YouTube custom thumbnails are only accepted on a PHONE-VERIFIED channel (youtube.com/verify). On an unverified channel the video still uploads but the thumbnail is silently skipped (Zernio then stops retrying thumbnails for 7 days). If `state/posted.json` shows YouTube posts without a visible thumbnail, say so in the notification as 'verify the YouTube channel'.
 - Zernio YouTube: in the same `posts_create_post` call, `media_items=[{"type":"video","url":<video>,"thumbnail":<cover>}]` (YouTube only shows a custom Shorts thumbnail on verified channels; harmless otherwise).
 - Windsor Instagram: `create_video_post` param `cover_url` = the cover URL.
 - Metricool YouTube: `info.videoThumbnailUrl` = the cover URL.
 - Zapier YouTube `upload_video`: `thumbnail` = the cover URL.
 - Facebook (Zapier `page_video`): no cover field; nothing to pass.
 If a cover URL is rejected, post again WITHOUT the cover only after the verify step shows the first attempt did not publish. Record `"cover": true|false` per platform in state/posted.json.
+
+## 2a-2. INSTAGRAM STORY (owner request 2026-11-29: stories were missing)
+After a reel is CONFIRMED live on Instagram, post its cover as a Story on the same account so followers see the new reel in the Stories tray. The Story is the 1080x1920 `cover.jpg` (image story; stories take no caption and no link sticker through the API).
+- Order (same as the reel): 1) Zernio `posts_create_post` with `platforms=[{"platform":"instagram","accountId":"6b0980a733e982d064533e8b","platformSpecificData":{"contentType":"story"}}]`, `media_items=[{"type":"image","url":<cover url>}]`, `publish_now=true`; 2) Windsor `execute_action` connector=instagram, account=17841477130761070, action=`create_story`, params `{image_url: <cover url>}`.
+- One Story per reel, never two: before posting, check state for `ig_story` on that slug; after any timeout, check Zernio analytics/`posts_list` (Stories appear as `mediaProductType: STORY`) before using the other service.
+- A Story failure NEVER fails the run: record `"ig_story": "posted"|"failed"` in state/posted.json and mention it in the push notification. Stories disappear after 24 h, so there is nothing to clean up.
+- If `meta.cover` is null, skip the Story.
 
 ## 2b. PLATFORM ORDER (owner-decided 2026-11-28) and fallbacks
 Try in this order. Move to the next ONLY after the verify step in 3a shows the previous one did not publish, or it failed definitively.
