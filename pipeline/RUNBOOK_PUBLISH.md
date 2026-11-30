@@ -34,7 +34,7 @@ After a reel is CONFIRMED live on Instagram, post its cover as a Story on the sa
 - If `meta.cover` is null, skip the Story.
 
 ## 2a-3. INSTAGRAM CAROUSEL (added 2026-11-30)
-If a staged branch has `meta.carousel` (not null), post it AFTER both reels and their Stories are done, and at least 10 minutes after the last Instagram post.
+Every staged branch has its own `meta.carousel` (null only if it failed QA twice). Post the carousels AFTER both reels and their Stories are done: carousel 1, then carousel 2, each at least 10 minutes after the previous Instagram post.
 - Public slide URLs: `https://raw.githubusercontent.com/pmyashsagar/TempFiles/<branch>/slides/NN.jpg` (check HTTP 200 for each).
 - Order: 1) Zernio `posts_create_post` with `platforms=[{"platform":"instagram","accountId":"6b0980a733e982d064533e8b"}]`, `media_items=[{"type":"image","url":<slide1>}, ...]` in order, `content`=meta.carousel.caption, `publish_now=true`, `idempotency_key`="carousel-<date>-<slug>"; 2) Windsor `execute_action` connector=instagram, account=17841477130761070, action=`create_carousel_post` (read its schema with list_actions first).
 - Same safety rules as reels: a timeout is UNKNOWN, check `posts_get`/analytics (or Windsor get_data) before using the other service; never post two carousels for one slug; record `"ig_carousel": {"via": ..., "post_id": ..., "permalink": ...}` or `"failed"` in state/posted.json. A carousel failure NEVER fails the run; mention it in the push notification.
