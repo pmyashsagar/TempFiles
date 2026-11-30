@@ -37,7 +37,7 @@ After a reel is CONFIRMED live on Instagram, post its cover as a Story on the sa
 Try in this order. Move to the next ONLY after the verify step in 3a shows the previous one did not publish, or it failed definitively.
 - Instagram: 1) Zernio  2) Windsor.
 - YouTube:   1) Zernio  2) Zapier `upload_video`  3) Metricool (LAST: its monthly credits are exhausted; it returned "account limit" errors on 2026-11-28).
-- Facebook:  Zapier only (unchanged).
+- Facebook:  Zapier `page_video` ONLY. Do NOT use Zernio for Facebook (owner decision 2026-11-30: the free Zernio plan covers just the Instagram and YouTube accounts). Windsor has only Instagram connected (no facebook_organic, so no `create_reel`), and Zapier's Facebook Pages app has no Reel action; so Facebook gets the normal page video. Keep videos <= 90 s and 9:16 so Facebook can treat them as short vertical video.
 Zernio connector (tools `mcp__Zernio__*`; load schemas with ToolSearch `select:mcp__Zernio__posts_create,mcp__Zernio__posts_list,mcp__Zernio__posts_get,mcp__Zernio__accounts_list`):
 - Instagram account id `6b0980a733e982d064533e8b` (@itsmynotebookdotcom; this is the SAME Instagram account Windsor posts to: the media ids match), YouTube account id `6b098156cc1f25f7624e53b8` (channel "itsmynotebook"; same channel the earlier Metricool uploads went to).
 - Instagram: `posts_create` platform=instagram, account_id as above, `publish_now=true`, `media_urls`=the public raw.githubusercontent.com video URL, `content`=meta.instagram_caption.
@@ -46,6 +46,13 @@ Zernio connector (tools `mcp__Zernio__*`; load schemas with ToolSearch `select:m
 - Verify with `posts_get` / `posts_list` (status published/scheduled/failed) for the same caption/title; never create a duplicate. Record `"via"` and the post id in state/posted.json.
 - If the Zernio tools are not available in the session (connector not attached to the routine), skip to the next option and say so in the notification.
 - Windsor timeouts (observed repeatedly): a timeout is NOT a failure. Check Zernio `posts_list`/analytics and Windsor get_data (3 checks over ~5 minutes) before using another service; if a duplicate may have been created, record it in state ("possible_duplicate") and mention it in the notification.
+
+## 2c. METADATA RULES (effective 2026-12-01; use them when writing the post from meta.json, do not pad with extra hashtags)
+- Instagram: caption = meta.instagram_caption. Keyword-first line 1, one ask (save/share), link line, then 3-5 specific hashtags only (never 12-15). Cover as before.
+- YouTube: title starts with the search phrase and ends with #Shorts; description line 1 = one sentence with the keywords, line 2 = the blog link, then at most 3 hashtags (YouTube shows the first 3); 4-6 tags; AI label still mandatory; thumbnail = cover.jpg (channel is phone-verified since 2026-11-30, so thumbnails now apply; if a thumbnail is missing after upload, call Zernio `posts_update_post_metadata` platform=youtube thumbnail_url=<cover url>).
+- Facebook: title = meta.facebook_title (plain hook), description = hook + 2-3 short lines + link + 3 hashtags max.
+- Record `"experiment": "duration=short|standard"` and the video length in state/posted.json per slug so insights can be joined to it.
+- Best time: once per run call Zernio `analytics_get_best_time_to_post` (instagram and youtube) and write the answer into LEARNINGS.md under Watching. Do not delay posting because of it yet.
 
 ## 3. Verify, then delete
 

@@ -1,6 +1,6 @@
 # Learnings from Zernio insights (maintained by the daily agent; read at the start of every run)
 
-Last updated: 2026-11-29. Status: TOO EARLY. Almost every post has 0-6 views, so nothing below is a rule yet.
+Last updated: 2026-11-30. Status: TOO EARLY. Almost every post has 0-6 views, so nothing below is a rule yet.
 
 ## Confirmed (n >= 5 per side, gap >= 30%)
 - none yet
@@ -11,9 +11,11 @@ Last updated: 2026-11-29. Status: TOO EARLY. Almost every post has 0-6 views, so
 - All data so far is from day one of the series; reach is limited by account size, not by the videos.
 
 ## Experiments in flight
-- none
+- STARTS 2026-12-01: duration. Video 1 = SHORT 35-45 s, video 2 = STANDARD 60-80 s (meta.json `experiment`). Baseline to beat (old format, 90-120 s): ~100 reach per reel, skip rate ~62%, avg watch ~5.6 s on a 98 s reel, so watch_ratio ~6%.
 
 ## Changes applied
 - none
 - 2026-11-29: refreshed from Zernio (Instagram, 60 days): all posts still 0-210 views, reach tracks account size, no per-video duration field in the summary view. Nothing applied; no experiment run (both videos used the standard formula: story = cut-paper, how-to = sketchnote).
 - 2026-11-30: refreshed from Zernio (Instagram, since 2026-10-01): still 0-210 views per post, reach tracks account size (e.g. word-of-the-year reel: 99 reach, skip rate 61.9%, avg watch 5.6 s of 98 s). Below the n>=5 / 30% gap bar, so nothing applied and no experiment run. Both videos used the standard formula (story = cut-paper + sketchnote, how-to = sketchnote).
+- 2026-11-30 (owner request, applies from 2026-12-01 runs): retention package. (1) videos shortened (see experiment); (2) payoff-first hook, first spoken sentence <= 12 words at t<0.4 s; (3) beat every 3-4 s; (4) captions 66 px, speed 1.0, tighter gaps; (5) one save/share CTA; (6) Instagram hashtags 3-5 instead of 12-15, keyword-first caption; (7) YouTube title = search phrase, max 3 hashtags; (8) Facebook stays Zapier page_video (no Zernio, no Reel route available). Read the effect first from: watch_ratio, reelsSkipRate, reach per post vs the baseline above, grouped by duration bucket.
+- 2026-11-30: YouTube channel verified by owner; thumbnails set via posts_update_post_metadata on the 4 Shorts from 11-29/11-30.

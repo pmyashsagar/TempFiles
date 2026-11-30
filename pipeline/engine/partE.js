@@ -4,7 +4,7 @@ let TILE = null, TLJ = null, CUEL = [];
 function makeGrain() { const g = document.createElement('canvas'); g.width = g.height = 512; const x = g.getContext('2d'); SEED = 9; for (let i = 0; i < 2600; i++) { x.fillStyle = `rgba(90,80,60,${rr(0.02, 0.06)})`; x.fillRect(rr(0, 512), rr(0, 512), rr(0.8, 2.4), rr(0.8, 2.4)); } TILE = ctx.createPattern(g, 'repeat'); }
 function subtitles(t, dark) {
   const c = CUEL.find(c => t >= c.t0 && t < c.t1); if (!c || c.id === 'l01') return;   // the opening question is already on screen in big letters
-  const a = clamp(Math.min((t - c.t0) / 0.2, (c.t1 - t) / 0.2)), rise = (1 - eo(clamp((t - c.t0) / 0.3))) * 8, L = c.text.split('\n'), size = 60, lh = 66;
+  const a = clamp(Math.min((t - c.t0) / 0.2, (c.t1 - t) / 0.2)), rise = (1 - eo(clamp((t - c.t0) / 0.3))) * 8, L = c.text.split('\n'), size = 66, lh = 72;
   ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.font = `600 ${size}px CV`; const cw = Math.max(...L.map(l => ctx.measureText(l).width)) + 90, ch = L.length * lh + 40, x0 = W / 2 - cw / 2, y0 = H - 250 - ch + rise;
   ctx.globalAlpha = a; ctx.shadowColor = 'rgba(0,0,0,.35)'; ctx.shadowBlur = 16; ctx.shadowOffsetY = 6; ctx.fillStyle = '#fffaf0'; ctx.fill(pathOf(rrect(x0, y0, cw, ch, 12))); ctx.shadowColor = 'transparent';
   ctx.save(); ctx.translate(x0 + 34, y0 + 4); ctx.rotate(-0.16); ctx.globalCompositeOperation = 'multiply'; ctx.fillStyle = rgba(PL.acc, 0.6); ctx.fillRect(-38, -12, 76, 24); ctx.restore();
