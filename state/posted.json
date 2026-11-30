@@ -17,7 +17,7 @@
    "post_id": "1470896674442200"
   }
  },
- "_last_run": "2026-11-29T01:54:49Z",
+ "_last_run": "2026-11-30T01:55:09Z",
  "december-journaling-prompts": {
   "status": "considered",
   "date": "2026-11-27"
@@ -171,5 +171,44 @@
   "facebook": {
    "post_id": "1765014304569942"
   }
+ },
+ "what-is-a-gratitude-journal": {
+  "status": "considered",
+  "date": "2026-11-30"
+ },
+ "new-year-journal-prompts": {
+  "status": "considered",
+  "date": "2026-11-30"
+ },
+ "commonplace-book": {
+  "status": "posted",
+  "date": "2026-11-30",
+  "branch": "v-20261130-commonplace-book",
+  "style": "cut-paper + sketchnote",
+  "instagram": {
+   "via": "zernio",
+   "post_id": "6b0ce1ae4ec3d267f2a6e6fe",
+   "media_id": "18154632724549414",
+   "permalink": "https://www.instagram.com/reel/DgWWcqrqE4D/",
+   "cover": true
+  },
+  "ig_story": "posted (zernio 6b0ce201ce560af5787a6872, processing at record time)",
+  "youtube": {
+   "via": "zernio",
+   "post_id": "6b0ce1b534ee5b0a777bc7db",
+   "video_id": "IBn7JjMRtsY",
+   "url": "https://www.youtube.com/watch?v=IBn7JjMRtsY",
+   "ai_label": true,
+   "cover": true
+  },
+  "facebook": {
+   "post_id": "1159061296771338"
+  }
+ },
+ "how-to-start-a-journal": {
+  "status": "staged",
+  "date": "2026-11-30",
+  "branch": "v-20261130-how-to-start-a-journal",
+  "style": "sketchnote"
  }
 }
