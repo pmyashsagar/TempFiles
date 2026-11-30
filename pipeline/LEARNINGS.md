@@ -16,3 +16,4 @@ Last updated: 2026-11-29. Status: TOO EARLY. Almost every post has 0-6 views, so
 ## Changes applied
 - none
 - 2026-11-29: refreshed from Zernio (Instagram, 60 days): all posts still 0-210 views, reach tracks account size, no per-video duration field in the summary view. Nothing applied; no experiment run (both videos used the standard formula: story = cut-paper, how-to = sketchnote).
+- 2026-11-30: refreshed from Zernio (Instagram, since 2026-10-01): still 0-210 views per post, reach tracks account size (e.g. word-of-the-year reel: 99 reach, skip rate 61.9%, avg watch 5.6 s of 98 s). Below the n>=5 / 30% gap bar, so nothing applied and no experiment run. Both videos used the standard formula (story = cut-paper + sketchnote, how-to = sketchnote).

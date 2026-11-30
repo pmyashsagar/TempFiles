@@ -183,7 +183,7 @@
  "commonplace-book": {
   "status": "posted",
   "date": "2026-11-30",
-  "branch": "v-20261130-commonplace-book",
+  "branch": "v-20261130-commonplace-book (not deleted: deletion refused)",
   "style": "cut-paper + sketchnote",
   "instagram": {
    "via": "zernio",
@@ -192,7 +192,7 @@
    "permalink": "https://www.instagram.com/reel/DgWWcqrqE4D/",
    "cover": true
   },
-  "ig_story": "posted (zernio 6b0ce201ce560af5787a6872, processing at record time)",
+  "ig_story": "posted",
   "youtube": {
    "via": "zernio",
    "post_id": "6b0ce1b534ee5b0a777bc7db",
@@ -206,9 +206,28 @@
   }
  },
  "how-to-start-a-journal": {
-  "status": "staged",
+  "status": "posted",
   "date": "2026-11-30",
-  "branch": "v-20261130-how-to-start-a-journal",
-  "style": "sketchnote"
+  "branch": "v-20261130-how-to-start-a-journal (not deleted: deletion refused)",
+  "style": "sketchnote",
+  "instagram": {
+   "via": "zernio",
+   "post_id": "6b0ce424690be05f10eb62a5",
+   "media_id": "18157919755523294",
+   "permalink": "https://www.instagram.com/reel/DgWXplgtEhz/",
+   "cover": true
+  },
+  "ig_story": "posted (zernio 6b0ce47cf742d4255aa47ca6)",
+  "youtube": {
+   "via": "zernio",
+   "post_id": "6b0ce427f742d4255aa47ac9",
+   "video_id": "q6reBlAM97w",
+   "url": "https://www.youtube.com/watch?v=q6reBlAM97w",
+   "ai_label": true,
+   "cover": true
+  },
+  "facebook": {
+   "post_id": "1512161920812044"
+  }
  }
 }
