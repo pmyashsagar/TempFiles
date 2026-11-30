@@ -33,6 +33,13 @@ After a reel is CONFIRMED live on Instagram, post its cover as a Story on the sa
 - A Story failure NEVER fails the run: record `"ig_story": "posted"|"failed"` in state/posted.json and mention it in the push notification. Stories disappear after 24 h, so there is nothing to clean up.
 - If `meta.cover` is null, skip the Story.
 
+## 2a-3. INSTAGRAM CAROUSEL (added 2026-11-30)
+If a staged branch has `meta.carousel` (not null), post it AFTER both reels and their Stories are done, and at least 10 minutes after the last Instagram post.
+- Public slide URLs: `https://raw.githubusercontent.com/pmyashsagar/TempFiles/<branch>/slides/NN.jpg` (check HTTP 200 for each).
+- Order: 1) Zernio `posts_create_post` with `platforms=[{"platform":"instagram","accountId":"6b0980a733e982d064533e8b"}]`, `media_items=[{"type":"image","url":<slide1>}, ...]` in order, `content`=meta.carousel.caption, `publish_now=true`, `idempotency_key`="carousel-<date>-<slug>"; 2) Windsor `execute_action` connector=instagram, account=17841477130761070, action=`create_carousel_post` (read its schema with list_actions first).
+- Same safety rules as reels: a timeout is UNKNOWN, check `posts_get`/analytics (or Windsor get_data) before using the other service; never post two carousels for one slug; record `"ig_carousel": {"via": ..., "post_id": ..., "permalink": ...}` or `"failed"` in state/posted.json. A carousel failure NEVER fails the run; mention it in the push notification.
+- The branch is deleted only after the reel, Story and carousel are all handled.
+
 ## 2b. PLATFORM ORDER (owner-decided 2026-11-28) and fallbacks
 Try in this order. Move to the next ONLY after the verify step in 3a shows the previous one did not publish, or it failed definitively.
 - Instagram: 1) Zernio  2) Windsor.
