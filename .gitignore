@@ -1,0 +1,8 @@
+
+# local build artifacts (routine environment)
+lib/.venv/
+lib/node_modules/
+lib/core/audio/instruments/
+lib/core/audio/__pycache__/
+lib/core/tts/kokoro-v1.0.onnx
+lib/core/tts/voices-v1.0.bin
