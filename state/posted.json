@@ -241,15 +241,16 @@
  "lewis-and-clark-journals": {
   "status": "posted",
   "date": "2026-12-01",
-  "branch": "v-20261201-lewis-and-clark-journals",
+  "branch": "v-20261201-lewis-and-clark-journals (not deleted: deletion refused)",
   "style": "cut-paper + sketchnote",
   "experiment": "duration=short",
   "duration_s": 40.3,
   "instagram": {
    "via": "zernio",
    "post_id": "6b0e229441936f0eaafd1c6c",
-   "cover": true,
-   "status": "publishing at 01:28Z, verify"
+   "media_id": "17917286070284595",
+   "permalink": "https://www.instagram.com/reel/DgYzIg6vWCz/",
+   "cover": true
   },
   "youtube": {
    "via": "zernio",
@@ -261,14 +262,40 @@
   },
   "facebook": {
    "post_id": "1076398112080659"
+  },
+  "ig_story": "posted (zernio 6b0e22c7e4575c0d33056874)",
+  "ig_carousel": {
+   "via": "zernio",
+   "post_id": "6b0e291558c567bd16ace016"
   }
  },
  "5-minute-journal-prompts": {
-  "status": "staged",
+  "status": "posted",
   "date": "2026-12-01",
-  "branch": "v-20261201-5-minute-journal-prompts",
+  "branch": "v-20261201-5-minute-journal-prompts (not deleted: deletion refused)",
   "style": "sketchnote",
   "experiment": "duration=standard",
-  "duration_s": 66.0
+  "duration_s": 66.0,
+  "instagram": {
+   "via": "zernio",
+   "post_id": "6b0e24ffa8c296d9757a4216",
+   "cover": true
+  },
+  "ig_story": "posted (zernio 6b0e26aac06745e2cdf77989)",
+  "ig_carousel": {
+   "via": "zernio",
+   "post_id": "6b0e2b94d1760e4b795be7d2"
+  },
+  "youtube": {
+   "via": "zernio",
+   "post_id": "6b0e2502a8c296d9757a4228",
+   "video_id": "iat0tqXBXo4",
+   "url": "https://www.youtube.com/watch?v=iat0tqXBXo4",
+   "ai_label": true,
+   "cover": true
+  },
+  "facebook": {
+   "post_id": "2204162270139111"
+  }
  }
 }
