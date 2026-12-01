@@ -17,7 +17,7 @@
    "post_id": "1470896674442200"
   }
  },
- "_last_run": "2026-11-30T01:55:09Z",
+ "_last_run": "2026-12-01T00:55:23Z",
  "december-journaling-prompts": {
   "status": "considered",
   "date": "2026-11-27"
@@ -229,5 +229,46 @@
   "facebook": {
    "post_id": "1512161920812044"
   }
+ },
+ "evernote-for-journaling": {
+  "status": "considered",
+  "date": "2026-12-01"
+ },
+ "reading-journal-template": {
+  "status": "considered",
+  "date": "2026-12-01"
+ },
+ "lewis-and-clark-journals": {
+  "status": "posted",
+  "date": "2026-12-01",
+  "branch": "v-20261201-lewis-and-clark-journals",
+  "style": "cut-paper + sketchnote",
+  "experiment": "duration=short",
+  "duration_s": 40.3,
+  "instagram": {
+   "via": "zernio",
+   "post_id": "6b0e229441936f0eaafd1c6c",
+   "cover": true,
+   "status": "publishing at 01:28Z, verify"
+  },
+  "youtube": {
+   "via": "zernio",
+   "post_id": "6b0e229be4575c0d330567f3",
+   "video_id": "iDyhzAABXWk",
+   "url": "https://www.youtube.com/watch?v=iDyhzAABXWk",
+   "ai_label": true,
+   "cover": true
+  },
+  "facebook": {
+   "post_id": "1076398112080659"
+  }
+ },
+ "5-minute-journal-prompts": {
+  "status": "staged",
+  "date": "2026-12-01",
+  "branch": "v-20261201-5-minute-journal-prompts",
+  "style": "sketchnote",
+  "experiment": "duration=standard",
+  "duration_s": 66.0
  }
 }

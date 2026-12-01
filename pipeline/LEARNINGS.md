@@ -1,6 +1,6 @@
 # Learnings from Zernio insights (maintained by the daily agent; read at the start of every run)
 
-Last updated: 2026-11-30. Status: TOO EARLY. Almost every post has 0-6 views, so nothing below is a rule yet.
+Last updated: 2026-12-01. Status: TOO EARLY. Almost every post has 0-6 views, so nothing below is a rule yet.
 
 ## Confirmed (n >= 5 per side, gap >= 30%)
 - none yet
@@ -20,3 +20,6 @@ Last updated: 2026-11-30. Status: TOO EARLY. Almost every post has 0-6 views, so
 - 2026-11-30 (owner request, applies from 2026-12-01 runs): retention package. (1) videos shortened (see experiment); (2) payoff-first hook, first spoken sentence <= 12 words at t<0.4 s; (3) beat every 3-4 s; (4) captions 66 px, speed 1.0, tighter gaps; (5) one save/share CTA; (6) Instagram hashtags 3-5 instead of 12-15, keyword-first caption; (7) YouTube title = search phrase, max 3 hashtags; (8) Facebook stays Zapier page_video (no Zernio, no Reel route available). Read the effect first from: watch_ratio, reelsSkipRate, reach per post vs the baseline above, grouped by duration bucket.
 - 2026-11-30: YouTube channel verified by owner; thumbnails set via posts_update_post_metadata on the 4 Shorts from 11-29/11-30.
 - 2026-11-30 (owner request, from 2026-12-01 runs): an Instagram carousel for EVERY new video, i.e. 2 per day (RUNBOOK_CREATE 6b / RUNBOOK_PUBLISH 2a-3). Track it as its own bucket in insights (saves, shares, reach per carousel vs per reel); no conclusions before n >= 5 carousels.
+- 2026-12-01: refreshed from Zernio (YouTube, 24 posts, 0-158 views, no per-post retention fields; Instagram retention data not re-pulled in detail). Still below n>=5 / 30% bar: nothing applied. Length experiment started today: video 1 = SHORT (40.3 s, Lewis and Clark), video 2 = STANDARD (66 s, 5-minute prompts). Both used hook-first scripts, 66 px captions, speed 1.0.
+- Watching (YouTube Shorts, by length): <=60 s posts avg ~14 views (n=10), >=99 s posts avg ~10 views (n=8); gap not reliable, driven by outliers (158-view diarists post, 63 s).
+- Best time (Zernio, Instagram, 2026-12-01): top slot Thursday 17 UTC (n=1), early-morning UTC slots all ~1; far too few posts to act on.
