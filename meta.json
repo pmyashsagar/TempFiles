@@ -1,0 +1,40 @@
+{
+ "slug": "5-minute-journal-prompts",
+ "source_url": "https://itsmynotebook.com/blog/5-minute-journal-prompts",
+ "order": 2,
+ "cover": "cover.jpg",
+ "instagram_caption": "5 minute journal prompts: a morning page and a night page ☕🌙\n\nMorning (about 2 min): what you're looking forward to, one thing that would make today good, a word for today.\nNight (about 3 min): three good moments, something you noticed, one line for tomorrow.\n\nSave this for tonight.\n\nFull prompts and a copy-paste template: https://itsmynotebook.com/blog/5-minute-journal-prompts\n\n#5minutejournal #journalprompts #journaling #morningroutine #itsmynotebook",
+ "facebook_title": "5 minute journal prompts: a morning page and a night page",
+ "facebook_description": "A 5 minute journal is a two-part habit: about two minutes in the morning and about three at night. Three morning prompts, three night prompts, and a template to copy.\n\nRead the full post: https://itsmynotebook.com/blog/5-minute-journal-prompts\n\n#journalprompts #journaling #itsmynotebook",
+ "youtube": {
+  "title": "5 minute journal prompts: morning and night #Shorts",
+  "description": "5 minute journal prompts: a short morning page and a short night page you can finish in five minutes.\nhttps://itsmynotebook.com/blog/5-minute-journal-prompts\n\n#journalprompts #journaling #Shorts",
+  "tags": [
+   "5 minute journal prompts",
+   "journal prompts",
+   "morning journal",
+   "night journal",
+   "journaling for beginners"
+  ],
+  "category": "EDUCATION",
+  "ai_generated": true
+ },
+ "carousel": {
+  "slides": [
+   "slides/01.jpg",
+   "slides/02.jpg",
+   "slides/03.jpg",
+   "slides/04.jpg",
+   "slides/05.jpg",
+   "slides/06.jpg",
+   "slides/07.jpg"
+  ],
+  "caption": "5 minute journal prompts, morning and night ☕🌙\n\nSwipe for the six prompts, how to tie each page to a habit, and what to do when you miss a day.\n\nSave this for tonight.\n\nFull post and template: https://itsmynotebook.com/blog/5-minute-journal-prompts\n\n#5minutejournal #journalprompts #journaling #itsmynotebook"
+ },
+ "experiment": "duration=standard",
+ "duration_s": 66.0,
+ "qa": {
+  "passed": true,
+  "notes": "66.0 s, 1080x1920, -14.1 LUFS, no black frames outside transitions, stills checked; one overlap found and fixed before re-render; compressed 6.5 MB ssim 0.993"
+ }
+}
