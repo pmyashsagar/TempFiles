@@ -259,9 +259,9 @@
   "date": "2026-12-02"
  },
  "one-line-a-day-journal": {
-  "status": "attempted",
+  "status": "posted",
   "date": "2026-12-02",
-  "branch": "v-20261202-one-line-a-day-journal",
+  "branch": "v-20261202-one-line-a-day-journal (not deleted: deletion refused)",
   "style": "sketchnote",
   "experiment": "duration=short",
   "duration_s": 43.8,
@@ -285,14 +285,45 @@
   },
   "facebook": {
    "post_id": "1455316012878987"
+  },
+  "ig_carousel": {
+   "via": "zernio",
+   "post_id": "6b0f78fccf29c84d5a322cf5",
+   "status": "published"
   }
  },
  "van-gogh-letters-to-theo": {
-  "status": "staged",
+  "status": "posted",
   "date": "2026-12-02",
-  "branch": "v-20261202-van-gogh-letters-to-theo",
+  "branch": "v-20261202-van-gogh-letters-to-theo (not deleted: deletion refused)",
   "style": "cut-paper + sketchnote",
   "experiment": "duration=standard",
-  "duration_s": 68.6
+  "duration_s": 68.6,
+  "instagram": {
+   "via": "zernio",
+   "post_id": "6b0f76820623a30b839e7a5f",
+   "cover": true,
+   "status": "published"
+  },
+  "ig_story": {
+   "via": "zernio",
+   "post_id": "6b0f77349fcdd167e0ad2131"
+  },
+  "youtube": {
+   "via": "zernio",
+   "post_id": "6b0f7685e267423f58dae7bc",
+   "video_id": "iPO0-JTbCQg",
+   "url": "https://www.youtube.com/watch?v=iPO0-JTbCQg",
+   "ai_label": true,
+   "cover": true
+  },
+  "facebook": {
+   "post_id": "1300181878973477"
+  },
+  "ig_carousel": {
+   "via": "zernio",
+   "post_id": "6b0f7b84a61fec5e2eab2136",
+   "status": "published"
+  }
  }
 }
