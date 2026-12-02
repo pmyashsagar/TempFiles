@@ -1,0 +1,40 @@
+{
+ "slug": "one-line-a-day-journal",
+ "source_url": "https://itsmynotebook.com/blog/one-line-a-day-journal",
+ "order": 1,
+ "cover": "cover.jpg",
+ "instagram_caption": "One line a day journal: how to start before January 📓\n\nOne sentence a night is enough. Pick a shape: the moment, the small win, a sentence you heard, a tiny gratitude or a look ahead. Write it while the kettle boils, then stop.\n\nSave this for tonight.\n\nFull guide: https://itsmynotebook.com/blog/one-line-a-day-journal\n\n#onelineaday #journaling #journalingideas #habit #itsmynotebook",
+ "facebook_title": "One sentence a night is enough to build a journaling habit",
+ "facebook_description": "A one line a day journal asks for one sentence about your day. Five kinds of line to borrow, a 7-day starter and a gentle way to begin before January.\n\nRead the full guide: https://itsmynotebook.com/blog/one-line-a-day-journal\n\n#journaling #onelineaday #itsmynotebook",
+ "youtube": {
+  "title": "One line a day journal: how to start #Shorts",
+  "description": "One line a day journal: five kinds of line to write, and a gentle way to start tonight.\nhttps://itsmynotebook.com/blog/one-line-a-day-journal\n\n#journaling #onelineaday #Shorts",
+  "tags": [
+   "one line a day journal",
+   "how to start a journal",
+   "journaling habit",
+   "five year journal",
+   "journaling for beginners"
+  ],
+  "category": "EDUCATION",
+  "ai_generated": true
+ },
+ "carousel": {
+  "slides": [
+   "slides/01.jpg",
+   "slides/02.jpg",
+   "slides/03.jpg",
+   "slides/04.jpg",
+   "slides/05.jpg",
+   "slides/06.jpg",
+   "slides/07.jpg"
+  ],
+  "caption": "One line a day journal: the swipe version 📓\n\nFive kinds of line, a 7-day starter and how to make the habit stick, all from one sentence a night.\n\nSave this for tonight.\n\nFull guide: https://itsmynotebook.com/blog/one-line-a-day-journal\n\n#onelineaday #journaling #journalingtips #itsmynotebook"
+ },
+ "experiment": "duration=short",
+ "duration_s": 43.8,
+ "qa": {
+  "passed": true,
+  "notes": "43.8 s, 1080x1920, -14.1 LUFS, stills every 3 s checked, no overlaps/cropped text, transitions only; compressed 5.1 MB ssim 0.990"
+ }
+}
