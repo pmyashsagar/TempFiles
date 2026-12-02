@@ -17,7 +17,7 @@
    "post_id": "1470896674442200"
   }
  },
- "_last_run": "2026-11-30T01:55:09Z",
+ "_last_run": "2026-12-02T00:55:12Z",
  "december-journaling-prompts": {
   "status": "considered",
   "date": "2026-11-27"
@@ -229,5 +229,70 @@
   "facebook": {
    "post_id": "1512161920812044"
   }
+ },
+ "lewis-and-clark-journals": {
+  "status": "posted",
+  "date": "2026-12-01",
+  "branch": "v-20261201-lewis-and-clark-journals",
+  "note": "posted by the 2026-12-01 run (live on Instagram per Zernio analytics); that run did not update state, recorded 2026-12-02. Branch deletion not attempted."
+ },
+ "5-minute-journal-prompts": {
+  "status": "posted",
+  "date": "2026-12-01",
+  "branch": "v-20261201-5-minute-journal-prompts",
+  "note": "posted by the 2026-12-01 run (live on Instagram per Zernio analytics); that run did not update state, recorded 2026-12-02."
+ },
+ "evernote-for-journaling": {
+  "status": "considered",
+  "date": "2026-12-02"
+ },
+ "reading-journal-template": {
+  "status": "considered",
+  "date": "2026-12-02"
+ },
+ "gratitude-journal-app": {
+  "status": "considered",
+  "date": "2026-12-02"
+ },
+ "analog-hobbies-for-winter": {
+  "status": "considered",
+  "date": "2026-12-02"
+ },
+ "one-line-a-day-journal": {
+  "status": "attempted",
+  "date": "2026-12-02",
+  "branch": "v-20261202-one-line-a-day-journal",
+  "style": "sketchnote",
+  "experiment": "duration=short",
+  "duration_s": 43.8,
+  "instagram": {
+   "via": "zernio",
+   "post_id": "6b0f7405e361b923498e757c",
+   "cover": true,
+   "status": "published"
+  },
+  "ig_story": {
+   "via": "zernio",
+   "post_id": "6b0f7488ab831c74f241a33c"
+  },
+  "youtube": {
+   "via": "zernio",
+   "post_id": "6b0f740bf85a963f74caa216",
+   "video_id": "94twey75XoA",
+   "url": "https://www.youtube.com/watch?v=94twey75XoA",
+   "ai_label": true,
+   "cover": true
+  },
+  "facebook": {
+   "post_id": "1455316012878987"
+  }
+ },
+ "van-gogh-letters-to-theo": {
+  "status": "staged",
+  "date": "2026-12-02",
+  "branch": "v-20261202-van-gogh-letters-to-theo",
+  "style": "cut-paper + sketchnote",
+  "experiment": "duration=standard",
+  "duration_s": 68.6
  }
 }
