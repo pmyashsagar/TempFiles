@@ -1,0 +1,6 @@
+lib/.venv/
+lib/node_modules/
+lib/core/audio/__pycache__/
+lib/core/audio/instruments/
+lib/core/tts/kokoro-v1.0.onnx
+lib/core/tts/voices-v1.0.bin
