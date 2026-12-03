@@ -335,19 +335,57 @@
   "date": "2026-12-03"
  },
  "benjamin-franklin-13-virtues": {
-  "status": "staged",
+  "status": "posted",
   "date": "2026-12-03",
-  "branch": "v-20261203-benjamin-franklin-13-virtues",
+  "branch": "v-20261203-benjamin-franklin-13-virtues (not deleted: deletion refused)",
   "experiment": "duration=short",
   "duration_s": 36.4,
-  "style": "sketchnote"
+  "style": "sketchnote",
+  "instagram": {
+   "post_id": "6b10c52f2961a98658243424",
+   "via": "zernio",
+   "cover": true
+  },
+  "youtube": {
+   "via": "zernio",
+   "url": "https://www.youtube.com/watch?v=KliZ4tvZx38",
+   "ai_label": true,
+   "cover": true
+  },
+  "facebook": {
+   "post_id": "via zapier page_video (timeout, verified live 01:28 UTC)"
+  },
+  "ig_story": "posted",
+  "ig_carousel": {
+   "via": "zernio",
+   "post_id": "6b10ca7690b90d4eccdb87f5"
+  }
  },
  "thank-you-note-for-gift": {
-  "status": "staged",
+  "status": "posted",
   "date": "2026-12-03",
-  "branch": "v-20261203-thank-you-note-for-gift",
+  "branch": "v-20261203-thank-you-note-for-gift (not deleted: deletion refused)",
   "experiment": "duration=standard",
   "duration_s": 61.05,
-  "style": "sketchnote"
+  "style": "sketchnote",
+  "instagram": {
+   "post_id": "6b10c7da4056309bbf3ca225",
+   "via": "zernio",
+   "cover": true
+  },
+  "youtube": {
+   "via": "zernio",
+   "url": "https://www.youtube.com/watch?v=oapvqI5WB4Y",
+   "ai_label": true,
+   "cover": true
+  },
+  "facebook": {
+   "post_id": "2461290617735341"
+  },
+  "ig_story": "posted",
+  "ig_carousel": {
+   "via": "zernio",
+   "post_id": "6b10cd26d327b34d4c678cad"
+  }
  }
 }
