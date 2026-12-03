@@ -17,7 +17,7 @@
    "post_id": "1470896674442200"
   }
  },
- "_last_run": "2026-12-02T00:55:12Z",
+ "_last_run": "2026-12-03T00:56:12Z",
  "december-journaling-prompts": {
   "status": "considered",
   "date": "2026-11-27"
@@ -325,5 +325,29 @@
    "post_id": "6b0f7b84a61fec5e2eab2136",
    "status": "published"
   }
+ },
+ "penzu-alternative": {
+  "status": "considered",
+  "date": "2026-12-03"
+ },
+ "journal-habit-tracker": {
+  "status": "considered",
+  "date": "2026-12-03"
+ },
+ "benjamin-franklin-13-virtues": {
+  "status": "staged",
+  "date": "2026-12-03",
+  "branch": "v-20261203-benjamin-franklin-13-virtues",
+  "experiment": "duration=short",
+  "duration_s": 36.4,
+  "style": "sketchnote"
+ },
+ "thank-you-note-for-gift": {
+  "status": "staged",
+  "date": "2026-12-03",
+  "branch": "v-20261203-thank-you-note-for-gift",
+  "experiment": "duration=standard",
+  "duration_s": 61.05,
+  "style": "sketchnote"
  }
 }

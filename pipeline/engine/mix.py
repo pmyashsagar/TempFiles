@@ -82,7 +82,6 @@ foley += np.stack([room, np.roll(room, 997)], 1)
 fx = np.zeros((N, 2))
 sc = {e['id']: e for e in EV if e['type'] == 'scene'}
 fire_spans = []   # no fire crackle: it pulled attention from the voice
-_unused = [(PS('l01', 0) + 2.4, sc['pepys']['t'], 0.5), (sc['morning']['t'], sc['acts']['t'], 1.0), (sc['acts']['t'], sc['garden']['t'], 0.8), (sc['lost']['t'], PS('l07', 3), 0.5), (sc['am3']['t'] + 4, sc['morning']['t'], 0.25)]
 fire = np.zeros(N)
 for a_, b_, lv in fire_spans:
     for tb in np.arange(a_, b_, 0.045):
@@ -98,34 +97,23 @@ for e in EV:
 
 # ---------------- score: F major, 100 bpm, chords follow the story ----------------
 B = 0.6
-T = lambda i: LN[i]['t0']
-CH = [  # (start, end, chord tones, texture)
-    (T('l02') - 0.2, T('l03'), [53, 60, 65, 69, 72], 'marimba'),
-    (T('l03'), T('l04'), [50, 57, 62, 65, 69], 'marimba'),
-    (T('l04'), T('l05'), [46, 58, 62, 65, 70], 'marimba'),
-    (T('l05'), T('l06'), [48, 55, 60, 64, 67], 'marimba'),
-    (T('l06'), T('l07'), [43, 55, 62, 67, 70], 'bowed'),
-    (T('l07'), PS('l07', 3), [50, 57, 62, 65, 69], 'bowed'),
-    (PS('l07', 3), T('l08'), [53, 60, 65, 69, 72], 'marimba'),
-    (T('l08'), T('l09'), [46, 58, 62, 65, 70], 'marimba'),
-    (T('l09'), T('l10'), [53, 60, 65, 69, 72], 'marimba'),
-    (T('l10'), T('l11'), [48, 55, 60, 64, 67], 'marimba'),
-    (T('l11'), DUR - 4.4, [53, 60, 65, 69, 72], 'marimba')]
-ev = [(PS('l01', 0) + 2.0, 'kalimba', 84, 1.6, 0.45, 0.2, 0.6), (PS('l01', 0) + 2.5, 'kalimba', 77, 1.6, 0.4, -0.2, 0.55)]
+PROG = [[53, 60, 65, 69, 72], [50, 57, 62, 65, 69], [46, 58, 62, 65, 70], [48, 55, 60, 64, 67]]
+LAST = TL['lines'][-1]['id']; NL = len(TL['lines']); CH = []
+for i, L in enumerate(TL['lines']):
+    a_ = L['t0'] - (0.2 if i == 0 else 0); b_ = TL['lines'][i + 1]['t0'] if i + 1 < NL else DUR - 4.4
+    CH.append((a_, max(b_, a_ + 1.0), PROG[0] if i == NL - 1 else PROG[i % 4], 'marimba'))
+ev = [(PS('l01', 0) + 0.6, 'kalimba', 84, 1.6, 0.45, 0.2, 0.6), (PS('l01', 0) + 1.1, 'kalimba', 77, 1.6, 0.4, -0.2, 0.55)]
 for i, (a, b, ns, tex) in enumerate(CH):
     ev.append((a, 'kalimba', ns[3] + 12 if i % 2 else ns[4], 1.2, 0.5, -0.25, 0.7))
     ev.append((a, 'cellos_pizz', ns[0] if ns[0] < 52 else ns[0] - 12, 0.8, 0.5, -0.1, 0.8))
-    if tex == 'bowed':
-        for j, n in enumerate(ns[2:]): ev.append(dict(t=a + 0.1 * j, inst='vibraphone_bowed', pitch=n, dur=b - a - 0.2, vel=0.4, pan=-0.3 + 0.3 * j, gain=0.5, attack=0.6))
-        continue
     t = a + B; k = 0
     while t < b - 0.05:
         ev.append((t, 'marimba', ns[1 + (k * 2) % 4], 0.4, 0.26 + 0.05 * (k % 2 == 0), 0.15, 0.5))
         if k % 4 == 3: ev.append((t, 'cellos_pizz', ns[0] + 7 if ns[0] + 7 < 60 else ns[0], 0.6, 0.35, -0.1, 0.6))
         t += B; k += 1
-ev.append((PS('l07', 3), 'glockenspiel', 84, 1.2, 0.5, 0.3, 0.5)); ev.append((PS('l07', 3) + 0.15, 'glockenspiel', 89, 1.2, 0.45, 0.3, 0.45))
-for j, n in enumerate([77, 81, 84, 86, 89, 91]):                           # a sparkling climb on "Start yours tonight"
-    ev.append((PS('l11', 2) + 0.2 + j * 0.42, 'glockenspiel', n, 0.8, 0.3 + 0.04 * j, 0.3, 0.42)); ev.append((PS('l11', 2) + 0.2 + j * 0.42, 'marimba', n - 24, 0.4, 0.3, 0.1, 0.5))
+LC = [c for c in CQ if c['id'] == LAST]
+for j, n in enumerate([77, 81, 84, 86, 89, 91]):
+    ev.append((LC[-1]['t0'] + 0.2 + j * 0.3, 'glockenspiel', n, 0.8, 0.3 + 0.04 * j, 0.3, 0.42)); ev.append((LC[-1]['t0'] + 0.2 + j * 0.3, 'marimba', n - 24, 0.4, 0.3, 0.1, 0.5))
 DONE = DUR - 4.3
 for i, p in enumerate([53, 60, 65, 69, 72, 77]):
     ev.append((DONE + i * 0.035, 'harp', p, 3.0, 0.62, -0.3 + i * 0.12, 0.9))
