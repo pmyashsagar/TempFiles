@@ -1,0 +1,6 @@
+lib/node_modules/
+lib/.venv/
+lib/core/audio/instruments/
+lib/core/audio/__pycache__/
+lib/core/tts/*.onnx
+lib/core/tts/*.bin
