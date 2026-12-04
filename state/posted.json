@@ -293,21 +293,69 @@
   "date": "2026-12-04"
  },
  "mass-observation-diary": {
-  "status": "staged",
+  "status": "posted",
   "date": "2026-12-04",
-  "branch": "v-20261204-mass-observation-diary",
+  "branch": "v-20261204-mass-observation-diary (not deleted)",
   "order": 1,
   "experiment": "duration=short",
   "length_s": 37.3,
-  "style": "sketchnote (story)"
+  "style": "sketchnote (story)",
+  "via": {
+   "instagram": "zernio",
+   "youtube": "zernio",
+   "facebook": "zapier"
+  },
+  "instagram": {
+   "post_id": "18391992286232511",
+   "permalink": "https://www.instagram.com/reel/Dghsq9yTdnZ/",
+   "cover": true
+  },
+  "youtube": {
+   "id": "sbKDUPZwbQU",
+   "ai_label": true,
+   "cover": true
+  },
+  "facebook": {
+   "id": "1202632262717654"
+  },
+  "ig_story": "posted",
+  "ig_carousel": {
+   "via": "zernio",
+   "post_id": "17920717170516607",
+   "permalink": "https://www.instagram.com/p/DghvdPkCC80/"
+  }
  },
  "christmas-journal-prompts": {
-  "status": "staged",
+  "status": "posted",
   "date": "2026-12-04",
-  "branch": "v-20261204-christmas-journal-prompts",
+  "branch": "v-20261204-christmas-journal-prompts (not deleted)",
   "order": 2,
   "experiment": "duration=standard",
   "length_s": 61.1,
-  "style": "sketchnote (how-to)"
+  "style": "sketchnote (how-to)",
+  "via": {
+   "instagram": "zernio",
+   "youtube": "zernio",
+   "facebook": "zapier"
+  },
+  "instagram": {
+   "post_id": "18107170064033170",
+   "permalink": "https://www.instagram.com/reel/Dght_n0BKAT/",
+   "cover": true
+  },
+  "youtube": {
+   "id": "KHXnEwKnLBY",
+   "ai_label": true,
+   "cover": true
+  },
+  "facebook": {
+   "id": "2414983392572384"
+  },
+  "ig_story": "posted",
+  "ig_carousel": {
+   "via": "zernio",
+   "post_id": "18113538595902618",
+   "permalink": "https://www.instagram.com/p/DghwqgpjDy6/"
+  }
  }
 }
