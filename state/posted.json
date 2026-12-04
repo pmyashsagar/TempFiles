@@ -17,7 +17,7 @@
    "post_id": "1470896674442200"
   }
  },
- "_last_run": "2026-11-30T01:55:09Z",
+ "_last_run": "2026-12-04T00:55:30Z",
  "december-journaling-prompts": {
   "status": "considered",
   "date": "2026-11-27"
@@ -229,5 +229,85 @@
   "facebook": {
    "post_id": "1512161920812044"
   }
+ },
+ "evernote-for-journaling": {
+  "status": "considered",
+  "date": "2026-12-04"
+ },
+ "reading-journal-template": {
+  "status": "considered",
+  "date": "2026-12-04"
+ },
+ "lewis-and-clark-journals": {
+  "status": "considered",
+  "date": "2026-12-04",
+  "note": "v-* branch / Zernio posts exist from earlier runs whose state was not saved; not re-posted"
+ },
+ "5-minute-journal-prompts": {
+  "status": "considered",
+  "date": "2026-12-04",
+  "note": "v-* branch / Zernio posts exist from earlier runs whose state was not saved; not re-posted"
+ },
+ "one-line-a-day-journal": {
+  "status": "considered",
+  "date": "2026-12-04",
+  "note": "v-* branch / Zernio posts exist from earlier runs whose state was not saved; not re-posted"
+ },
+ "van-gogh-letters-to-theo": {
+  "status": "considered",
+  "date": "2026-12-04",
+  "note": "v-* branch / Zernio posts exist from earlier runs whose state was not saved; not re-posted"
+ },
+ "gratitude-journal-app": {
+  "status": "considered",
+  "date": "2026-12-04"
+ },
+ "analog-hobbies-for-winter": {
+  "status": "considered",
+  "date": "2026-12-04"
+ },
+ "benjamin-franklin-13-virtues": {
+  "status": "considered",
+  "date": "2026-12-04",
+  "note": "v-* branch / Zernio posts exist from earlier runs whose state was not saved; not re-posted"
+ },
+ "thank-you-note-for-gift": {
+  "status": "considered",
+  "date": "2026-12-04",
+  "note": "v-* branch / Zernio posts exist from earlier runs whose state was not saved; not re-posted"
+ },
+ "journal-habit-tracker": {
+  "status": "considered",
+  "date": "2026-12-04"
+ },
+ "penzu-alternative": {
+  "status": "considered",
+  "date": "2026-12-04"
+ },
+ "onenote-for-journaling": {
+  "status": "considered",
+  "date": "2026-12-04"
+ },
+ "dopamine-menu-template": {
+  "status": "considered",
+  "date": "2026-12-04"
+ },
+ "mass-observation-diary": {
+  "status": "staged",
+  "date": "2026-12-04",
+  "branch": "v-20261204-mass-observation-diary",
+  "order": 1,
+  "experiment": "duration=short",
+  "length_s": 37.3,
+  "style": "sketchnote (story)"
+ },
+ "christmas-journal-prompts": {
+  "status": "staged",
+  "date": "2026-12-04",
+  "branch": "v-20261204-christmas-journal-prompts",
+  "order": 2,
+  "experiment": "duration=standard",
+  "length_s": 61.1,
+  "style": "sketchnote (how-to)"
  }
 }
