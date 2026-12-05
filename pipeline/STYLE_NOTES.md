@@ -3,4 +3,4 @@ Loved: scene-by-scene clean frames; cut-paper night look with fire glow; burn-aw
 Fixed: duplicate text boxes (captions only); fire crackle removed; pen noise faint; titles do not repeat captions; labels never on drawings.
 Worked example: pipeline/engine/partD.js (scenes 'hook' .. 'lives' and 'habits', 'page', 'cta'); script in pipeline/example/lines.json.
 
-2026-12-05 retention review: viewers leave after 5-8 s. New rules live in RUNBOOK_CREATE section 3 (hook at t=0, 40-55 s / 65-85 s, re-hook every 4-6 s, loop ending, send-CTA) and 3b (transition cycle burn/push/ink/zoom, slow push-in, alternating style, rotating Kokoro voices with per-line speed).
+2026-12-05 retention review: viewers leave after 5-8 s whatever the length. Added RUNBOOK_CREATE section 3 (loop ending, rotating Kokoro voices with per-line speed, hook_type) and 3b (transition cycle burn/push/ink/zoom, slow push-in, alternating style).
