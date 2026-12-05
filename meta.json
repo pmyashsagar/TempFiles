@@ -1,0 +1,38 @@
+{
+ "slug": "marie-curie-notebook",
+ "source_url": "https://itsmynotebook.com/blog/marie-curie-notebook",
+ "order": 1,
+ "cover": "cover.jpg",
+ "instagram_caption": "Marie Curie's lab notebook still carries traces of radium, and you can read every page free online.\n\nIt holds notes on radioactive substances and rough pen drawings of her apparatus. Borrow her method: date, what you tried, what you noticed, a quick sketch, next question.\n\nSend this to a friend who journals.\n\nhttps://itsmynotebook.com/blog/marie-curie-notebook\n\n#mariecurie #journaling #notebook #sciencehistory",
+ "facebook_title": "Marie Curie's notebook still carries traces of radium",
+ "facebook_description": "Marie Curie's lab notebook (1899-1902) holds notes on radioactive substances and rough pen drawings of her apparatus. Try her 5-line lab page tonight: date, what you tried, what you noticed, a quick sketch, next question.\n\nhttps://itsmynotebook.com/blog/marie-curie-notebook\n\n#mariecurie #journaling #notebook",
+ "youtube": {
+  "title": "Marie Curie notebook: radium on the pages #Shorts",
+  "description": "The Marie Curie notebook (1899-1902) holds lab notes and rough sketches, and every page is free to view online.\nhttps://itsmynotebook.com/blog/marie-curie-notebook\n#mariecurie #journaling #Shorts",
+  "tags": [
+   "marie curie notebook",
+   "marie curie",
+   "lab notebook",
+   "journaling",
+   "wellcome collection"
+  ],
+  "category": "EDUCATION",
+  "ai_generated": true
+ },
+ "experiment": "duration=short",
+ "carousel": {
+  "slides": [
+   "slides/01.jpg",
+   "slides/02.jpg",
+   "slides/03.jpg",
+   "slides/04.jpg",
+   "slides/05.jpg",
+   "slides/06.jpg"
+  ],
+  "caption": "Marie Curie's lab notebook in 4 slides, plus a 5-line lab page you can copy tonight.\n\nSwipe for what is inside and how to borrow her method.\n\nSave this for tonight.\n\nhttps://itsmynotebook.com/blog/marie-curie-notebook\n\n#mariecurie #journaling #notebook #sciencehistory"
+ },
+ "qa": {
+  "passed": true,
+  "notes": "contact sheet checked, LUFS -14.1, no overlaps, SSIM>=0.99 after compress"
+ }
+}
