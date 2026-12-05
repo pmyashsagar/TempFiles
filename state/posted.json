@@ -369,7 +369,7 @@
  "what-to-write-in-a-christmas-card": {
   "status": "posted",
   "date": "2026-12-05",
-  "branch": "v-20261205-what-to-write-in-a-christmas-card",
+  "branch": "v-20261205-what-to-write-in-a-christmas-card (not deleted)",
   "order": 2,
   "experiment": "duration=standard",
   "length_s": 63.6,
@@ -401,7 +401,7 @@
  "marie-curie-notebook": {
   "status": "posted",
   "date": "2026-12-05",
-  "branch": "v-20261205-marie-curie-notebook",
+  "branch": "v-20261205-marie-curie-notebook (not deleted)",
   "order": 1,
   "experiment": "duration=short",
   "length_s": 37.0,
