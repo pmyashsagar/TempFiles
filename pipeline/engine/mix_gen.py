@@ -81,6 +81,8 @@ foley += np.stack([room, np.roll(room, 997)], 1)
 # one soft page whoosh per scene change, nothing else
 fx = np.zeros((N, 2))
 for e in EV:
+    if e['type'] == 'hit':
+        add(fx, lp(whoosh(0.26, 1.0), 1500) * 0.08, e['t'] - 0.1, 1.0, 0.0)   # soft thump/swish on a stamp or slam
     if e['type'] == 'burn':
         add(fx, lp(whoosh(0.95, 1.0), 2200) * 0.06, e['t'] - 0.05, 1.0, 0.0)
 

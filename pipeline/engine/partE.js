@@ -54,6 +54,7 @@ async function boot() {
   makeGrain(); buildScenes();
   const ev = EL.filter(e => e.kind !== 'fill').map(e => ({ t: +e.t0.toFixed(4), type: e.kind, d: +e.d.toFixed(4), pan: 0 }));
   SCN.forEach((s, k) => { ev.push({ t: s.a, type: 'scene', id: s.id, b: s.b, kind: s.kind }); if (k > 0) ev.push({ t: s.a, type: 'burn', tr: (s.tr || TR_CYCLE[k % TR_CYCLE.length]) }); });   // 'burn' = audio cue name (soft whoosh) for every transition
+  for (const h of (window.HITS || [])) ev.push({ t: h, type: 'hit' });   // soft impact sounds for stamps/slams (scenes list them in window.HITS)
   window.EV = ev.sort((a, b) => a.t - b.t); render(0); window.READY = true;
 }
 boot();
