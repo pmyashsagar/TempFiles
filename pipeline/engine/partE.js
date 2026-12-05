@@ -12,14 +12,25 @@ function subtitles(t, dark) {
 }
 const OA = document.createElement('canvas'); OA.width = W; OA.height = H; const OAx = OA.getContext('2d'); const MAIN = ctx;
 const sceneAt = t => { let i = 0; while (i < SCN.length - 1 && t >= SCN[i + 1].a) i++; return i; };
-function drawScene(i, t, target) { const prev = ctx; ctx = target; ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1; ctx.globalCompositeOperation = 'source-over'; ctx.shadowColor = 'transparent'; ctx.save(); SCN[i].draw(t); ctx.restore(); ctx = prev; }
-const TR = 0.95;
+function drawScene(i, t, target) { const prev = ctx; ctx = target; ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1; ctx.globalCompositeOperation = 'source-over'; ctx.shadowColor = 'transparent'; ctx.save(); if (window.PUSH_IN !== false) { const sc = SCN[i], k = clamp((t - sc.a) / Math.max(0.5, sc.b - sc.a)), z = 1 + (sc.push == null ? 0.04 : sc.push) * k; ctx.translate(W / 2, H / 2); ctx.scale(z, z); ctx.translate(-W / 2, -H / 2); } SCN[i].draw(t); ctx.restore(); ctx = prev; }   // slow camera push-in on every scene (scene.push = 0 turns it off; window.PUSH_IN=false disables all)
+const TR = 0.95, TR_CYCLE = ['burn', 'push', 'ink', 'zoom', 'push', 'burn', 'ink', 'zoom'];   // per scene override: scene.tr = 'burn'|'push'|'ink'|'zoom'; scene.tr='burn' suits fire/night stories; window.VARIETY=false = burn only (fallback)
 function burnEdge(x, u, i) { return lerp(H + 90, -90, u) + Math.sin(x * 0.021 + i) * 34 + Math.sin(x * 0.067 + i * 2) * 16 + (hsh(Math.floor(x / 12) + i) - 0.5) * 22; }
 function render(t) {
   ctx = MAIN; ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1; ctx.clearRect(0, 0, W, H);
   const f = Math.round(t * FPS); BOIL = Math.floor(f / 2) % 3; const i = sceneAt(t), lt = t - SCN[i].a;
   drawScene(i, t, MAIN);
-  if (i > 0 && lt < TR) {                                  // the old page burns away from the bottom up
+  const TRN = i > 0 ? (SCN[i].tr || TR_CYCLE[i % TR_CYCLE.length]) : 'none', TRD = TRN === 'burn' ? TR : 0.6;
+  if (i > 0 && lt < TRD && TRN !== 'burn' && window.VARIETY !== false) {
+    try {                                                    // non-burn transitions: push (old page slides up), ink (circle opens), zoom (old page flies past)
+      drawScene(i - 1, SCN[i].a - 0.001, OAx); const u = ss(lt / TRD);
+      ctx.save();
+      if (TRN === 'push') { const y = -H * u; ctx.shadowColor = 'rgba(0,0,0,.35)'; ctx.shadowBlur = 40; ctx.shadowOffsetY = 18; ctx.drawImage(OA, 0, y); }
+      else if (TRN === 'ink') { const r = Math.hypot(W, H) * u * 0.62, cx = W / 2, cy = H * 0.5; ctx.beginPath(); ctx.rect(0, 0, W, H); ctx.arc(cx, cy, r, 0, TAU); ctx.clip('evenodd'); ctx.drawImage(OA, 0, 0); ctx.restore(); ctx.save(); ctx.lineWidth = 16 * Math.sin(Math.PI * Math.min(1, u * 1.05)); ctx.strokeStyle = rgba(PL.acc, 0.9); ctx.beginPath(); ctx.arc(cx, cy, r, 0, TAU); ctx.stroke(); }
+      else { const z = 1 + u * 0.45; ctx.globalAlpha = 1 - u; ctx.translate(W / 2, H / 2); ctx.scale(z, z); ctx.translate(-W / 2, -H / 2); ctx.drawImage(OA, 0, 0); }
+      ctx.restore();
+    } catch (e) { ctx.restore(); }
+  }
+  if (i > 0 && lt < TR && (TRN === 'burn' || window.VARIETY === false)) {                                  // the old page burns away from the bottom up
     drawScene(i - 1, SCN[i].a - 0.001, OAx);
     const u = ss(lt / TR);
     ctx.save(); ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(W, 0); for (let x = W; x >= 0; x -= 8) ctx.lineTo(x, burnEdge(x, u, i)); ctx.closePath(); ctx.clip(); ctx.drawImage(OA, 0, 0); ctx.restore();
@@ -42,7 +53,7 @@ async function boot() {
   await Promise.all([['KB', '40px KB'], ['PH', '40px PH'], ['CV', '600 40px CV']].map(([, f]) => document.fonts.load(f, 'Ag')));
   makeGrain(); buildScenes();
   const ev = EL.filter(e => e.kind !== 'fill').map(e => ({ t: +e.t0.toFixed(4), type: e.kind, d: +e.d.toFixed(4), pan: 0 }));
-  SCN.forEach((s, k) => { ev.push({ t: s.a, type: 'scene', id: s.id, b: s.b, kind: s.kind }); if (k > 0) ev.push({ t: s.a, type: 'burn' }); });
+  SCN.forEach((s, k) => { ev.push({ t: s.a, type: 'scene', id: s.id, b: s.b, kind: s.kind }); if (k > 0) ev.push({ t: s.a, type: 'burn', tr: (s.tr || TR_CYCLE[k % TR_CYCLE.length]) }); });   // 'burn' = audio cue name (soft whoosh) for every transition
   window.EV = ev.sort((a, b) => a.t - b.t); render(0); window.READY = true;
 }
 boot();
