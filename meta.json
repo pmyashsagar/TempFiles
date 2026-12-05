@@ -1,0 +1,39 @@
+{
+ "slug": "what-to-write-in-a-christmas-card",
+ "source_url": "https://itsmynotebook.com/blog/what-to-write-in-a-christmas-card",
+ "order": 2,
+ "cover": "cover.jpg",
+ "instagram_caption": "What to write in a Christmas card: three parts, two or three sentences.\n\nA name, one true detail and a wish. Then keep a card log so next year takes ten minutes.\n\nSave this for card-writing night.\n\nhttps://itsmynotebook.com/blog/what-to-write-in-a-christmas-card\n\n#christmascard #whattowriteinachristmascard #christmasmessages #journaling",
+ "facebook_title": "What to write in a Christmas card: 3 parts",
+ "facebook_description": "What to write in a Christmas card: a name, one true detail and a wish, in two or three sentences. Plus a simple card log so next year takes ten minutes.\n\nhttps://itsmynotebook.com/blog/what-to-write-in-a-christmas-card\n\n#christmascard #christmasmessages #journaling",
+ "youtube": {
+  "title": "What to write in a Christmas card #Shorts",
+  "description": "What to write in a Christmas card: a name, one true detail and a wish, plus a card log for next year.\nhttps://itsmynotebook.com/blog/what-to-write-in-a-christmas-card\n#christmascard #christmasmessages #Shorts",
+  "tags": [
+   "what to write in a christmas card",
+   "christmas card messages",
+   "christmas card ideas",
+   "christmas card log",
+   "holiday cards"
+  ],
+  "category": "EDUCATION",
+  "ai_generated": true
+ },
+ "experiment": "duration=standard",
+ "carousel": {
+  "slides": [
+   "slides/01.jpg",
+   "slides/02.jpg",
+   "slides/03.jpg",
+   "slides/04.jpg",
+   "slides/05.jpg",
+   "slides/06.jpg",
+   "slides/07.jpg"
+  ],
+  "caption": "What to write in a Christmas card, in 7 slides: the 3-part formula and messages for family, friends, coworkers and far away.\n\nSave this for card-writing night.\n\nhttps://itsmynotebook.com/blog/what-to-write-in-a-christmas-card\n\n#christmascard #christmasmessages #journaling #whattowriteinachristmascard"
+ },
+ "qa": {
+  "passed": true,
+  "notes": "contact sheet checked, LUFS -14.1, no overlaps, SSIM>=0.99 after compress"
+ }
+}
