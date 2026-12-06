@@ -17,7 +17,7 @@
    "post_id": "1470896674442200"
   }
  },
- "_last_run": "2026-12-05T00:58:01Z",
+ "_last_run": "2026-12-06T00:56:32Z",
  "december-journaling-prompts": {
   "status": "considered",
   "date": "2026-11-27"
@@ -429,5 +429,33 @@
    "via": "zernio",
    "zernio_post_id": "6b140818ce2b62734f0422a5"
   }
+ },
+ "paper-vs-digital-journal": {
+  "status": "considered",
+  "date": "2026-12-06"
+ },
+ "kwanzaa-journal": {
+  "status": "considered",
+  "date": "2026-12-06"
+ },
+ "leonardo-da-vinci-notebooks": {
+  "status": "staged",
+  "date": "2026-12-06",
+  "branch": "v-20261206-leonardo-da-vinci-notebooks",
+  "order": 1,
+  "experiment": "duration=short",
+  "length_s": 38.7,
+  "style": "cut-paper night + sketchnote ending",
+  "hook_type": "surprise"
+ },
+ "memory-jar-new-years-eve": {
+  "status": "staged",
+  "date": "2026-12-06",
+  "branch": "v-20261206-memory-jar-new-years-eve",
+  "order": 2,
+  "experiment": "duration=standard",
+  "length_s": 62.0,
+  "style": "sketchnote (how-to)",
+  "hook_type": "stakes"
  }
 }
