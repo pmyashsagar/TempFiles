@@ -439,23 +439,81 @@
   "date": "2026-12-06"
  },
  "leonardo-da-vinci-notebooks": {
-  "status": "staged",
+  "status": "posted",
   "date": "2026-12-06",
-  "branch": "v-20261206-leonardo-da-vinci-notebooks",
+  "branch": "v-20261206-leonardo-da-vinci-notebooks (not deleted)",
   "order": 1,
   "experiment": "duration=short",
   "length_s": 38.7,
   "style": "cut-paper night + sketchnote ending",
-  "hook_type": "surprise"
+  "hook_type": "surprise",
+  "via": {
+   "instagram": "zernio",
+   "youtube": "zernio",
+   "facebook": "zapier"
+  },
+  "instagram": {
+   "post_id": "17967859140226689",
+   "permalink": "https://www.instagram.com/reel/Dgm21nhxnl6/",
+   "cover": true,
+   "zernio_id": "6b15552e9a72ed0f7f475c42"
+  },
+  "youtube": {
+   "id": "hGW_UMURr8g",
+   "ai_label": true,
+   "cover": true,
+   "status": "PUBLISHED"
+  },
+  "facebook": {
+   "id": "1696547002067293"
+  },
+  "ig_story": {
+   "status": "posted",
+   "post_id": "18232688512326920"
+  },
+  "ig_carousel": {
+   "via": "zernio",
+   "post_id": "18117744941128484",
+   "permalink": "https://www.instagram.com/p/Dgm5leXgFxQ/"
+  }
  },
  "memory-jar-new-years-eve": {
-  "status": "staged",
+  "status": "posted",
   "date": "2026-12-06",
-  "branch": "v-20261206-memory-jar-new-years-eve",
+  "branch": "v-20261206-memory-jar-new-years-eve (not deleted)",
   "order": 2,
   "experiment": "duration=standard",
   "length_s": 62.0,
   "style": "sketchnote (how-to)",
-  "hook_type": "stakes"
+  "hook_type": "stakes",
+  "via": {
+   "instagram": "zernio",
+   "youtube": "zernio",
+   "facebook": "zapier"
+  },
+  "instagram": {
+   "post_id": "18130769128926528",
+   "permalink": "https://www.instagram.com/reel/Dgm4NRmhxPe/",
+   "cover": true,
+   "zernio_id": "6b1557c0dfb8cca1c7e99cc4"
+  },
+  "youtube": {
+   "id": "dZXJL1o-d7o",
+   "ai_label": true,
+   "cover": true,
+   "status": "PUBLISHED"
+  },
+  "facebook": {
+   "id": "1185167857374043"
+  },
+  "ig_story": {
+   "status": "posted",
+   "zernio_id": "6b1558604f50a82031a9647a"
+  },
+  "ig_carousel": {
+   "via": "zernio",
+   "post_id": "18078868931749884",
+   "permalink": "https://www.instagram.com/p/Dgm6ydlDNNx/"
+  }
  }
 }
