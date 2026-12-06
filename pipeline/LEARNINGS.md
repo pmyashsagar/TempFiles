@@ -1,6 +1,6 @@
 # Learnings from Zernio insights (maintained by the daily agent; read at the start of every run)
 
-Last updated: 2026-12-04. Status: TOO EARLY. Almost every post has 0-6 views, so nothing below is a rule yet.
+Last updated: 2026-12-05. Status: TOO EARLY. Almost every post has 0-6 views, so nothing below is a rule yet.
 
 ## Confirmed (n >= 5 per side, gap >= 30%)
 - none yet
@@ -11,6 +11,8 @@ Last updated: 2026-12-04. Status: TOO EARLY. Almost every post has 0-6 views, so
 - All data so far is from day one of the series; reach is limited by account size, not by the videos.
 
 - 2026-12-04 refresh (Instagram, since 10-05): reels from 12-01 to 12-03 (short-format era) show reach 102-238, skip rate 44-60%, avg watch 6.6-10.2 s, vs baseline ~100 reach, skip 62%, 5.6 s. Direction positive but n small and no duration field in analytics, so still NOT a rule. Carousels: reach 0-6 each, nothing to conclude.
+
+- 2026-12-05 refresh (Instagram reels, 12-03/12-04): 36-37 s reels reach 23-145 (skip 60-70%, avg watch 6.4-6.8 s); 61 s reels reach 46-108 (skip 44-65%, avg watch 4.1-9.8 s). Watch_ratio ~18% short vs ~7-16% standard, but n=2 per bucket and reach differences are noise. Carousels reach 1-3. Not a rule.
 
 ## Experiments in flight
 - STARTS 2026-12-01: duration. Video 1 = SHORT 35-45 s, video 2 = STANDARD 60-80 s (meta.json `experiment`). Baseline to beat (old format, 90-120 s): ~100 reach per reel, skip rate ~62%, avg watch ~5.6 s on a 98 s reel, so watch_ratio ~6%.
@@ -23,4 +25,5 @@ Last updated: 2026-12-04. Status: TOO EARLY. Almost every post has 0-6 views, so
 - 2026-11-30: YouTube channel verified by owner; thumbnails set via posts_update_post_metadata on the 4 Shorts from 11-29/11-30.
 - 2026-11-30 (owner request, from 2026-12-01 runs): an Instagram carousel for EVERY new video, i.e. 2 per day (RUNBOOK_CREATE 6b / RUNBOOK_PUBLISH 2a-3). Track it as its own bucket in insights (saves, shares, reach per carousel vs per reel); no conclusions before n >= 5 carousels.
 - 2026-12-04: nothing applied (below n>=5/30% bar). Both videos used sketchnote style; v1 short 37 s, v2 standard 61 s. State repair: runs of 12-01..12-03 posted but never saved state; their slugs were back-filled as considered.
+- 2026-12-05: nothing applied (below n>=5/30% bar). v1 short 37 s (Curie story, sketchnote), v2 standard 63.6 s (Christmas card how-to, sketchnote). Best-time call skipped (too little data).
 - 2026-12-05 (owner request): analytics review of 29 Reels: avg views ~110, avg watch 5-8 s whatever the length (36-50 s: 5.3 s; 50-80 s: 7.5 s; 80+ s: 7.5 s), skip ~60%, 30 likes / 25 saves / 6 shares in total; followers 147 -> 156 in two weeks, YouTube 1 subscriber. Length alone did not fix it. Applied: loop ending, rotating Kokoro voices with per-line speed, 4 transitions + slow push-in, hook_type recorded in meta.json (RUNBOOK_CREATE 3 and 3b). Goal for the next 10+ Reels: skip < 45%, avg watch >= 12 s, shares >= 2 per 100 reach. Posting stays at two videos a day.

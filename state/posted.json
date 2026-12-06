@@ -17,7 +17,7 @@
    "post_id": "1470896674442200"
   }
  },
- "_last_run": "2026-12-04T00:55:30Z",
+ "_last_run": "2026-12-05T00:58:01Z",
  "december-journaling-prompts": {
   "status": "considered",
   "date": "2026-11-27"
@@ -356,6 +356,78 @@
    "via": "zernio",
    "post_id": "18113538595902618",
    "permalink": "https://www.instagram.com/p/DghwqgpjDy6/"
+  }
+ },
+ "best-journal-app": {
+  "status": "considered",
+  "date": "2026-12-05"
+ },
+ "digital-bullet-journal": {
+  "status": "considered",
+  "date": "2026-12-05"
+ },
+ "what-to-write-in-a-christmas-card": {
+  "status": "posted",
+  "date": "2026-12-05",
+  "branch": "v-20261205-what-to-write-in-a-christmas-card (not deleted)",
+  "order": 2,
+  "experiment": "duration=standard",
+  "length_s": 63.6,
+  "style": "sketchnote (how-to)",
+  "via": {
+   "instagram": "zernio",
+   "youtube": "zernio",
+   "facebook": "zapier"
+  },
+  "instagram": {
+   "post_id": "18123654988756613",
+   "zernio_post_id": "6b14053b901547dfabbcacf4",
+   "cover": true
+  },
+  "youtube": {
+   "id": "KHSzUMZzFGY",
+   "ai_label": true,
+   "cover": true
+  },
+  "facebook": {
+   "id": "2139925456645133"
+  },
+  "ig_story": "posted",
+  "ig_carousel": {
+   "via": "zernio",
+   "zernio_post_id": "6b140a9b83877215a8bae719"
+  }
+ },
+ "marie-curie-notebook": {
+  "status": "posted",
+  "date": "2026-12-05",
+  "branch": "v-20261205-marie-curie-notebook (not deleted)",
+  "order": 1,
+  "experiment": "duration=short",
+  "length_s": 37.0,
+  "style": "sketchnote (story)",
+  "via": {
+   "instagram": "zernio",
+   "youtube": "zernio",
+   "facebook": "zapier"
+  },
+  "instagram": {
+   "post_id": "18144664744617202",
+   "zernio_post_id": "6b14027fd8ca682c90f598f1",
+   "cover": true
+  },
+  "youtube": {
+   "id": "Id8R0trfvMA",
+   "ai_label": true,
+   "cover": true
+  },
+  "facebook": {
+   "id": "1160068423061931"
+  },
+  "ig_story": "posted",
+  "ig_carousel": {
+   "via": "zernio",
+   "zernio_post_id": "6b140818ce2b62734f0422a5"
   }
  }
 }
