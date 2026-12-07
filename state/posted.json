@@ -602,7 +602,7 @@
   "ig_carousel": {
    "via": "zernio",
    "post_id": "6b1618bb93fcefb37c1d34a2",
-   "status": "processing at last check (call timed out; verified created once, not retried)"
+   "status": "published (call timed out; verified created once, not retried)"
   }
  }
 }
