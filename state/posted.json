@@ -525,9 +525,9 @@
   "date": "2026-12-07"
  },
  "beatrix-potter-journal": {
-  "status": "staged",
+  "status": "posted",
   "date": "2026-12-07",
-  "branch": "v-20261207-beatrix-potter-journal",
+  "branch": "v-20261207-beatrix-potter-journal (not deleted: deletion refused)",
   "order": 1,
   "experiment": "duration=short",
   "hook_type": "surprise",
@@ -561,13 +561,14 @@
   "ig_carousel": {
    "via": "zernio",
    "post_id": "6b16161d6331c8ac41a0b0b3",
-   "status": "processing at check"
+   "media_id": "18138326699509206",
+   "permalink": "https://www.instagram.com/p/DgoVIqqiNjt/"
   }
  },
  "weekly-review-template": {
-  "status": "staged",
+  "status": "posted",
   "date": "2026-12-07",
-  "branch": "v-20261207-weekly-review-template",
+  "branch": "v-20261207-weekly-review-template (not deleted: deletion refused)",
   "order": 2,
   "experiment": "duration=standard",
   "hook_type": "contrast",
@@ -597,6 +598,11 @@
    "instagram": "zernio",
    "youtube": "zernio",
    "facebook": "zapier"
+  },
+  "ig_carousel": {
+   "via": "zernio",
+   "post_id": "6b1618bb93fcefb37c1d34a2",
+   "status": "processing at last check (call timed out; verified created once, not retried)"
   }
  }
 }
