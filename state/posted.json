@@ -534,9 +534,11 @@
   "length_s": 44.4,
   "style": "cut-paper night + sketchnote ending",
   "instagram": {
-   "status": "attempted (zernio publishing)",
+   "via": "zernio",
    "post_id": "6b16107e45c52c14251f1082",
-   "at": "2026-12-07T01:48:46Z"
+   "media_id": "18121860187807544",
+   "permalink": "https://www.instagram.com/reel/DgoSTabhV_x/",
+   "cover": true
   },
   "youtube": {
    "via": "zernio",
@@ -549,6 +551,12 @@
   "facebook": {
    "via": "zapier",
    "id": "1060793563715636"
+  },
+  "ig_story": "posted (zernio 6b16110bc55478cb4595f80d, processing at check)",
+  "via": {
+   "instagram": "zernio",
+   "youtube": "zernio",
+   "facebook": "zapier"
   }
  },
  "weekly-review-template": {
@@ -559,6 +567,7 @@
   "experiment": "duration=standard",
   "hook_type": "contrast",
   "length_s": 79.6,
-  "style": "sketchnote (how-to)"
+  "style": "sketchnote (how-to)",
+  "_next_post_after": "2026-12-07T01:59:33Z"
  }
 }
