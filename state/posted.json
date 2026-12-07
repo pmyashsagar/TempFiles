@@ -552,7 +552,7 @@
    "via": "zapier",
    "id": "1060793563715636"
   },
-  "ig_story": "posted (zernio 6b16110bc55478cb4595f80d, processing at check)",
+  "ig_story": "posted (zernio 6b16110bc55478cb4595f80d)",
   "via": {
    "instagram": "zernio",
    "youtube": "zernio",
@@ -569,16 +569,29 @@
   "length_s": 79.6,
   "style": "sketchnote (how-to)",
   "instagram": {
-   "status": "attempted",
-   "at": "2026-12-07T02:00Z"
+   "via": "zernio",
+   "post_id": "6b161342304aa1ee98ff846d",
+   "media_id": "18143947588622239",
+   "permalink": "https://www.instagram.com/reel/DgoTpwBlQn8/",
+   "cover": true
   },
   "youtube": {
-   "status": "attempted",
-   "at": "2026-12-07T02:00Z"
+   "via": "zernio",
+   "post_id": "6b1613458cb90cf83ab256f0",
+   "id": "8W_vsRLsck0",
+   "url": "https://www.youtube.com/watch?v=8W_vsRLsck0",
+   "ai_label": true,
+   "cover": true
   },
   "facebook": {
-   "status": "attempted",
-   "at": "2026-12-07T02:00Z"
+   "via": "zapier",
+   "id": "1143971825097969"
+  },
+  "ig_story": "posted (zernio 6b1613ad78122ad7df9e1ef5)",
+  "via": {
+   "instagram": "zernio",
+   "youtube": "zernio",
+   "facebook": "zapier"
   }
  }
 }
