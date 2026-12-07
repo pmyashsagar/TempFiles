@@ -568,6 +568,17 @@
   "hook_type": "contrast",
   "length_s": 79.6,
   "style": "sketchnote (how-to)",
-  "_next_post_after": "2026-12-07T01:59:33Z"
+  "instagram": {
+   "status": "attempted",
+   "at": "2026-12-07T02:00Z"
+  },
+  "youtube": {
+   "status": "attempted",
+   "at": "2026-12-07T02:00Z"
+  },
+  "facebook": {
+   "status": "attempted",
+   "at": "2026-12-07T02:00Z"
+  }
  }
 }
