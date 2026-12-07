@@ -523,5 +523,29 @@
  "free-online-journal": {
   "status": "considered",
   "date": "2026-12-07"
+ },
+ "beatrix-potter-journal": {
+  "status": "staged",
+  "date": "2026-12-07",
+  "branch": "v-20261207-beatrix-potter-journal",
+  "order": 1,
+  "experiment": "duration=short",
+  "hook_type": "surprise",
+  "length_s": 44.4,
+  "style": "cut-paper night + sketchnote ending",
+  "instagram": {
+   "status": "attempted",
+   "at": "2026-12-07T01:48:39Z"
+  }
+ },
+ "weekly-review-template": {
+  "status": "staged",
+  "date": "2026-12-07",
+  "branch": "v-20261207-weekly-review-template",
+  "order": 2,
+  "experiment": "duration=standard",
+  "hook_type": "contrast",
+  "length_s": 79.6,
+  "style": "sketchnote (how-to)"
  }
 }
