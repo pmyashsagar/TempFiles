@@ -641,7 +641,7 @@
    "via": "zapier",
    "id": "1639185873971888"
   },
-  "ig_story": "submitted (zernio 6b175f13f0fc06169332887b)"
+  "ig_story": "posted (zernio 6b175f13f0fc06169332887b)"
  },
  "first-page-of-a-journal": {
   "status": "staged",
@@ -653,10 +653,10 @@
   "length_s": 61.8,
   "style": "sketchnote",
   "instagram": {
-   "status": "attempted",
    "via": "zernio",
    "post_id": "6b17613f997e1d40948ee55f",
-   "at": "2026-12-08T01:45:35Z",
+   "media_id": "18123425753104604",
+   "permalink": "https://www.instagram.com/reel/Dgq2u4NyuG2/",
    "cover": true
   },
   "youtube": {
@@ -670,6 +670,7 @@
   "facebook": {
    "via": "zapier",
    "id": "2092135378118089"
-  }
+  },
+  "ig_story": "submitted (zernio 6b1761bc2dd434b4517bbc57)"
  }
 }
