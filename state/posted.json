@@ -651,6 +651,25 @@
   "experiment": "duration=standard",
   "hook_type": "contrast",
   "length_s": 61.8,
-  "style": "sketchnote"
+  "style": "sketchnote",
+  "instagram": {
+   "status": "attempted",
+   "via": "zernio",
+   "post_id": "6b17613f997e1d40948ee55f",
+   "at": "2026-12-08T01:45:35Z",
+   "cover": true
+  },
+  "youtube": {
+   "via": "zernio",
+   "post_id": "6b1761421b47c06dd5bd634c",
+   "id": "yL4z0YnJPfc",
+   "url": "https://www.youtube.com/watch?v=yL4z0YnJPfc",
+   "ai_label": true,
+   "cover": true
+  },
+  "facebook": {
+   "via": "zapier",
+   "id": "2092135378118089"
+  }
  }
 }
