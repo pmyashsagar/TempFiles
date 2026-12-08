@@ -621,7 +621,26 @@
   "experiment": "duration=short",
   "hook_type": "surprise",
   "length_s": 42.6,
-  "style": "cut-paper night + sketchnote ending"
+  "style": "cut-paper night + sketchnote ending",
+  "instagram": {
+   "status": "attempted",
+   "via": "zernio",
+   "post_id": "6b175e684c30d54bc177ad12",
+   "at": "2026-12-08T01:33:28Z",
+   "cover": true
+  },
+  "youtube": {
+   "via": "zernio",
+   "post_id": "6b175e6f597c09cb39942a89",
+   "id": "JybBV87vSSY",
+   "url": "https://www.youtube.com/watch?v=JybBV87vSSY",
+   "ai_label": true,
+   "cover": true
+  },
+  "facebook": {
+   "via": "zapier",
+   "id": "1639185873971888"
+  }
  },
  "first-page-of-a-journal": {
   "status": "staged",
