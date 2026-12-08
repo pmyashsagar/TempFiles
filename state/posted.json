@@ -614,9 +614,9 @@
   "date": "2026-12-08"
  },
  "jane-austen-letters": {
-  "status": "staged",
+  "status": "posted",
   "date": "2026-12-08",
-  "branch": "v-20261208-jane-austen-letters",
+  "branch": "v-20261208-jane-austen-letters (not deleted: deletion refused)",
   "order": 1,
   "experiment": "duration=short",
   "hook_type": "surprise",
@@ -647,12 +647,17 @@
    "post_id": "6b1764325c23f26570afa9ad",
    "media_id": "17879501646636465",
    "permalink": "https://www.instagram.com/p/Dgq4Qxiiow-/"
+  },
+  "via": {
+   "instagram": "zernio",
+   "youtube": "zernio",
+   "facebook": "zapier"
   }
  },
  "first-page-of-a-journal": {
-  "status": "staged",
+  "status": "posted",
   "date": "2026-12-08",
-  "branch": "v-20261208-first-page-of-a-journal",
+  "branch": "v-20261208-first-page-of-a-journal (not deleted: deletion refused)",
   "order": 2,
   "experiment": "duration=standard",
   "hook_type": "contrast",
@@ -677,6 +682,17 @@
    "via": "zapier",
    "id": "2092135378118089"
   },
-  "ig_story": "posted (zernio 6b1761bc2dd434b4517bbc57)"
+  "ig_story": "posted (zernio 6b1761bc2dd434b4517bbc57)",
+  "via": {
+   "instagram": "zernio",
+   "youtube": "zernio",
+   "facebook": "zapier"
+  },
+  "ig_carousel": {
+   "via": "zernio",
+   "post_id": "6b1766e35573f6ba44e06ea0",
+   "media_id": "18601782103069665",
+   "permalink": "https://www.instagram.com/p/Dgq5lmNCqut/"
+  }
  }
 }
