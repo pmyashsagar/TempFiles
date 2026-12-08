@@ -623,10 +623,10 @@
   "length_s": 42.6,
   "style": "cut-paper night + sketchnote ending",
   "instagram": {
-   "status": "attempted",
    "via": "zernio",
    "post_id": "6b175e684c30d54bc177ad12",
-   "at": "2026-12-08T01:33:28Z",
+   "media_id": "18473873527189191",
+   "permalink": "https://www.instagram.com/reel/Dgq1WF3JUB2/",
    "cover": true
   },
   "youtube": {
@@ -640,7 +640,8 @@
   "facebook": {
    "via": "zapier",
    "id": "1639185873971888"
-  }
+  },
+  "ig_story": "submitted (zernio 6b175f13f0fc06169332887b)"
  },
  "first-page-of-a-journal": {
   "status": "staged",
