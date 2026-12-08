@@ -1,6 +1,6 @@
 # Learnings from Zernio insights (maintained by the daily agent; read at the start of every run)
 
-Last updated: 2026-12-06. Status: TOO EARLY. Almost every post has 0-6 views, so nothing below is a rule yet.
+Last updated: 2026-12-08. Status: early. No Confirmed rule yet; the duration experiment continues.
 
 ## Confirmed (n >= 5 per side, gap >= 30%)
 - none yet
@@ -15,10 +15,12 @@ Last updated: 2026-12-06. Status: TOO EARLY. Almost every post has 0-6 views, so
 - 2026-12-05 refresh (Instagram reels, 12-03/12-04): 36-37 s reels reach 23-145 (skip 60-70%, avg watch 6.4-6.8 s); 61 s reels reach 46-108 (skip 44-65%, avg watch 4.1-9.8 s). Watch_ratio ~18% short vs ~7-16% standard, but n=2 per bucket and reach differences are noise. Carousels reach 1-3. Not a rule.
 
 - 2026-12-06 refresh (Instagram, 34 mature reels with duration): <=45 s n=10 reach 97, watch_ratio 0.15, skip 68%; 46-80 s n=15 reach 83, wr 0.12, skip 63%; >80 s n=9 reach 60, wr 0.13. No gap >= 30% on reach/watch_ratio (short vs standard: reach +17%, wr +25%). Experiment era (12-01..12-04): short n=4, standard n=4; best reels 5-minute-journal-prompts (66 s, reach 227, skip 46%, 7 saves) and one-line-a-day (43 s, reach 239). YouTube: views only (reach 0): 46-80 s avg 28 views vs <=45 s 18 (n 14/9), reach not reported, so watching.
-- Best time (Zernio, UTC): Instagram top slots Mon/Wed 01:00 (n=5 each, avg eng 2.4-3.4); YouTube no signal. Current posting ~01-03 UTC already matches.
 - 2026-12-07 duration experiment, first full read (n=5 per side, posts >= 36 h, 12-01..12-05). Instagram: SHORT reach 109 avg, avg watch 7.2 s, skip 59%, eng 3.8%; STANDARD reach 131, avg watch 9.0 s, skip 50%, eng 3.2%. watch_ratio favours short (~0.19 vs ~0.14) only because the denominator is smaller; absolute watch, skip and reach favour standard (gaps 20-25%, under the bar). YouTube views: SHORT avg 4 vs STANDARD avg 22 (big gap). CONFOUNDED: every short so far was a story, every standard a how-to, so this may be topic, not length. Kept as Watching; experiment continues.
 - 2026-12-07 hook/variety package (from 12-06): Leonardo reel skip 39.6%, memory jar 28.2% (best ever) but < 36 h old; re-read next run.
-- Best time (Zernio, 12-07): Instagram slots with most engagement are 01:00 UTC Mon/Wed (n=5 each, avg eng 2.4-3.4) vs 12:00 UTC (n=5-6, avg 0.5-1.4). Watching; posting time not changed.
+
+- 2026-12-08 duration read (Instagram reels >= 36 h, durations from YouTube videoDurationSeconds). SHORT (37-44 s) n=5: reach 111, avg watch 7.7 s, skip 56%; STANDARD (62-69 s) n=6: reach 129, avg watch 9.0 s, skip 47%. Reach/avg-watch gaps 16% (under bar). watch_ratio 0.19 vs 0.14 (+37%) only from the smaller denominator while absolute watch and skip favour standard: contradictory, NOT confirmed. YouTube views n=6/6: short avg 7 vs standard 20 (+170%); partly unconfounded now (one-line-a-day = how-to short, Van Gogh = story standard). Strongest lean so far: standard on YouTube. Re-read with n>=8.
+- 2026-12-08 hook_type (young, n=2 each): surprise hooks Beatrix 13.5 s watch / 35% skip, Leonardo 10.2 s / 41%; stakes (memory jar) 9.3 s / 29%; contrast (weekly review) 8.1 s / 57%. Retention package from 12-06 looks better than baseline (skip 29-57% vs ~62%). Carousels still reach 1-8.
+- Best time (Zernio, 12-08): Instagram Mon 01:00 UTC (n=5, eng 3.4), Wed 01:00 (n=5, 2.4), Sun 02:00 (n=8, 2.1); 12:00 UTC slots 0.5-1.4. Posting ~01-02 UTC already matches; not changed.
 
 ## Experiments in flight
 - STARTS 2026-12-01: duration. Video 1 = SHORT 35-45 s, video 2 = STANDARD 60-80 s (meta.json `experiment`). Baseline to beat (old format, 90-120 s): ~100 reach per reel, skip rate ~62%, avg watch ~5.6 s on a 98 s reel, so watch_ratio ~6%.
@@ -35,3 +37,4 @@ Last updated: 2026-12-06. Status: TOO EARLY. Almost every post has 0-6 views, so
 - 2026-12-05 (owner request): analytics review of 29 Reels: avg views ~110, avg watch 5-8 s whatever the length (36-50 s: 5.3 s; 50-80 s: 7.5 s; 80+ s: 7.5 s), skip ~60%, 30 likes / 25 saves / 6 shares in total; followers 147 -> 156 in two weeks, YouTube 1 subscriber. Length alone did not fix it. Applied: loop ending, rotating Kokoro voices with per-line speed, 4 transitions + slow push-in, hook_type recorded in meta.json (RUNBOOK_CREATE 3 and 3b). Goal for the next 10+ Reels: skip < 45%, avg watch >= 12 s, shares >= 2 per 100 reach. Posting stays at two videos a day.
 - 2026-12-06: nothing applied (still below n>=5 per side in the experiment, no >=30% gap). Merged the 12-05 state that had been saved on its session branch only.
 - 2026-12-07: nothing applied (no Confirmed rule). Picked Beatrix Potter (story, cut-paper night, short) + weekly review template (how-to, sketchnote, standard). State repair: merged the 12-05/12-06 state that was saved only on session branches (pushes to main were not landing).
+- 2026-12-08: nothing applied (no Confirmed rule). Picked Jane Austen letters (story, cut-paper night, short) + first page of a journal (how-to, sketchnote, standard).

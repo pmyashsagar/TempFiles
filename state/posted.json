@@ -17,7 +17,7 @@
    "post_id": "1470896674442200"
   }
  },
- "_last_run": "2026-12-07T00:55:31Z",
+ "_last_run": "2026-12-08T00:55:52Z",
  "december-journaling-prompts": {
   "status": "considered",
   "date": "2026-11-27"
@@ -604,5 +604,33 @@
    "post_id": "6b1618bb93fcefb37c1d34a2",
    "status": "published (call timed out; verified created once, not retried)"
   }
+ },
+ "obsidian-for-journaling": {
+  "status": "considered",
+  "date": "2026-12-08"
+ },
+ "family-recipe-book-journal": {
+  "status": "considered",
+  "date": "2026-12-08"
+ },
+ "jane-austen-letters": {
+  "status": "staged",
+  "date": "2026-12-08",
+  "branch": "v-20261208-jane-austen-letters",
+  "order": 1,
+  "experiment": "duration=short",
+  "hook_type": "surprise",
+  "length_s": 42.6,
+  "style": "cut-paper night + sketchnote ending"
+ },
+ "first-page-of-a-journal": {
+  "status": "staged",
+  "date": "2026-12-08",
+  "branch": "v-20261208-first-page-of-a-journal",
+  "order": 2,
+  "experiment": "duration=standard",
+  "hook_type": "contrast",
+  "length_s": 61.8,
+  "style": "sketchnote"
  }
 }
