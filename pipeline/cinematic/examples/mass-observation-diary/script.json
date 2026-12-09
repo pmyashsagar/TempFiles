@@ -1,0 +1,25 @@
+{"title": "Twelve Million Ordinary Words",
+ "fact_notes": [
+  "All facts from https://itsmynotebook.com/blog/mass-observation-diary (which cites the Mass Observation Archive and Wikipedia).",
+  "Mass-Observation founded 1937; August 1939 invitation to keep a day-to-day diary, no special instructions; about 480 responded.",
+  "Nella Last, housewife, Barrow-in-Furness, born 1889, 49 when the call came; headed her first entry 'Housewife, 49'.",
+  "Wrote for Mass Observation from 1939 until 1966; around twelve million words; one of the longest diaries in English.",
+  "Her writing includes the bombing of Barrow in April 1941.",
+  "Photo P01: blue plaque at the founding headquarters of Mass-Observation, CC BY-SA 4.0, Spudgun67. Not a photo of Nella Last.",
+  "Rejected: File:Nella Last.jpg (tagged CC0 but credited to Telegraph Media: licence doubtful)."],
+ "takes": [
+  {"take": "T01_hook", "lines": [
+   {"id": 1, "text": "One housewife wrote twelve million words about ordinary days.", "spoken": "One housewife wrote twelve million words about ordinary days.", "hero": "counter 12,000,000 over a cut-paper woman writing", "typed": "12,000,000 WORDS", "gap_after": 0.4},
+   {"id": 2, "text": "It started with a request anyone could answer.", "spoken": "It started with a request anyone could answer.", "hero": "date AUGUST 1939", "typed": "AUGUST 1939"}]},
+  {"take": "T02_call", "lines": [
+   {"id": 3, "text": "In August 1939, Mass Observation asked the British public to keep a diary.", "spoken": "In August nineteen thirty-nine, Mass Observation asked the British public to keep a diary.", "hero": "P01 plaque", "typed": ""},
+   {"id": 4, "text": "No rules. No special form.", "spoken": "No rules. No special form.", "hero": "NO RULES", "typed": "NO RULES"},
+   {"id": 5, "text": "About 480 people said yes.", "spoken": "About four hundred and eighty people said yes.", "hero": "counter 480 and a crowd of cut-paper people", "typed": "480", "gap_after": 0.4}]},
+  {"take": "T03_nella", "lines": [
+   {"id": 6, "text": "One was Nella Last, a housewife in Barrow-in-Furness.", "spoken": "One was Nella Last, a housewife in Barrow in Furness.", "hero": "map of Britain, marker on Barrow", "typed": "BARROW-IN-FURNESS"},
+   {"id": 7, "text": "She headed her first page: Housewife, 49.", "spoken": "She headed her first page: Housewife, forty-nine.", "hero": "diary page recreation, heading highlighted", "typed": ""},
+   {"id": 8, "text": "She kept writing through the war, the bombing of Barrow, until 1966.", "spoken": "She kept writing through the war, the bombing of Barrow, until nineteen sixty-six.", "hero": "map glow on Barrow, 1939 to 1966", "typed": "1939-1966", "gap_after": 0.5}]},
+  {"take": "T04_end", "lines": [
+   {"id": 9, "text": "Not because her days were special. Because she wrote them down.", "spoken": "Not because her days were special. Because she wrote them down.", "hero": "counter back to 12,000,000", "typed": ""},
+   {"id": 10, "text": "Send this to someone who keeps a diary.", "spoken": "Send this to someone who keeps a diary.", "hero": "end card", "typed": ""},
+   {"id": 11, "text": "Your ordinary days count too.", "spoken": "Your ordinary days count too.", "hero": "end card", "typed": ""}]}]}

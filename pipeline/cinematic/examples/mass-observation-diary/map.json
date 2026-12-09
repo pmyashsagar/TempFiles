@@ -1,0 +1,7 @@
+{"maps": [{
+  "name": "uk", "source": "data/countries-50m.json", "object": "countries",
+  "projection": {"type": "equirect", "lon0": -3.0, "lat0": 54.5},
+  "keep": ["United Kingdom", "Ireland", "France", "Isle of Man"],
+  "frame": [-8.5, 49.8, 2.2, 59.0],
+  "places": {"Barrow-in-Furness": [54.11, -3.23], "London": [51.51, -0.13]}
+}]}

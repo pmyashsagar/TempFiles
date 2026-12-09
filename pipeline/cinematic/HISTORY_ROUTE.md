@@ -57,7 +57,7 @@ lines en-GB-SoniaNeural; any line edge-tts cannot do falls back to offline Kokor
 `split_takes.py --gap 0.22 --take-gap 0.45` and `build_narration.py --lead 0.3` (the first word must start by 0.4 s; the default lead is 0.9 s). Listen-check: every line `split_takes.py` flags must be fixed.
 
 ## 5. Scene (scene.py)
-Start from the reference: `$C/examples/christmas-truce-1914/scene.py` (the owner-approved film). Rules on top of the skill's:
+Start from a reference: `$C/examples/christmas-truce-1914/scene.py` (owner-approved, 84 s, real photos) or `$C/examples/mass-observation-diary/scene.py` (38 s SHORT, one photo plus cut-paper people, map, recreated page; the dry run). Rules on top of the skill's:
 - Vertical 1080x1920: a frame sees 3840/zoom world px across and 6827/zoom down. Keep heroes in y 230..1420 of the frame (the
   bottom 26% is the subtitle band, the right 230 px is Instagram's button column).
 - `film = Film(doc.duration, fps=30, look="wall")` (or `slate`/`paper`); grain is OFF in this copy (it cannot survive compression).
@@ -102,7 +102,7 @@ running text, as in the hard rules.
 COMPRESS WITH `pipeline/cinematic/compress_cinematic.sh out/master.mp4 video.mp4`, NOT pipeline/compress.sh (owner decision
 2026-12-09: history films may be up to 25 MB but keep SSIM >= 0.985; the camera moves over maps cannot fit 9.5 MB at that
 quality). It tries 9.3 -> 24.5 MB and keeps the smallest that passes; if it exits 1, do not stage. Then QA contact sheet,
-cover with `make_cover.mjs` (frame = the hero photo or map at its best moment, crop it tight), carousel, meta.json, stage.
+cover with `make_cover.mjs` (frame = the hero photo, map or page at its best moment, from out/film.mp4 which has no subtitles; a tall hero such as a page must be cropped to a band about 600 px high, e.g. `--crop 560,1200`, or the card hits the brand line), carousel, meta.json, stage.
 In meta.json add `"style": "cinematic"` and `"credits"`: the short credit line(s) from credits.md; append to the YouTube and Facebook
 descriptions one line `Photos: <short credits> via Wikimedia Commons` (Instagram: only if the caption stays <= 700 characters).
 If the cinematic render fails twice, make the video with the existing cut-paper route instead and say so in the notification.
