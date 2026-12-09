@@ -85,7 +85,9 @@ Subtitles are the notebook style: cream dotted slip, washi tape, Patrick Hand, m
 running text, as in the hard rules.
 
 ## 7. Then the normal pipeline (RUNBOOK_CREATE section 5 onwards, unchanged)
-`pipeline/compress.sh out/master.mp4 video.mp4` (the grain-free film passes: 1914 test = see examples/README), QA contact sheet,
+COMPRESS WITH `pipeline/cinematic/compress_cinematic.sh out/master.mp4 video.mp4`, NOT pipeline/compress.sh (owner decision
+2026-12-09: history films may be up to 25 MB but keep SSIM >= 0.985; the camera moves over maps cannot fit 9.5 MB at that
+quality). It tries 9.3 -> 24.5 MB and keeps the smallest that passes; if it exits 1, do not stage. Then QA contact sheet,
 cover with `make_cover.mjs` (frame = the hero photo or map at its best moment, crop it tight), carousel, meta.json, stage.
 In meta.json add `"style": "cinematic"` and `"credits"`: the short credit line(s) from credits.md; append to the YouTube and Facebook
 descriptions one line `Photos: <short credits> via Wikimedia Commons` (Instagram: only if the caption stays <= 700 characters).
