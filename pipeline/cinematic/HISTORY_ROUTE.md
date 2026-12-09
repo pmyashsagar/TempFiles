@@ -77,6 +77,8 @@ render.py --size 1080x1920 --out out/film.mp4 --audio audio/narration.m4a       
 burn_captions.py --video out/film.mp4 --audio audio/mix.m4a --style notebook --crf 18 --out out/master.mp4
 fetch_commons.py credits                                                           # credits.md
 ```
+credits.md lists every entry in photos.json: delete the rows of photos you dropped from the scene before using it.
+Never credit a photo the film does not show.
 Score moods: `elegy` (war, loss, letters home), `warm` (love letters, diaries, inventors), `tense` (crime, disasters). Check: music
 stem (`audio/mix_music.wav`) about 10 dB under the narration (ebur128), master -14 LUFS.
 Subtitles are the notebook style: cream dotted slip, washi tape, Patrick Hand, mustard swipe on the spoken word. They are the only
