@@ -704,9 +704,9 @@
   "date": "2026-12-09"
  },
  "christmas-truce-letters": {
-  "status": "staged",
+  "status": "posted",
   "date": "2026-12-09",
-  "branch": "v-20261209-christmas-truce-letters",
+  "branch": "v-20261209-christmas-truce-letters (not deleted: deletion refused)",
   "order": 1,
   "experiment": "duration=short",
   "hook_type": "surprise",
@@ -740,7 +740,11 @@
    "platform_id": "18144018805727600"
   },
   "ig_carousel": {
-   "status": "pending"
+   "status": "posted",
+   "via": "zernio",
+   "post_id": "6b18b446f7ba36f5db53abe0",
+   "platform_id": "18109420742159437",
+   "permalink": "https://www.instagram.com/p/DgtcYK4CLYk/"
   }
  },
  "family-time-capsule-letter": {
@@ -774,9 +778,9 @@
    "cover": false
   },
   "ig_story": {
-   "status": "attempted",
-   "post_id": "6b18b1b2936d42e7360e4633",
-   "at": "2026-12-09T01:41:07Z"
+   "status": "posted",
+   "via": "zernio",
+   "post_id": "6b18b1b2936d42e7360e4633"
   },
   "ig_carousel": {
    "status": "pending"
