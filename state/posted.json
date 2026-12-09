@@ -748,13 +748,13 @@
   }
  },
  "family-time-capsule-letter": {
-  "status": "staged",
+  "status": "posted",
   "date": "2026-12-09",
   "order": 2,
   "experiment": "duration=standard",
   "hook_type": "question",
   "style": "sketchnote (how-to)",
-  "branch": "v-20261209-family-time-capsule-letter",
+  "branch": "v-20261209-family-time-capsule-letter (not deleted: deletion refused)",
   "length_s": 76.9,
   "instagram": {
    "via": "zernio",
@@ -783,7 +783,11 @@
    "post_id": "6b18b1b2936d42e7360e4633"
   },
   "ig_carousel": {
-   "status": "pending"
+   "status": "posted",
+   "via": "zernio",
+   "post_id": "6b18b716394e1093bc42958d",
+   "platform_id": "18114165827621560",
+   "permalink": "https://www.instagram.com/p/DgtdvdkiDw7/"
   }
  }
 }
