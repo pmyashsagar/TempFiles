@@ -1,6 +1,6 @@
 # Learnings from Zernio insights (maintained by the daily agent; read at the start of every run)
 
-Last updated: 2026-12-08. Status: early. No Confirmed rule yet; the duration experiment continues.
+Last updated: 2026-12-09. Status: early. No Confirmed rule yet; the duration experiment continues.
 
 ## Confirmed (n >= 5 per side, gap >= 30%)
 - none yet
@@ -21,6 +21,7 @@ Last updated: 2026-12-08. Status: early. No Confirmed rule yet; the duration exp
 - 2026-12-08 duration read (Instagram reels >= 36 h, durations from YouTube videoDurationSeconds). SHORT (37-44 s) n=5: reach 111, avg watch 7.7 s, skip 56%; STANDARD (62-69 s) n=6: reach 129, avg watch 9.0 s, skip 47%. Reach/avg-watch gaps 16% (under bar). watch_ratio 0.19 vs 0.14 (+37%) only from the smaller denominator while absolute watch and skip favour standard: contradictory, NOT confirmed. YouTube views n=6/6: short avg 7 vs standard 20 (+170%); partly unconfounded now (one-line-a-day = how-to short, Van Gogh = story standard). Strongest lean so far: standard on YouTube. Re-read with n>=8.
 - 2026-12-08 hook_type (young, n=2 each): surprise hooks Beatrix 13.5 s watch / 35% skip, Leonardo 10.2 s / 41%; stakes (memory jar) 9.3 s / 29%; contrast (weekly review) 8.1 s / 57%. Retention package from 12-06 looks better than baseline (skip 29-57% vs ~62%). Carousels still reach 1-8.
 - Best time (Zernio, 12-08): Instagram Mon 01:00 UTC (n=5, eng 3.4), Wed 01:00 (n=5, 2.4), Sun 02:00 (n=8, 2.1); 12:00 UTC slots 0.5-1.4. Posting ~01-02 UTC already matches; not changed.
+- 2026-12-09 read (Instagram reels >= 36 h with experiment label in insights): SHORT n=4 reach 81, avg watch 8.8 s, skip 51%, eng 1.8%; STANDARD n=4 reach 121 (+49%), avg watch 8.0 s, skip 49%, eng 4.1%. Reach/engagement favour standard but n<5 labelled per side: Watching. YouTube views (all experiment posts, n=8/8): short avg ~11 vs standard ~21 (+90%); YouTube gives no reach, so still a lean, not a rule. Best time (Zernio, 12-09): Instagram Tue 01:00 UTC (n=10, eng 2.5), Thu 01:00 (n=5, 2.4), Mon 02:00 (n=8, 2.1); posting ~01-02 UTC matches.
 
 ## Experiments in flight
 - STARTS 2026-12-01: duration. Video 1 = SHORT 35-45 s, video 2 = STANDARD 60-80 s (meta.json `experiment`). Baseline to beat (old format, 90-120 s): ~100 reach per reel, skip rate ~62%, avg watch ~5.6 s on a 98 s reel, so watch_ratio ~6%.
@@ -38,3 +39,4 @@ Last updated: 2026-12-08. Status: early. No Confirmed rule yet; the duration exp
 - 2026-12-06: nothing applied (still below n>=5 per side in the experiment, no >=30% gap). Merged the 12-05 state that had been saved on its session branch only.
 - 2026-12-07: nothing applied (no Confirmed rule). Picked Beatrix Potter (story, cut-paper night, short) + weekly review template (how-to, sketchnote, standard). State repair: merged the 12-05/12-06 state that was saved only on session branches (pushes to main were not landing).
 - 2026-12-08: nothing applied (no Confirmed rule). Picked Jane Austen letters (story, cut-paper night, short) + first page of a journal (how-to, sketchnote, standard).
+- 2026-12-09: nothing applied (no Confirmed rule). Picked Christmas truce letters (story, cut-paper night, short) + family time capsule letter (how-to, sketchnote, standard).

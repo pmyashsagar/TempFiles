@@ -17,7 +17,7 @@
    "post_id": "1470896674442200"
   }
  },
- "_last_run": "2026-12-08T00:55:52Z",
+ "_last_run": "2026-12-09T00:54:56Z",
  "december-journaling-prompts": {
   "status": "considered",
   "date": "2026-11-27"
@@ -694,5 +694,59 @@
    "media_id": "18601782103069665",
    "permalink": "https://www.instagram.com/p/Dgq5lmNCqut/"
   }
+ },
+ "year-in-books-journal": {
+  "status": "considered",
+  "date": "2026-12-09"
+ },
+ "journey-app-alternative": {
+  "status": "considered",
+  "date": "2026-12-09"
+ },
+ "christmas-truce-letters": {
+  "status": "staged",
+  "date": "2026-12-09",
+  "branch": "v-20261209-christmas-truce-letters",
+  "order": 1,
+  "experiment": "duration=short",
+  "hook_type": "surprise",
+  "length_s": 44.3,
+  "style": "cut-paper night + sketchnote ending",
+  "instagram": {
+   "via": "zernio",
+   "post_id": "6b18ae86c9e8a0056b0a0187",
+   "platform_id": "17930615343200723",
+   "permalink": "https://www.instagram.com/reel/DgtZivppHUX/",
+   "cover": true
+  },
+  "youtube": {
+   "via": "zernio",
+   "post_id": "6b18ae8d61fffb9b6a816a65",
+   "video_id": "c5mgmARFN4w",
+   "url": "https://www.youtube.com/watch?v=c5mgmARFN4w",
+   "status": "PUBLISHED",
+   "ai_label": true,
+   "cover": true
+  },
+  "facebook": {
+   "via": "zapier",
+   "id": "2072586703458736",
+   "cover": false
+  },
+  "ig_story": {
+   "status": "attempted",
+   "post_id": "6b18aef7df3ca3ca32665a69",
+   "at": "2026-12-09T01:29:28Z"
+  }
+ },
+ "family-time-capsule-letter": {
+  "status": "staged",
+  "date": "2026-12-09",
+  "order": 2,
+  "experiment": "duration=standard",
+  "hook_type": "question",
+  "style": "sketchnote (how-to)",
+  "branch": "v-20261209-family-time-capsule-letter",
+  "length_s": 76.9
  }
 }
