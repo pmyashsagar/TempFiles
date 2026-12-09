@@ -92,11 +92,12 @@ Brand cues (always): cream paper #FAF4E6, warm ink #302A24, mustard #F1BF4E, tom
 For each video: branch `v-YYYYMMDD-<slug>` (no slash) in pmyashsagar/TempFiles containing ONLY `video.mp4` (the compressed 1080x1920 file: under 9.5 MB, or under 25 MB for a cinematic history film), `cover.jpg` (see COVER) and `meta.json` and `meta.json`:
 ```
 { "slug": "...", "source_url": "https://itsmynotebook.com/blog/...", "order": 1 | 2, "cover": "cover.jpg",
-  "instagram_caption": "<=700 chars. Line 1 = hook with the topic search keywords. 2-4 short lines of value. One ask (Save this / Send this to a friend). Link line. Blank line, then 3-5 specific hashtags (no more)",
-  "facebook_title": "...", "facebook_description": "caption text + link + hashtags",
-  "youtube": { "title": "starts with the search phrase people type (e.g. How to start a journal), <=70 chars, then #Shorts", "description": "...link...hashtags", "tags": ["..."], "category": "EDUCATION", "ai_generated": true },
+  "instagram_caption": "<=700 chars. Line 1 = hook with the topic search keywords. 2-4 short lines of value. One ask (Save this / Send this to a friend). Link line: https://itsmynotebook.com. Blank line, then 3-5 specific hashtags (no more)",
+  "facebook_title": "...", "facebook_description": "caption text + https://itsmynotebook.com + article link + hashtags",
+  "youtube": { "title": "starts with the search phrase people type (e.g. How to start a journal), <=70 chars, then #Shorts", "description": "...article link, then https://itsmynotebook.com...hashtags", "tags": ["..."], "category": "EDUCATION", "ai_generated": true },
   "experiment": "duration=<35-50|50-70|70-90>", "hook_type": "...", "qa": { "passed": true, "notes": "..." } }
 ```
+LINK RULE (owner, 2026-12-09): every caption and description (Instagram reel caption, carousel caption, Facebook description, YouTube description) contains the full link `https://itsmynotebook.com` on its own line, e.g. "More at https://itsmynotebook.com". Keep the article link too where the format already has one. A meta.json without it fails QA.
 order 1 = first video, order 2 = second video. Push the branches (this needs the TempFiles repository attached to the routine with push access; if git push is refused, stop, email/notify the owner and do not post). Update `state/posted.json` on main with both slugs (status "staged"). Do NOT keep videos on main.
 If you only manage to make one good video, stage and post one; never post a video that failed QA.
 
@@ -104,7 +105,7 @@ If you only manage to make one good video, stage and post one; never post a vide
 Carousels earn saves and shares, which drive reach more than reels do. Make one carousel for each chosen article (story posts too: use the story's key beats plus the lesson/steps to try). Not a re-telling of the video: pick the 4-6 most useful points from the same article.
 1. Write `slides.json` (spec in the header of `pipeline/carousel/make_carousel.mjs`): cover (kicker + hook title, one highlighted word) -> 3-5 step slides (head <= 28 chars, body <= 38 words, facts only from the article) -> cta slide ("Save this|for tonight", one line about itsmynotebook.com, private and encrypted). 5-7 slides total, never more than 10.
 2. `node pipeline/carousel/make_carousel.mjs --spec slides.json --out slides/`. It exits non-zero with PROBLEMS on overflow; fix and re-run. LOOK at the slides (contact sheet): no clipped text, readable at phone size.
-3. Put `slides/01.jpg ... NN.jpg` in the branch of the video made from the SAME article, and add to its meta.json: `"carousel": {"slides": ["slides/01.jpg", ...], "caption": "<hook line with keywords; 2-4 short lines; 'Save this' ask; link line; blank line; 3-5 hashtags>"}`. If the carousel fails QA twice, skip it (`"carousel": null`) and mention it in the notification; never block the videos on it.
+3. Put `slides/01.jpg ... NN.jpg` in the branch of the video made from the SAME article, and add to its meta.json: `"carousel": {"slides": ["slides/01.jpg", ...], "caption": "<hook line with keywords; 2-4 short lines; 'Save this' ask; link line: https://itsmynotebook.com; blank line; 3-5 hashtags>"}`. If the carousel fails QA twice, skip it (`"carousel": null`) and mention it in the notification; never block the videos on it.
 
 ## 7. If anything fails
 Do not stage a video that failed QA. If the Gmail connector is available in this session, email the account owner (use the Gmail profile address) a short note saying what failed; otherwise write the failure to `state/last_error.txt` on main. Never post anything from this runbook.
