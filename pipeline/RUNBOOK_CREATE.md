@@ -35,6 +35,14 @@ Zernio exposes per-post analytics. Use them so every run improves on the last.
 6. Engine files for this pipeline: `pipeline/engine/` in this repo (partA sketchnote engine, partI icon library, partD cut-paper scene blocks + the Pepys scenes as a worked example, partE renderer/transitions, mix.py, timeline.mjs, cues.mjs, glyphs.json). Copy to a project folder `<slug>/` and assemble: `cat partA.js partI.js partD.js partE.js > index.html` (replace partD's scenes with your own).
 
 ## 2. Choose the STYLE from the content (this is part of the job)
+FIRST, the ROUTE (owner decision 2026-12-09). Two kinds of articles, two routes:
+- HISTORY (a person, an event, an era, old letters or diaries, the history of journaling or letter writing) -> the CINEMATIC route:
+  follow `pipeline/cinematic/HISTORY_ROUTE.md` end to end (real Wikimedia photos, animated maps and cut-paper people when no right
+  photo exists, script written with the ig-reel method, notebook subtitles, CC0 string score, It's My Notebook end card). It then
+  rejoins this runbook at section 5 (compress, QA, cover, carousel, meta, stage). Lengths stay as in section 3 (order 1 SHORT,
+  order 2 STANDARD, never over 90 s). If the cinematic render fails twice, fall back to CUT-PAPER NIGHT below.
+- JOURNALING (how-to, prompts, lists, comparisons, the practice itself) -> the existing lemo-opuscar route below (sections 2-3b).
+If both picked articles are history, both use the cinematic route (vary the look: `wall` / `slate` / `paper`, and the score mood).
 Read the article, then choose. Do not default to one style.
 - Story / history / biography (a person, an event, a diary): CUT-PAPER NIGHT (partD blocks: skyGrad, stars, moon, skyline, houses, flameDraw, embers, persSil, candleDraw, pepysBust, windows). Dramatic light, warm glow, each scene its own full frame, burn transition between scenes. Then finish with a short NOTEBOOK (sketchnote) section for "what you can do" + brand call to action.
 - How-to / prompts / lists / steps / checklists (journaling prompts, gratitude letter structure, end-of-year review): SKETCHNOTE on the brand's dotted cream paper (partA engine + partI icons: ribbon, rows with icons, checklists, sticker, big numbers). Warm mustard accent.
@@ -68,6 +76,7 @@ Brand cues (always): cream paper #FAF4E6, warm ink #302A24, mustard #F1BF4E, tom
 5. Facts only from the article; no claims about the product beyond what the site says (private, encrypted in the browser with your own passphrase, no AI).
 
 ## 5. Build and QA
+- Cinematic (history) films: build per `pipeline/cinematic/HISTORY_ROUTE.md` sections 1-6; their master is `out/master.mp4`. Everything from COMPRESS on is the same for both routes.
 - Render: `node $LIB/core/render/events.mjs <slug>`, `python mix.py`, `node $LIB/core/render/video.mjs <slug> --fps 30 --workers 3 --size 1080x1920 --out <slug>/out/video.mp4`, `sh $LIB/core/render/mux.sh out/video.mp4 out/mix.wav master.mp4 30 0`.
 - COMPRESS (mandatory, after the master passes QA): `pipeline/compress.sh master.mp4 video.mp4` makes the file to stage. It keeps full 1080x1920, re-encodes with x264 (slow, animation tune) and a 128k voice track, and accepts only a result that is <= 9.5 MB with SSIM >= 0.985 versus the master (typical: 8-9.3 MB, was 22-24 MB). If it exits non-zero, do not stage (notify). The staged `video.mp4` is the COMPRESSED file; keep the master out of the repo. Then re-check the compressed file: duration within 0.5 s of the master, 1080x1920, loudness still -14.5..-13.5 LUFS.
 - COVER (mandatory, one per video): `pipeline/cover/make_cover.mjs` builds a 1080x1920 JPEG on the brand's cream dotted paper: small tag line, a big Kalam hook (max 3 lines of 18 characters, one key phrase highlighted in mustard), a taped "photo" of the video's own artwork, and the brand line. Example: `pipeline/cover/example_vindolanda.jpg`.

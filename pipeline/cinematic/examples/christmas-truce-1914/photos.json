@@ -1,0 +1,86 @@
+{
+ "grade": "bw",
+ "photos": [
+  {
+   "id": "P01",
+   "what": "British and German troops meeting in No Man's Land, Christmas truce 1914 (IWM Q 50719)",
+   "kind": "photo",
+   "commons": "File:Christmas Truce 1914 IWM Q 50719.jpg",
+   "file": "P01_Christmas_Truce_1914_IWM_Q_50719.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Christmas_Truce_1914_IWM_Q_50719.jpg",
+   "credit": "Harold Burge Robson",
+   "license": "Public domain",
+   "license_url": "",
+   "date": "1914",
+   "license_ok": true
+  },
+  {
+   "id": "P02",
+   "what": "British and German officers meeting in No Man's Land, 25 Dec 1914 (IWM Q 50721)",
+   "kind": "photo",
+   "commons": "File:The Christmas Truce on the Western Front, 1914 Q50721.jpg",
+   "file": "P02_The_Christmas_Truce_on_the_Western_Front_1914_Q5.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:The_Christmas_Truce_on_the_Western_Front,_1914_Q50721.jpg",
+   "credit": "Unknown authorUnknown author",
+   "license": "Public domain",
+   "license_url": "",
+   "date": "25 December 1914 (First World War)",
+   "license_ok": true
+  },
+  {
+   "id": "P03",
+   "what": "Royal Welsh Fusiliers at a post in the front line of their trenches",
+   "kind": "photo",
+   "commons": "File:Royal Welsh Fusiliers at a post in the front line of their trenches., Bestanddeelnr 158-2019.jpg",
+   "file": "P03_Royal_Welsh_Fusiliers_at_a_post_in_the_front_lin.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Royal_Welsh_Fusiliers_at_a_post_in_the_front_line_of_their_trenches.,_Bestanddeelnr_158-2019.jpg",
+   "credit": "Nationaal Archief",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "date": "between 1914 and 1918date QS:P,+1914-00-00T00:00:00Z/8,P1319,+1914-00-00T00:00:00Z/9,P1326,+1918-00-00T00:00:00Z/9",
+   "license_ok": true
+  },
+  {
+   "id": "P04",
+   "what": "BEF on the Western Front, 20 Dec 1914 (IWM Q 51558, Robert Cotton Money)",
+   "kind": "photo",
+   "commons": "File:The British Expeditionary Force on the Western Front, 1914-1915 Q51558.jpg",
+   "file": "P04_The_British_Expeditionary_Force_on_the_Western_F.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:The_British_Expeditionary_Force_on_the_Western_Front,_1914-1915_Q51558.jpg",
+   "credit": "Robert Cotton Money",
+   "license": "Public domain",
+   "license_url": "",
+   "date": "20 December 1914 (First World War)",
+   "license_ok": true
+  },
+  {
+   "id": "P05",
+   "what": "Christmas truce illustration, A. C. Michael",
+   "kind": "photo",
+   "commons": "File:1914-es karácsonyi fegyverszünet.jpg",
+   "file": "P05_1914_es_kar_csonyi_fegyversz_net.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:1914-es_kar%C3%A1csonyi_fegyversz%C3%BCnet.jpg",
+   "credit": "A.C. Michael (1881-1965) [4]",
+   "license": "Public domain",
+   "license_url": "",
+   "date": "1914",
+   "license_ok": true
+  },
+  {
+   "id": "P06",
+   "what": "Illustrated London News front page, 9 Jan 1915 (Frederic Villiers)",
+   "kind": "doc",
+   "commons": "File:Christmas Truce by Frederic Villiers.jpg",
+   "file": "P06_Christmas_Truce_by_Frederic_Villiers.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Christmas_Truce_by_Frederic_Villiers.jpg",
+   "credit": "Frederic Villiers (1851–1922)",
+   "license": "Public domain",
+   "license_url": "",
+   "date": "1915-01-09",
+   "license_ok": true
+  }
+ ],
+ "recreations": [
+  "Fred Davies's letter: the phrases shown ('cigs, jam and corn beef', 'a good chat with the Germans on Xmas day') are quoted from his letters as reported by The Guardian (2015); the page is typeset in code."
+ ]
+}

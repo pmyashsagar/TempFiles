@@ -1,0 +1,84 @@
+{
+ "title": "This Photo Should Not Exist",
+ "takes": [
+  {"take": "T01_hook", "lines": [
+   {"id": 1, "text": "This photo should not exist.",
+    "spoken": "This photo should not exist.",
+    "hero": "P01: British and German soldiers together", "typed": "", "gap_after": 0.5},
+   {"id": 2, "text": "British and German soldiers, standing together in No Man's Land. Christmas, 1914.",
+    "spoken": "British and German soldiers, standing together in No Man's Land. Christmas, nineteen fourteen.",
+    "hero": "date bar on the photo", "typed": "CHRISTMAS 1914"},
+   {"id": 3, "text": "We know how it happened because of the letters they sent home.",
+    "spoken": "We know how it happened because of the letters they sent home.",
+    "hero": "Fred's letter (recreation) drops beside the photo", "typed": "", "gap_after": 0.7}
+  ]},
+  {"take": "T02_front", "lines": [
+   {"id": 4, "text": "By December, a line of trenches ran from the North Sea all the way to Switzerland.",
+    "spoken": "By December, a line of trenches ran from the North Sea all the way to Switzerland.",
+    "hero": "the map: the front line draws on", "typed": "THE WESTERN FRONT"},
+   {"id": 5, "text": "Near Armentières, the Royal Welsh Fusiliers were dug in, facing the Germans.",
+    "spoken": "Near Armentières, the Royal Welsh Fusiliers were dug in, facing the Germans.",
+    "hero": "pin on Armentières; P03 Royal Welsh Fusiliers in their trench", "typed": "ARMENTIÈRES"},
+   {"id": 6, "text": "In one soldier's words, the two sides were only about fifty yards apart.",
+    "spoken": "In one soldier's words, the two sides were only about fifty yards apart.",
+    "hero": "counter 50 YARDS", "typed": "50 YARDS"}
+  ]},
+  {"take": "T03_eve", "lines": [
+   {"id": 7, "text": "Then, on Christmas Eve, the British heard singing.",
+    "spoken": "Then, on Christmas Eve, the British heard singing.",
+    "hero": "P05 illustration of the truce", "typed": "CHRISTMAS EVE"},
+   {"id": 8, "text": "Carols, coming from the German trenches. Then lanterns, and little fir trees along the top.",
+    "spoken": "Carols, coming from the German trenches. Then lanterns, and little fir trees along the top.",
+    "hero": "lantern glows light up across the illustration", "typed": ""}
+  ]},
+  {"take": "T04_day", "lines": [
+   {"id": 9, "text": "On Christmas Day, men climbed out, shook hands and swapped gifts.",
+    "spoken": "On Christmas Day, men climbed out, shook hands, and swapped gifts.",
+    "hero": "P02: officers meeting in No Man's Land", "typed": ""},
+   {"id": 10, "text": "Some took photographs. You've already seen one.",
+    "spoken": "Some took photographs. You've already seen one.",
+    "hero": "back to P01, circled", "typed": ""},
+   {"id": 11, "text": "In places they played football. And together, they buried their dead.",
+    "spoken": "In places they played football. And together, they buried their dead.",
+    "hero": "FOOTBALL, then the board dims", "typed": "FOOTBALL", "gap_after": 0.7}
+  ]},
+  {"take": "T05_fred", "lines": [
+   {"id": 12, "text": "Private Fred Davies wrote it all down for his mother, back home in Lampeter, Wales.",
+    "spoken": "Private Fred Davies wrote it all down for his mother, back home in Lampeter, Wales.",
+    "hero": "route on the map from the front to Lampeter", "typed": "LAMPETER"},
+   {"id": 13, "text": "He'd handed over cigs, jam and corn beef, and had, in his words, a good chat with the Germans.",
+    "spoken": "He'd handed over cigs, jam, and corn beef, and had, in his words, a good chat with the Germans.",
+    "hero": "highlights on the letter (recreation)", "typed": ""},
+   {"id": 14, "text": "Then he told her not to worry. He'd be home.",
+    "spoken": "Then he told her not to worry. He'd be home.",
+    "hero": "Lampeter pin pulses", "typed": "", "gap_after": 0.6}
+  ]},
+  {"take": "T06_papers", "lines": [
+   {"id": 15, "text": "Letters weren't censored yet, so families passed them to their local papers.",
+    "spoken": "Letters weren't censored yet, so families passed them to their local papers.",
+    "hero": "P06 Illustrated London News page slides in", "typed": "JANUARY 1915"},
+   {"id": 16, "text": "By January, the truce was on the front page.",
+    "spoken": "By January, the truce was on the front page.",
+    "hero": "ring around the ILN masthead", "typed": "FRONT PAGE"}
+  ]},
+  {"take": "T07_close", "lines": [
+   {"id": 17, "text": "Fred never talked about his war. His letters did it for him.",
+    "spoken": "Fred never talked about his war. His letters did it for him.",
+    "hero": "the letter, last time", "typed": ""},
+   {"id": 18, "text": "That's what a letter does. It keeps one day, exactly as it was.",
+    "spoken": "That's what a letter does. It keeps one day, exactly as it was.",
+    "hero": "pull back over the whole wall; end card", "typed": "itsmynotebook.com"}
+  ]}
+ ],
+ "fact_notes": [
+  "P01 IWM Q 50719: British and German troops meeting in No Man's Land during the unofficial truce (Northumberland Hussars), Christmas 1914; photo Harold Burge Robson. Public domain.",
+  "P02 IWM Q 50721: British and German officers meeting in No Man's Land, 25 December 1914. Public domain.",
+  "By late 1914 the trench line ran from the North Sea coast in Belgium to the Swiss border (standard history; IWM).",
+  "2nd Bn Royal Welsh Fusiliers held the line near Armentieres (Houplines/Frelinghien sector) in December 1914 (battalion history; Frank Richards, Old Soldiers Never Die).",
+  "Fred Davies: 2nd Bn RWF, from Lampeter; 'cigs, jam and corn beef', 'a good chat with the Germans on Xmas day', about fifty yards apart, told his mother not to worry (The Guardian, 2015; IWM).",
+  "Christmas Eve carols, lanterns, small trees; Christmas Day gifts, photographs, football in places, burials (IWM).",
+  "January 1915: letters not yet censored, families forwarded them to local newspapers (Stanley Weintraub, National WWI Museum and Memorial).",
+  "Illustrated London News front page, 9 January 1915, truce drawing by Frederic Villiers (Commons file description).",
+  "Fred never talked about his war (daughter Audrey, The Guardian, 2015)."
+ ]
+}
