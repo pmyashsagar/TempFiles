@@ -187,6 +187,24 @@ class Doc:
 
 
 # ---------------------------------------------------------------- resources
+
+# pipeline patch: board / paper / relief textures are fine detail that moves with the camera in every frame, which a
+# 9.5 MB upload cannot keep (SSIM fell to 0.96 on map shots). CINEMATIC_TEXTURE (0..1, default 0.45) scales their
+# contrast around the mean colour and blurs them slightly. 1.0 = the skill's original look. Photos are never touched.
+TEXTURE_KEYS = {"paper.png", "relief.png", "cork_dark.png", "cork.png", "slate.png", "charcoal.png", "studio.png",
+                "blueprint.png", "night.png"}
+
+
+def soften_texture(im, key):
+    k = float(os.environ.get("CINEMATIC_TEXTURE", "0.45"))
+    if key not in TEXTURE_KEYS and not key.startswith(("board", "tex_")) or k >= 1.0:
+        return im
+    from PIL import ImageFilter
+    a = np.asarray(im.filter(ImageFilter.GaussianBlur(radius=2.5 * (1 - k) + 0.5)), np.float32)
+    mean = a[..., :3].reshape(-1, 3).mean(0)
+    a[..., :3] = mean + (a[..., :3] - mean) * k
+    return Image.fromarray(np.clip(a, 0, 255).astype(np.uint8), "RGBA")
+
 class Res:
     """Per-process cache of images and fonts. Images are downscaled to what the render size can show."""
 
@@ -206,6 +224,7 @@ class Res:
             if not path.exists():
                 raise SystemExit(f"image {key!r} not found at {path}: run prep_assets.py")
             im = Image.open(path).convert("RGBA")
+            im = soften_texture(im, key)
             lim = int(min(max_side or 3200, 2200) * max(self.scale, 0.35))
             if max(im.size) > lim:
                 im.thumbnail((lim, lim), Image.LANCZOS)
