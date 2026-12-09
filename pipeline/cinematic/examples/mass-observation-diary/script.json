@@ -1,4 +1,5 @@
-{"title": "Twelve Million Ordinary Words",
+{
+ "title": "Twelve Million Ordinary Words",
  "fact_notes": [
   "All facts from https://itsmynotebook.com/blog/mass-observation-diary (which cites the Mass Observation Archive and Wikipedia).",
   "Mass-Observation founded 1937; August 1939 invitation to keep a day-to-day diary, no special instructions; about 480 responded.",
@@ -6,20 +7,147 @@
   "Wrote for Mass Observation from 1939 until 1966; around twelve million words; one of the longest diaries in English.",
   "Her writing includes the bombing of Barrow in April 1941.",
   "Photo P01: blue plaque at the founding headquarters of Mass-Observation, CC BY-SA 4.0, Spudgun67. Not a photo of Nella Last.",
-  "Rejected: File:Nella Last.jpg (tagged CC0 but credited to Telegraph Media: licence doubtful)."],
+  "Rejected: File:Nella Last.jpg (tagged CC0 but credited to Telegraph Media: licence doubtful).",
+  "Value steps are the article's own 'borrow her approach tonight' list: date + who you are today; three ordinary things (what you ate, who you spoke to, what the weather did); one thing nobody else would notice; keep it for a week.",
+  "'Meals, errands, neighbours, weather, worries' and 'she kept going and wrote what was in front of her' are from the article."
+ ],
  "takes": [
-  {"take": "T01_hook", "lines": [
-   {"id": 1, "text": "One housewife wrote twelve million words about ordinary days.", "spoken": "One housewife wrote twelve million words about ordinary days.", "hero": "counter 12,000,000 over a cut-paper woman writing", "typed": "12,000,000 WORDS", "gap_after": 0.4},
-   {"id": 2, "text": "It started with a request anyone could answer.", "spoken": "It started with a request anyone could answer.", "hero": "date AUGUST 1939", "typed": "AUGUST 1939"}]},
-  {"take": "T02_call", "lines": [
-   {"id": 3, "text": "In August 1939, Mass Observation asked the British public to keep a diary.", "spoken": "In August nineteen thirty-nine, Mass Observation asked the British public to keep a diary.", "hero": "P01 plaque", "typed": ""},
-   {"id": 4, "text": "No rules. No special form.", "spoken": "No rules. No special form.", "hero": "NO RULES", "typed": "NO RULES"},
-   {"id": 5, "text": "About 480 people said yes.", "spoken": "About four hundred and eighty people said yes.", "hero": "counter 480 and a crowd of cut-paper people", "typed": "480", "gap_after": 0.4}]},
-  {"take": "T03_nella", "lines": [
-   {"id": 6, "text": "One was Nella Last, a housewife in Barrow-in-Furness.", "spoken": "One was Nella Last, a housewife in Barrow in Furness.", "hero": "map of Britain, marker on Barrow", "typed": "BARROW-IN-FURNESS"},
-   {"id": 7, "text": "She headed her first page: Housewife, 49.", "spoken": "She headed her first page: Housewife, forty-nine.", "hero": "diary page recreation, heading highlighted", "typed": ""},
-   {"id": 8, "text": "She kept writing through the war, the bombing of Barrow, until 1966.", "spoken": "She kept writing through the war, the bombing of Barrow, until nineteen sixty-six.", "hero": "map glow on Barrow, 1939 to 1966", "typed": "1939-1966", "gap_after": 0.5}]},
-  {"take": "T04_end", "lines": [
-   {"id": 9, "text": "Not because her days were special. Because she wrote them down.", "spoken": "Not because her days were special. Because she wrote them down.", "hero": "counter back to 12,000,000", "typed": ""},
-   {"id": 10, "text": "Send this to someone who keeps a diary.", "spoken": "Send this to someone who keeps a diary.", "hero": "end card", "typed": ""},
-   {"id": 11, "text": "Your ordinary days count too.", "spoken": "Your ordinary days count too.", "hero": "end card", "typed": ""}]}]}
+  {
+   "take": "T01_hook",
+   "lines": [
+    {
+     "id": 1,
+     "text": "One housewife wrote twelve million words about ordinary days.",
+     "spoken": "One housewife wrote twelve million words about ordinary days.",
+     "hero": "counter 12,000,000 over a cut-paper woman writing",
+     "typed": "12,000,000 WORDS",
+     "gap_after": 0.4
+    },
+    {
+     "id": 2,
+     "text": "Her diary is kept in an archive today. And her method is simple enough to copy tonight.",
+     "spoken": "Her diary is kept in an archive today. And her method is simple enough to copy tonight.",
+     "hero": "AUGUST 1939 title",
+     "typed": ""
+    }
+   ]
+  },
+  {
+   "take": "T02_story",
+   "lines": [
+    {
+     "id": 3,
+     "text": "In August 1939, Mass Observation asked the British public to keep a diary.",
+     "spoken": "In August nineteen thirty-nine, Mass Observation asked the British public to keep a diary.",
+     "hero": "P01 plaque",
+     "typed": ""
+    },
+    {
+     "id": 4,
+     "text": "No rules. No special form.",
+     "spoken": "No rules. No special form.",
+     "hero": "NO RULES",
+     "typed": "NO RULES"
+    },
+    {
+     "id": 5,
+     "text": "About 480 people said yes.",
+     "spoken": "About four hundred and eighty people said yes.",
+     "hero": "480 counter + crowd",
+     "typed": "480",
+     "gap_after": 0.4
+    },
+    {
+     "id": 6,
+     "text": "One was Nella Last, a housewife in Barrow-in-Furness.",
+     "spoken": "One was Nella Last, a housewife in Barrow in Furness.",
+     "hero": "map, Barrow",
+     "typed": "BARROW"
+    },
+    {
+     "id": 7,
+     "text": "She headed her first page: Housewife, 49.",
+     "spoken": "She headed her first page: Housewife, forty-nine.",
+     "hero": "recreated page, heading highlighted",
+     "typed": ""
+    },
+    {
+     "id": 8,
+     "text": "Then she wrote what was in front of her. Meals, errands, neighbours, weather, worries.",
+     "spoken": "Then she wrote what was in front of her. Meals, errands, neighbours, weather, worries.",
+     "hero": "words land on the page",
+     "typed": ""
+    },
+    {
+     "id": 9,
+     "text": "Through the war and the bombing of Barrow, she kept going until 1966.",
+     "spoken": "Through the war and the bombing of Barrow, she kept going until nineteen sixty-six.",
+     "hero": "map glow on Barrow, 1939-1966",
+     "typed": "1939 - 1966",
+     "gap_after": 0.5
+    }
+   ]
+  },
+  {
+   "take": "T03_value",
+   "lines": [
+    {
+     "id": 10,
+     "text": "Her diary matters because she kept going, not because her days were special.",
+     "spoken": "Her diary matters because she kept going, not because her days were special.",
+     "hero": "counter 12,000,000 beside the page",
+     "typed": "",
+     "gap_after": 0.4
+    },
+    {
+     "id": 11,
+     "text": "Try it tonight.",
+     "spoken": "Try it tonight.",
+     "hero": "steps card",
+     "typed": ""
+    },
+    {
+     "id": 12,
+     "text": "First, write the date and who you are today. Teacher, 34.",
+     "spoken": "First, write the date and who you are today. Teacher, thirty-four.",
+     "hero": "step 1 ticks",
+     "typed": ""
+    },
+    {
+     "id": 13,
+     "text": "Then three ordinary things: what you ate, who you spoke to, what the weather did.",
+     "spoken": "Then three ordinary things: what you ate, who you spoke to, what the weather did.",
+     "hero": "step 2 ticks",
+     "typed": ""
+    },
+    {
+     "id": 14,
+     "text": "Last, one thing you noticed that nobody else would.",
+     "spoken": "Last, one thing you noticed that nobody else would.",
+     "hero": "step 3 ticks",
+     "typed": "",
+     "gap_after": 0.4
+    }
+   ]
+  },
+  {
+   "take": "T04_close",
+   "lines": [
+    {
+     "id": 15,
+     "text": "Save this, and try it for a week.",
+     "spoken": "Save this, and try it for a week.",
+     "hero": "end card",
+     "typed": ""
+    },
+    {
+     "id": 16,
+     "text": "That's how ordinary days become twelve million words.",
+     "spoken": "That's how ordinary days become twelve million words.",
+     "hero": "end card",
+     "typed": ""
+    }
+   ]
+  }
+ ]
+}

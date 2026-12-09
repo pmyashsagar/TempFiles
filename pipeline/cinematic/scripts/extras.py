@@ -1,6 +1,6 @@
 """Pipeline additions for history films (pmyashsagar/TempFiles). Import in scene.py next to engine:
 
-    from extras import PolyRoute, Glow, Tag, Figure, Crowd, BrandCard, NB
+    from extras import PolyRoute, Glow, Tag, Figure, Crowd, StepsCard, BrandCard, NB
 
   PolyRoute(points, t_in)        a line through many world points that draws on (a front line, a coast road, a voyage)
   Glow(points, t_in)             warm lights switching on one by one (lanterns, candles, windows)
@@ -8,6 +8,7 @@
   Figure(x, y, h, t_in, ...)     an animated cut-paper person (soldier, writer, traveller): stands, walks, waves, writes.
                                  Use these when Wikimedia has no right photo; never present them as real people.
   Crowd(x0, x1, y, n, t_in, ...) a row of Figures (two armies, a queue, a family)
+  StepsCard(x, y, t_in, title, steps)  the value beat: 2-3 steps from the article, ticked on their spoken words
   BrandCard(x, y, t_in, cta)     the It's My Notebook end card: cream dotted paper, Kalam title, the site, one CTA line
   NB                             the brand colours (cream, ink, mustard, tomato, teal)
 
@@ -281,4 +282,73 @@ class BrandCard(Item):
         draw_text(c, res, "itsmynotebook.com", 0, H * 0.06 + W * 0.058, W * 0.07, "nbcap", NB["ink"], ta, 0.0, "center")
         ca = a * ramp(t, self.t_in + 0.9, 0.4)
         draw_text(c, res, self.cta, 0, H * 0.36, W * 0.055, "nbcap", (110, 98, 84), ca, 0.0, "center")
+        c.restore()
+
+
+def _wrap(res, text, size, font, max_w):
+    words, lines, cur = text.split(), [], ""
+    for w in words:
+        t = (cur + " " + w).strip()
+        if cur and text_width(res, t, size, font) > max_w:
+            lines.append(cur); cur = w
+        else:
+            cur = t
+    if cur:
+        lines.append(cur)
+    return lines
+
+
+class StepsCard(Item):
+    """The value beat: a cream dotted notebook card with a Kalam heading and 2-3 steps from the article, each with a
+    checkbox that ticks on its spoken word. steps = [(text, t_tick), ...]; keep each step under ~45 characters.
+    Width w world px (2900 fills a 9:16 frame at zoom ~1.15). Keep the camera on it while the steps are spoken."""
+    z = 95
+
+    def __init__(self, x, y, t_in, title, steps, w=2900, t_out=None, sfx=True):
+        super().__init__(t_in, t_out, None, sfx)
+        self.x, self.y, self.title, self.steps, self.w = x, y, title, list(steps), w
+
+    def bounds(self, res):
+        return skia.Rect.MakeXYWH(self.x - self.w, self.y - self.w * 1.5, self.w * 2, self.w * 3)
+
+    def cues(self):
+        return [("pop", self.t_in, 0.5, {})] + [("pencil", t, 0.4, {"dur": 0.3}) for _, t in self.steps]
+
+    def draw(self, c, res, t):
+        u = ease_out_cubic(ramp(t, self.t_in, 0.5)); a = ramp(t, self.t_in, 0.2) * self.fade(t)
+        if a <= 0:
+            return
+        W = self.w; ts = W * 0.062; tw = W * 0.78
+        blocks = [_wrap(res, s, ts, "nbcap", tw) for s, _ in self.steps]
+        line_h = ts * 1.3
+        H = W * 0.24 + sum(len(b) * line_h + ts * 0.9 for b in blocks) + W * 0.06
+        c.save(); c.translate(self.x, self.y + (1 - u) * 160); c.rotate(1.2 * (1 - u) - 0.8)
+        r = skia.Rect.MakeXYWH(-W / 2, -H / 2, W, H)
+        c.save(); c.translate(20, 40); c.drawRoundRect(r, 30, 30, paint((0, 0, 0), 0.5 * a, blur=50)); c.restore()
+        c.drawRoundRect(r, 30, 30, paint(NB["cream"], a))
+        c.save(); c.clipRect(r)
+        dp = paint(NB["paper_dot"], 0.7 * a); yy = -H / 2 + 35
+        while yy < H / 2:
+            xx = -W / 2 + 35
+            while xx < W / 2:
+                c.drawCircle(xx, yy, 5, dp); xx += 70
+            yy += 70
+        c.restore()
+        c.save(); c.translate(0, -H / 2 + 10); c.rotate(-2)
+        c.drawRect(skia.Rect.MakeXYWH(-200, -44, 400, 88), paint(NB["mustard"], 0.85 * a)); c.restore()
+        draw_text(c, res, self.title, -W / 2 + W * 0.08, -H / 2 + W * 0.16, W * 0.085, "nbtitle", NB["ink"], a, 0.0, "left")
+        y = -H / 2 + W * 0.24 + ts
+        bx = -W / 2 + W * 0.08; box = ts * 0.95
+        for (text, tt), lines in zip(self.steps, blocks):
+            sa = a * ramp(t, tt - 0.6, 0.35)
+            c.drawRoundRect(skia.Rect.MakeXYWH(bx, y - box * 0.85, box, box), 10, 10, paint(NB["ink"], 0.8 * sa, stroke=7))
+            k = ease_out_cubic(ramp(t, tt, 0.3))
+            if k > 0:
+                p = skia.Path(); p.moveTo(bx + box * 0.18, y - box * 0.4); p.lineTo(bx + box * 0.42, y - box * 0.12)
+                p.lineTo(bx + box * 0.95, y - box * 1.05)
+                tp = paint(NB["tomato"], a, stroke=14); tp.setStrokeCap(skia.Paint.kRound_Cap); tp.setStrokeJoin(skia.Paint.kRound_Join)
+                c.drawPath(partial_path(p, k), tp)
+            for j, ln in enumerate(lines):
+                draw_text(c, res, ln, bx + box * 1.6, y + j * line_h, ts, "nbcap", NB["ink"], sa, 0.0, "left")
+            y += len(lines) * line_h + ts * 0.9
         c.restore()

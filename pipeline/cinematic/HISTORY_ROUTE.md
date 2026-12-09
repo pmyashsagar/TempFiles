@@ -22,19 +22,31 @@ The lemo library from section 1 is still needed: `lib/.venv` (edge-tts, Kokoro f
 Run every cinematic script as `/root/cine/bin/python $C/scripts/<script>.py --project /root/films/<slug> ...`.
 The scripts are a patched copy of github.com/Moh4696/cinematic-skill (MIT, see `$C/LICENSE`); the patches are noted at the top of each changed file.
 
-## 2. Script with the ig-reel method (write it yourself; do not skip a step)
-Length: SHORT (order 1) = 35-45 s = 95-120 spoken words; STANDARD (order 2) = 60-80 s = 160-210 words. Never over 90 s.
-1. Find the ONE specific true thing in the article (a name, a date, a number, a line someone wrote). Every fact must be in the article.
-2. Write THREE hooks with different formulas (surprising fact, "this should not exist", time collapse, cost/stakes, nobody tells you,
-   a question), each spoken line 5-12 words. Score each 0-2 on: length, specificity (names/numbers), stakes, payload in the first
-   3 words, speaks to the viewer. Keep the best (>= 7/10) and write the others in `beats.md` with their scores.
-3. Shape: HOOK 0-2 s (the claim, picture already on screen) -> STAKE by 7 s (why the viewer should care, one line) -> BODY, one idea
-   per line, a new picture/move every line (no line over 4 s) -> PAYOFF (what the hook promised) -> ONE ASK ("Send this to someone
-   who still writes letters", or "Save this") -> LOOP line that echoes a hook word so the replay lands.
-4. Plain spoken English, contractions, short lines, no em dashes, no stock phrases ("in a world", "let's dive in", "little did").
-   Numbers in `spoken` as words. A quote from a real letter goes on its own line with `"quote": true` (read in a second voice).
-5. Mention the brand: the last line before the ask ties the story to writing today, and the end card shows It's My Notebook +
-   itsmynotebook.com (spoken: "itsmynotebook dot com" only in the CTA line if it fits the time).
+## 2. Script: well written, and useful (owner rule 2026-12-09; ig-reel method)
+Owner: "keep the video length < 90 s but the content should be well written and it should help users to get some value out
+of it." So length follows the content (usually 50-85 s, about 130-220 spoken words), NEVER over 90 s, and every film must
+leave the viewer with something they can use tonight. A story with no takeaway fails QA, however good it looks.
+1. Read the whole article. Note (a) the ONE specific true thing that makes the hook (a name, a date, a number, a line someone
+   wrote) and (b) the VALUE: the practical lesson or steps the article gives (most history posts end with "what you can take
+   from it" / "try this tonight"). Every fact and every step must be in the article.
+2. Write THREE hooks with different formulas (surprising fact, "this should not exist", time collapse, cost/stakes, nobody tells
+   you, a question), each spoken line 5-12 words. Score each 0-2 on: length, specificity (names/numbers), stakes, payload in the
+   first 3 words, speaks to the viewer. Keep the best (>= 7/10) and write all three with scores in `beats.md`.
+3. Shape (about 55% story, 35% value, 10% close):
+   HOOK 0-2 s (the claim, picture already on screen) -> STAKE by 7 s (why the viewer should care) -> STORY, one idea per line,
+   a new picture or move every line (no line over 4 s) -> THE LESSON in one plain line (what this person's habit teaches) ->
+   TRY THIS: 2-3 concrete steps from the article, one line each, shown on a `StepsCard` (extras.py) that ticks each step on
+   its spoken word -> ONE ASK ("Save this for tonight" when there are steps; "Send this to ...") -> LOOP line echoing a hook word.
+4. Writing quality, check every line before recording:
+   - Read it aloud: it must sound like a person talking to a friend. Contractions, short sentences, one breath per line.
+   - Each line must either move the story or give value. Cut anything that only sounds nice.
+   - Specific over general: "what you ate, who you spoke to, what the weather did" beats "write about your day".
+   - No em dashes, no stock phrases ("in a world", "let's dive in", "little did", "a testament to", "timeless").
+   - No recap of what was just said. No intro, no greeting.
+   - Numbers in `spoken` as words. A quote from a real letter or diary goes on its own line with `"quote": true` (second voice).
+   - The value test: after watching, could a viewer do one thing differently tonight? If not, rewrite steps 3-4.
+5. Brand: the steps lead naturally to writing today; the end card shows It's My Notebook + itsmynotebook.com (spoken only in the
+   ask line, and only if it fits).
 Write `script.json` (takes -> lines with id, text, spoken, hero, typed, optional quote), then `make_beats.py`; fix every lint warning.
 
 ## 3. Pictures: real first, animated fallback
