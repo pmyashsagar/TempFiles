@@ -33,13 +33,13 @@ def build_film(doc):
     shot(0.0, 0, HOOK_Y + 900, 1.05, -0.8, radius=2600, strength=0.55)
     shot(E(1), 0, HOOK_Y + 1300, 0.98, -0.3, radius=2900, strength=0.5)
     shot(E(2) - 0.2, 0, HOOK_Y + 1500, 1.0, -0.1, radius=2900, strength=0.5)
-    shot(L(3) + 0.3, 0, AUG_Y + 900, 0.95, 0.3, radius=2600, strength=0.5)
+    shot(L(3) + 0.3, 0, AUG_Y + 1700, 0.93, 0.3, radius=2600, strength=0.5)
 
     # ---------------------------------------------------------------- THE CALL (3-5)
-    film.add(Print("P01", 0, PLQ_Y, 2300, rot=-1.5, t_in=W(3, "Mass") - 0.1, label="MASS-OBSERVATION HQ PLAQUE", label_t=W(3, "diary")))
+    film.add(Print("P01", 0, PLQ_Y, 2300, rot=-1.5, t_in=L(3) + 0.3, label="MASS-OBSERVATION HQ PLAQUE", label_t=W(3, "diary")))
     film.add(BigText("NO RULES", 0, RULES_Y, 560, W(4, "rules") - 0.08, rgb=WHITE, hit=0.45))
     film.add(PenMark("underline", 0, RULES_Y + 380, 2300, 40, t_in=W(4, "special") - 0.1, dur=0.4, width=30, seed=5, rgb=HILITE))
-    film.add(Counter(0, N480_Y, 760, 480, W(5, "four") - 0.12, dur=0.9, prefix="", caption="SAID YES"))
+    film.add(Counter(0, N480_Y, 760, 480, L(5) - 0.1, dur=1.2, prefix="", caption="SAID YES"))
     film.add(Crowd(-1500, 1500, N480_Y + 2600, 7, W(5, "people") - 0.2, h=1100, hat="none", coat="long", seed=11))
     film.add(Crowd(-1300, 1300, N480_Y + 3700, 6, W(5, "yes") - 0.2, h=1100, hat="bonnet", coat="dress", seed=21))
 
