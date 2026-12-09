@@ -73,6 +73,10 @@ Start from the reference: `$C/examples/christmas-truce-1914/scene.py` (the owner
   * Map labels: short names (BARROW, not BARROW-IN-FURNESS), on the side with open sea, and frame the camera so the whole
     label is inside x 60..860 of the 1080 frame.
   * Titles that sit above a hero need `t_out`, or they hang at the top edge of the next shots.
+  * Never sweep back across the whole board for the payoff line: the move takes ~1.5 s of blur and the payoff is lost.
+    Repeat the key number or title NEXT to the last hero instead, and put the BrandCard just below it (~4000 world px).
+  * Check the contact sheet of the FINISHED master every 3 s (`fps=1/3`), not only the per-line probes: the moves
+    between lines are where the empty frames hide.
   * A Wikimedia file whose licence does not fit its author (e.g. "CC0" credited to a newspaper) is doubtful: skip it and use
     a `Figure` for that person.
 - Probe every line: `render.py --probe <one t per line, plus the gaps between lines> --size 540x960` and LOOK at every still (skill self-review list).
