@@ -734,9 +734,13 @@
    "cover": false
   },
   "ig_story": {
-   "status": "attempted",
+   "status": "posted",
+   "via": "zernio",
    "post_id": "6b18aef7df3ca3ca32665a69",
-   "at": "2026-12-09T01:29:28Z"
+   "platform_id": "18144018805727600"
+  },
+  "ig_carousel": {
+   "status": "pending"
   }
  },
  "family-time-capsule-letter": {
@@ -747,6 +751,35 @@
   "hook_type": "question",
   "style": "sketchnote (how-to)",
   "branch": "v-20261209-family-time-capsule-letter",
-  "length_s": 76.9
+  "length_s": 76.9,
+  "instagram": {
+   "via": "zernio",
+   "post_id": "6b18b142ca20472afe092a61",
+   "platform_id": "17920671330474515",
+   "permalink": "https://www.instagram.com/reel/DgtazbIIOIL/",
+   "cover": true
+  },
+  "youtube": {
+   "via": "zernio",
+   "post_id": "6b18b14550db9f9188324396",
+   "video_id": "csRwvKjDV9U",
+   "url": "https://www.youtube.com/watch?v=csRwvKjDV9U",
+   "status": "PUBLISHED",
+   "ai_label": true,
+   "cover": true
+  },
+  "facebook": {
+   "via": "zapier",
+   "id": "1883347419747673",
+   "cover": false
+  },
+  "ig_story": {
+   "status": "attempted",
+   "post_id": "6b18b1b2936d42e7360e4633",
+   "at": "2026-12-09T01:41:07Z"
+  },
+  "ig_carousel": {
+   "status": "pending"
+  }
  }
 }
