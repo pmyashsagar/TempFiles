@@ -4,3 +4,4 @@ lib/core/audio/instruments/
 lib/core/audio/__pycache__/
 lib/core/tts/*.onnx
 lib/core/tts/*.bin
+**/__pycache__/
