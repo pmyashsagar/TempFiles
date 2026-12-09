@@ -54,7 +54,7 @@ Write `script.json` (takes -> lines with id, text, spoken, hero, typed, optional
 ## 4. Voice
 `lib/.venv/bin/python -I $C/voice.py /root/films/<slug>` (edge-tts: even days en-GB-RyanNeural, odd days en-US-AndrewNeural; quote
 lines en-GB-SoniaNeural; any line edge-tts cannot do falls back to offline Kokoro automatically). Then
-`split_takes.py --gap 0.22 --take-gap 0.45` and `build_narration.py`. Listen-check: every line `split_takes.py` flags must be fixed.
+`split_takes.py --gap 0.22 --take-gap 0.45` and `build_narration.py --lead 0.3` (the first word must start by 0.4 s; the default lead is 0.9 s). Listen-check: every line `split_takes.py` flags must be fixed.
 
 ## 5. Scene (scene.py)
 Start from the reference: `$C/examples/christmas-truce-1914/scene.py` (the owner-approved film). Rules on top of the skill's:
@@ -65,7 +65,17 @@ Start from the reference: `$C/examples/christmas-truce-1914/scene.py` (the owner
   every line. At least: one map beat with a route or front line, one document/letter beat with highlights, one big number or date.
 - End: `BrandCard(0, END_Y, W(last, "<word>") - 0.2, cta="<one short ask>")` from `extras.py`, camera zoom ~1.2 on it for the last
   2-3 s. No other end text.
-- Probe every line: `render.py --probe <one t per line> --size 540x960` and LOOK at every still (skill self-review list).
+- Lessons from the 2026-12-09 dry run (mass-observation-diary), each one an empty or broken frame that probes caught:
+  * A line under ~1.5 s needs a HOLD key: `shot(E(n) + 0.1, <same place>)`, or the camera is already gliding to the next
+    cluster and the hero is off frame.
+  * Put consecutive clusters next to each other (left/right of the map, not far below it). A long move over bare board
+    shows an empty dark frame for half a second.
+  * Map labels: short names (BARROW, not BARROW-IN-FURNESS), on the side with open sea, and frame the camera so the whole
+    label is inside x 60..860 of the 1080 frame.
+  * Titles that sit above a hero need `t_out`, or they hang at the top edge of the next shots.
+  * A Wikimedia file whose licence does not fit its author (e.g. "CC0" credited to a newspaper) is doubtful: skip it and use
+    a `Figure` for that person.
+- Probe every line: `render.py --probe <one t per line, plus the gaps between lines> --size 540x960` and LOOK at every still (skill self-review list).
   Fix: cut-off labels, text on text, dark-on-dark, empty frames, a spotlight left behind.
 
 ## 6. Sound, render, subtitles
