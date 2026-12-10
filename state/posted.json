@@ -17,7 +17,7 @@
    "post_id": "1470896674442200"
   }
  },
- "_last_run": "2026-12-09T00:54:56Z",
+ "_last_run": "2026-12-10T00:56:51Z",
  "december-journaling-prompts": {
   "status": "considered",
   "date": "2026-11-27"
@@ -788,6 +788,86 @@
    "post_id": "6b18b716394e1093bc42958d",
    "platform_id": "18114165827621560",
    "permalink": "https://www.instagram.com/p/DgtdvdkiDw7/"
+  }
+ },
+ "what-to-write-in-journal-gift": {
+  "status": "considered",
+  "date": "2026-12-10"
+ },
+ "career-wins-journal": {
+  "status": "considered",
+  "date": "2026-12-10"
+ },
+ "lighthouse-keepers-log": {
+  "status": "staged",
+  "date": "2026-12-10",
+  "branch": "v-20261210-lighthouse-keepers-log",
+  "order": 1,
+  "style": "cinematic (cut-paper, no photos)",
+  "experiment": "duration=70-90",
+  "hook_type": "stakes",
+  "duration_s": 76.4,
+  "instagram": {
+   "via": "zernio",
+   "zernio_post_id": "6b1a04ac41848dbded864d1f",
+   "media_id": "18172510717465985",
+   "permalink": "https://www.instagram.com/reel/DgwAiCHBjQg/",
+   "cover": true
+  },
+  "youtube": {
+   "via": "zernio",
+   "zernio_post_id": "6b1a04b54eaf46b93e402fc9",
+   "video_id": "CWv58lD6FV0",
+   "url": "https://www.youtube.com/watch?v=CWv58lD6FV0",
+   "status": "published",
+   "ai_label": true,
+   "cover": true
+  },
+  "facebook": {
+   "via": "zapier",
+   "post_id": "1161315642938162",
+   "cover": false
+  },
+  "ig_story": {
+   "status": "posted",
+   "via": "zernio",
+   "zernio_post_id": "6b1a05039082474ed7ce0e93"
+  }
+ },
+ "year-in-review-journal": {
+  "status": "staged",
+  "date": "2026-12-10",
+  "branch": "v-20261210-year-in-review-journal",
+  "order": 2,
+  "style": "sketchnote",
+  "experiment": "duration=70-90",
+  "hook_type": "surprise",
+  "duration_s": 70.2,
+  "instagram": {
+   "via": "zernio",
+   "zernio_post_id": "6b1a07304102d2f9315a216d",
+   "media_id": "18132541717857062",
+   "permalink": "https://www.instagram.com/reel/DgwB0nQxnSI/",
+   "cover": true
+  },
+  "youtube": {
+   "via": "zernio",
+   "zernio_post_id": "6b1a07330b20c256c5761450",
+   "video_id": "iUjMu6rRd1M",
+   "url": "https://www.youtube.com/watch?v=iUjMu6rRd1M",
+   "status": "published",
+   "ai_label": true,
+   "cover": true
+  },
+  "facebook": {
+   "via": "zapier",
+   "post_id": "2359259864832564",
+   "cover": false
+  },
+  "ig_story": {
+   "status": "submitted",
+   "via": "zernio",
+   "zernio_post_id": "6b1a07fcff8053252c05c9cf"
   }
  }
 }
