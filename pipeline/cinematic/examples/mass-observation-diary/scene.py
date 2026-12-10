@@ -27,8 +27,8 @@ def build_film(doc):
     film.add(Figure(-250, HOOK_Y + 1900, 1900, -1.0, hat="none", coat="dress", write=(0.0, E(1)), face=1, seed=4))
     film.add(PaperDoc(900, HOOK_Y + 1300, 1100, 800, rot=4.0, t_in=-1.0, rows=6, pin=False))
     # the hook is a promise to the viewer, on screen from frame 1 and gone before the story starts (line 3)
-    film.add(HookCard(0, HOOK_Y - 1300, 0.0, ["1939 diary method", "start it tonight"], hi=1, size=400, t_out=E(1) + 0.2))
-    film.add(Counter(0, HOOK_Y - 900, 640, 12000000, L(2) + 0.05, dur=2.2, caption="WORDS"))
+    film.add(HookCard(0, HOOK_Y - 1300, 0.0, ["1939 diary method", "start it tonight"], hi=1, size=400, t_out=E(1) - 0.1))
+    film.add(Counter(0, HOOK_Y - 900, 640, 12000000, L(2) + 0.35, dur=1.9, caption="WORDS"))
     film.add(BigText("AUGUST 1939", 0, AUG_Y, 520, W(3, "August") - 0.1, rgb=DARK, bar=HILITE, bar_h=0.92, shadow=False, hit=0.35, t_out=E(3) + 0.6))
 
     shot(0.0, 0, HOOK_Y + 500, 1.05, -0.8, radius=3200, strength=0.4)
