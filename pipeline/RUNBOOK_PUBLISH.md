@@ -54,6 +54,33 @@ Zernio connector (tools `mcp__Zernio__*`; load schemas with ToolSearch `select:m
 - If the Zernio tools are not available in the session (connector not attached to the routine), skip to the next option and say so in the notification.
 - Windsor timeouts (observed repeatedly): a timeout is NOT a failure. Check Zernio `posts_list`/analytics and Windsor get_data (3 checks over ~5 minutes) before using another service; if a duplicate may have been created, record it in state ("possible_duplicate") and mention it in the notification.
 
+## 2b-2. ZERNIO API v2 (added 2026-12-10; v1 is supported until 2027-03-07, then the v1 connector URL switches to v2 by itself)
+If the session has the v2 connector (tools `mcp__Zernio_MCP__*`: create_post, get_post, list_posts, get_post_metrics, validate_media,
+search_operations, call_operation; load with ToolSearch `select:...`), use it INSTEAD of the v1 `mcp__Zernio__*` calls above. If it is
+missing or a v2 call fails with a non-retryable error before anything was created, use the v1 calls above as before. Same accounts:
+Instagram `6b0980a733e982d064533e8b`, YouTube `6b098156cc1f25f7624e53b8`. Tested 2026-12-10 with validatePost (no posting):
+- BEFORE every post: `call_operation` `validatePost` with the same body as below. It checks every destination without publishing and refuses
+  unknown fields. Post only when `valid: true`.
+- Reel + cover: `create_post` body `{content: meta.instagram_caption, mediaItems:[{type:"video", url:<video raw URL>, thumbnail:<cover raw URL>}],
+  platforms:[{platform:"instagram", accountId:"6b0980a733e982d064533e8b"}], publishNow:true}`, `idempotencyKey:"reel-<date>-<slug>"`.
+- YouTube Short: `create_post` body `{content: youtube.description, tags: youtube.tags, mediaItems:[{type:"video", url, thumbnail:<cover>}],
+  platforms:[{platform:"youtube", accountId:"6b098156cc1f25f7624e53b8", platformOptions:{title: youtube.title, visibility:"public",
+  madeForKids:false, containsSyntheticMedia:true, categoryId:"27"}}], publishNow:true}`, `idempotencyKey:"yt-<date>-<slug>"`. The AI label is
+  `containsSyntheticMedia:true` and stays mandatory.
+- Story: `create_post` body `{content:"", mediaItems:[{type:"image", url:<cover>}], platforms:[{platform:"instagram", accountId:...,
+  platformOptions:{contentType:"story"}}], publishNow:true}`, `idempotencyKey:"story-<date>-<slug>"`.
+- Carousel: `create_post` with the slide images in order as `mediaItems` (type image), content = meta.carousel.caption,
+  `idempotencyKey:"carousel-<date>-<slug>"`.
+- A post that answers a job (202): follow it with `get_job` until it succeeds or fails. Then `get_post` (postId) shows each platform's
+  `status`, `platformPostId` and `platformPostUrl`: record those in state. After a timeout, send the SAME idempotencyKey again: it returns the
+  first result instead of a second post (never a new key for the same post).
+- Thumbnail missing after a YouTube upload: `call_operation` `createYouTubeVideoEdit` (accountId, videoId = platformPostId) with the cover.
+- Insights (RUNBOOK_CREATE 0b): `get_post_metrics` with accountId and fromDate/toDate (YYYY-MM-DD); page with `cursor` = `pagination.nextCursor`
+  while `hasMore`. Metrics include reach, views, saves, shares, averageWatchTime, skipRate.
+- Best time to post has NO v2 operation yet: keep the v1 `analytics_get_best_time_to_post` call while the v1 connector exists; after
+  2027-03-07 skip it (posting time stays ~01:00-02:00 UTC, which LEARNINGS already confirms).
+- Errors: branch on `error.code`; retry only when `error.retryable` is true (wait `Retry-After` on 429). v2 ids are `id`, not `_id`.
+
 ## 2c. METADATA RULES (effective 2026-12-01; use them when writing the post from meta.json, do not pad with extra hashtags)
 - Instagram: caption = meta.instagram_caption. Keyword-first line 1, one ask (save/share), link line, then 3-5 specific hashtags only (never 12-15). Cover as before.
 - YouTube: title starts with the search phrase and ends with #Shorts; description line 1 = one sentence with the keywords, line 2 = the blog link, then at most 3 hashtags (YouTube shows the first 3); 4-6 tags; AI label still mandatory; thumbnail = cover.jpg (channel is phone-verified since 2026-11-30, so thumbnails now apply; if a thumbnail is missing after upload, call Zernio `posts_update_post_metadata` platform=youtube thumbnail_url=<cover url>).
