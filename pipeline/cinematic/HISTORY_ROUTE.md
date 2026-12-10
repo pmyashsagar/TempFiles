@@ -33,7 +33,23 @@ leave the viewer with something they can use tonight. A story with no takeaway f
    you, a question), each spoken line 5-12 words. Score each 0-2 on: length, specificity (names/numbers), stakes, payload in the
    first 3 words, speaks to the viewer. Keep the best (>= 7/10) and write all three with scores in `beats.md`.
 3. Shape (about 55% story, 35% value, 10% close):
-   HOOK 0-2 s (the claim, picture already on screen) -> STAKE by 7 s (why the viewer should care) -> STORY, one idea per line,
+   HOOK 0-3.5 s, SEPARATE FROM THE STORY (owner feedback 2026-12-10, after the lighthouse film: "the hook got dissolved in the
+   story itself ... it seemed like the story has already started. That's why it is not getting any traction"):
+   - The first spoken line is a PROMISE TO THE VIEWER, not the first event of the story. It names the topic in plain search
+     words and what the viewer gets, and speaks to "you": "Here's a diary method from 1939 that you can start tonight."
+     "This lighthouse keeper's three-line log is the easiest journal you'll ever keep." NEVER open on a story sentence
+     ("The sea took her house." / "In 1856, ..."): that reads as if the video started without you.
+   - On screen from FRAME 1: a `HookCard` (extras.py), 2 lines of <= 4 words in Kalam, the payoff line on the mustard bar
+     ("1939 diary method" / "start it tonight"), size ~400 at zoom ~1 so it fills ~85% of the width, in the upper third
+     (y 230-900 px of the frame). `film.fade_in = 0.0` and every item in the first shot already on screen at t=0 (t_in < 0):
+     frame 1 is the thumbnail many viewers decide on. The card leaves at E(1)+0.2, before the story starts.
+   - Line 2 is the STAKE (why it matters: the number, the cost, the result). The story starts on line 3 with a clear marker:
+     a date or place card ("AUGUST 1939", "JANUARY 1856") and a camera move to a new cluster, so the viewer sees the switch.
+   - Hook test (QA, must pass): watch only the first 2 s MUTED. Do you know (a) the topic and (b) what you will get by
+     watching? Then watch with sound: does the first sentence sound like the video talking to you, not like a story in the
+     middle? Both yes, or rewrite.
+   - Record the three scored hooks in script.json "hook_options" and the winner's formula in meta "hook_type".
+   -> STAKE by 7 s (why the viewer should care) -> STORY, one idea per line,
    a new picture or move every line (no line over 4 s) -> THE LESSON in one plain line (what this person's habit teaches) ->
    TRY THIS: 2-3 concrete steps from the article, one line each, shown on a `StepsCard` (extras.py) that ticks each step on
    its spoken word -> ONE ASK ("Save this for tonight" when there are steps; "Send this to ...") -> LOOP line echoing a hook word.
@@ -99,8 +115,8 @@ Start from a reference: `$C/examples/christmas-truce-1914/scene.py` (owner-appro
 render.py --cues ; build_sfx.py
 lib/.venv/bin/python $C/score.py --dur <total_duration from audio/timing.json> --out /root/films/<slug>/audio/score.wav --mood elegy
 mix_soundtrack.py --music audio/score.wav --music-db 1 --music-eq-dip 3 --lufs -14 --stems
-render.py --size 1080x1920 --out out/film.mp4 --audio audio/narration.m4a          # ~10 min for 80 s on 4 cores
-burn_captions.py --video out/film.mp4 --audio audio/mix.m4a --style notebook --crf 18 --out out/master.mp4
+render.py --size 1080x1920 --crf 12 --out out/film.mp4 --audio audio/mix.m4a   # ~4 min for 60 s on 3 workers; CRF 12 = near-lossless source
+burn_captions.py --video out/film.mp4 --audio audio/mix.m4a --style notebook --crf 14 --out out/master.mp4
 fetch_commons.py credits                                                           # credits.md
 ```
 credits.md lists every entry in photos.json: delete the rows of photos you dropped from the scene before using it.
@@ -111,9 +127,9 @@ Subtitles are the notebook style: cream dotted slip, washi tape, Patrick Hand, m
 running text, as in the hard rules.
 
 ## 7. Then the normal pipeline (RUNBOOK_CREATE section 5 onwards, unchanged)
-COMPRESS WITH `pipeline/cinematic/compress_cinematic.sh out/master.mp4 video.mp4`, NOT pipeline/compress.sh (owner decision
-2026-12-09: history films may be up to 25 MB but keep SSIM >= 0.985; the camera moves over maps cannot fit 9.5 MB at that
-quality). It tries 9.3 -> 24.5 MB and keeps the smallest that passes; if it exits 1, do not stage. Then QA contact sheet,
+FINISH WITH `pipeline/finish_hq.sh --copy out/master.mp4 video.mp4` (owner decision 2026-12-10: no quality loss; this
+replaces compress_cinematic.sh). It only remuxes the CRF-14 master for fast start when it is under 95 MB (typical 35-60 MB for
+60-90 s) and re-encodes at CRF 15-21 only if it is larger; if it exits 1, do not stage. Then QA contact sheet,
 cover with `make_cover.mjs` (frame = the hero photo, map or page at its best moment, from out/film.mp4 which has no subtitles; a tall hero such as a page must be cropped to a band about 600 px high, e.g. `--crop 560,1200`, or the card hits the brand line), carousel, meta.json, stage.
 In meta.json add `"style": "cinematic"` and `"credits"`: the short credit line(s) from credits.md; append to the YouTube and Facebook
 descriptions one line `Photos: <short credits> via Wikimedia Commons` (Instagram: only if the caption stays <= 700 characters).

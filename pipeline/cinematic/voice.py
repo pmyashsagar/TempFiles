@@ -66,7 +66,9 @@ def main():
         for ln in t["lines"]:
             q = bool(ln.get("quote"))
             mp, wv = tmp / f"{ln['id']:02d}.mp3", tmp / f"{ln['id']:02d}.wav"
-            if a.fresh or not wv.exists():
+            key = tmp / f"{ln['id']:02d}.key"   # cache key: the spoken text and the voice, so an edited line is re-voiced
+            want = json.dumps([ln["spoken"], a.quote_voice if q else a.voice, a.rate])
+            if a.fresh or not wv.exists() or not key.exists() or key.read_text() != want:
                 if edge(ln["spoken"], a.quote_voice if q else a.voice, mp, a.rate):
                     subprocess.run([FF, "-y", "-v", "error", "-i", str(mp), "-ar", "48000", "-ac", "1", str(wv)], check=True)
                     used.add("edge-tts " + (a.quote_voice if q else a.voice))
@@ -74,6 +76,9 @@ def main():
                     print(f"  line {ln['id']}: edge-tts unavailable, using offline Kokoro")
                     kokoro(ln["spoken"], "bf_emma" if q else "bm_george", wv, tmp)
                     used.add("kokoro " + ("bf_emma" if q else "bm_george"))
+                key.write_text(want)
+            else:
+                used.add(("edge-tts " + (a.quote_voice if q else a.voice)) + " (cached)")
             parts.append(wv)
         lst = tmp / "list.txt"
         lst.write_text("".join(f"file '{p}'\nfile '{sil}'\n" for p in parts))

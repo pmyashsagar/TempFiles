@@ -17,17 +17,17 @@
    "lines": [
     {
      "id": 1,
-     "text": "One housewife wrote twelve million words about ordinary days.",
-     "spoken": "One housewife wrote twelve million words about ordinary days.",
-     "hero": "counter 12,000,000 over a cut-paper woman writing",
-     "typed": "12,000,000 WORDS",
+     "text": "Here's a diary method from 1939 that you can start tonight.",
+     "spoken": "Here's a diary method from nineteen thirty-nine that you can start tonight.",
+     "hero": "HookCard: A 1939 DIARY METHOD / START IT TONIGHT",
+     "typed": "",
      "gap_after": 0.4
     },
     {
      "id": 2,
-     "text": "Her diary is kept in an archive today. And her method is simple enough to copy tonight.",
-     "spoken": "Her diary is kept in an archive today. And her method is simple enough to copy tonight.",
-     "hero": "AUGUST 1939 title",
+     "text": "One housewife used it to write twelve million words.",
+     "spoken": "One housewife used it to write twelve million words.",
+     "hero": "counter 12,000,000 over the cut-paper woman writing",
      "typed": ""
     }
    ]
@@ -149,5 +149,10 @@
     }
    ]
   }
+ ],
+ "hook_options": [
+  "Here's a diary method from 1939 that you can start tonight. (promise + you; chosen)",
+  "A housewife wrote twelve million words with one simple habit. Here it is. (curiosity)",
+  "Stop writing journals you never finish. Steal this 1939 method instead. (negative command)"
  ]
 }

@@ -11,7 +11,7 @@ Board, top to bottom (a 1080 px wide frame sees 3840/zoom world px across, 6827/
   y ~28500 the It's My Notebook end card
 """
 from engine import HILITE, WHITE, BigText, Counter, Film, GeoMap, PaperDoc, PenMark, Print, XMarker
-from extras import BrandCard, Crowd, Figure, Glow, StepsCard, Tag
+from extras import BrandCard, Crowd, Figure, Glow, HookCard, StepsCard, Tag
 
 K = 40000
 DARK = (30, 26, 22)
@@ -23,16 +23,17 @@ def build_film(doc):
     film = Film(doc.duration, fps=30, look="slate")
     cue, shot = film.cue, film.shot
 
-    # ---------------------------------------------------------------- HOOK (1-2)
-    film.add(Figure(-250, HOOK_Y + 1900, 1900, 0.0, hat="none", coat="dress", write=(0.0, E(1)), face=1, seed=4))
-    film.add(PaperDoc(900, HOOK_Y + 1300, 1100, 800, rot=4.0, t_in=0.0, rows=6, pin=False))
-    film.add(Counter(0, HOOK_Y - 900, 640, 12000000, 0.05, dur=2.4, caption="WORDS"))
-    film.add(Tag("KEPT IN AN ARCHIVE  ·  YOURS TO COPY", 0, HOOK_Y + 3200, 110, W(2, "archive") - 0.1, t_out=E(2) + 0.4))
+    # ---------------------------------------------------------------- HOOK (1) + STAKE (2)
+    film.add(Figure(-250, HOOK_Y + 1900, 1900, -1.0, hat="none", coat="dress", write=(0.0, E(1)), face=1, seed=4))
+    film.add(PaperDoc(900, HOOK_Y + 1300, 1100, 800, rot=4.0, t_in=-1.0, rows=6, pin=False))
+    # the hook is a promise to the viewer, on screen from frame 1 and gone before the story starts (line 3)
+    film.add(HookCard(0, HOOK_Y - 1300, 0.0, ["1939 diary method", "start it tonight"], hi=1, size=400, t_out=E(1) + 0.2))
+    film.add(Counter(0, HOOK_Y - 900, 640, 12000000, L(2) + 0.05, dur=2.2, caption="WORDS"))
     film.add(BigText("AUGUST 1939", 0, AUG_Y, 520, W(3, "August") - 0.1, rgb=DARK, bar=HILITE, bar_h=0.92, shadow=False, hit=0.35, t_out=E(3) + 0.6))
 
-    shot(0.0, 0, HOOK_Y + 900, 1.05, -0.8, radius=2600, strength=0.55)
-    shot(E(1), 0, HOOK_Y + 1300, 0.98, -0.3, radius=2900, strength=0.5)
-    shot(E(2) - 0.2, 0, HOOK_Y + 1500, 1.0, -0.1, radius=2900, strength=0.5)
+    shot(0.0, 0, HOOK_Y + 500, 1.05, -0.8, radius=3200, strength=0.4)
+    shot(E(1), 0, HOOK_Y + 600, 1.02, -0.3, radius=2900, strength=0.5)
+    shot(E(2) - 0.2, 0, HOOK_Y + 1000, 1.0, -0.1, radius=2900, strength=0.5)
     shot(L(3) + 0.3, 0, AUG_Y + 1700, 0.93, 0.3, radius=2600, strength=0.5)
 
     # ---------------------------------------------------------------- THE CALL (3-5)
@@ -98,5 +99,5 @@ def build_film(doc):
     shot(L(15) + 0.4, EX, EY + 250, 1.18, 0.0, radius=2600, strength=0.6)
     shot(film.duration, EX, EY + 250, 1.24, -0.3, radius=2600, strength=0.6)
 
-    film.fade_in, film.fade_out = 0.3, 1.2
+    film.fade_in, film.fade_out = 0.0, 1.2   # no fade-in: the hook must be readable on frame 1
     return film

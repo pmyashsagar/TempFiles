@@ -1,6 +1,6 @@
 """Pipeline additions for history films (pmyashsagar/TempFiles). Import in scene.py next to engine:
 
-    from extras import PolyRoute, Glow, Tag, Figure, Crowd, StepsCard, BrandCard, NB
+    from extras import PolyRoute, Glow, Tag, Figure, Crowd, StepsCard, BrandCard, HookCard, NB
 
   PolyRoute(points, t_in)        a line through many world points that draws on (a front line, a coast road, a voyage)
   Glow(points, t_in)             warm lights switching on one by one (lanterns, candles, windows)
@@ -9,6 +9,7 @@
                                  Use these when Wikimedia has no right photo; never present them as real people.
   Crowd(x0, x1, y, n, t_in, ...) a row of Figures (two armies, a queue, a family)
   StepsCard(x, y, t_in, title, steps)  the value beat: 2-3 steps from the article, ticked on their spoken words
+  HookCard(x, y, 0.0, lines, hi)      the on-screen hook: visible on frame 1, held for the spoken hook, gone before the story
   BrandCard(x, y, t_in, cta)     the It's My Notebook end card: cream dotted paper, Kalam title, the site, one CTA line
   NB                             the brand colours (cream, ink, mustard, tomato, teal)
 
@@ -351,4 +352,38 @@ class StepsCard(Item):
             for j, ln in enumerate(lines):
                 draw_text(c, res, ln, bx + box * 1.6, y + j * line_h, ts, "nbcap", NB["ink"], sa, 0.0, "left")
             y += len(lines) * line_h + ts * 0.9
+        c.restore()
+
+
+class HookCard(Item):
+    """The on-screen hook (owner feedback 2026-12-10: the hook must not look like the story has already started).
+    Fully visible on frame 1 (no fade-in: a slight settle only), held for the whole spoken hook, then gone before the
+    story starts. lines = ["1939 diary method", "start it tonight"]; hi = index of the line on the mustard bar.
+    Keep it <= 6 words per line, 2 lines; size is the cap height in world px (~300 at zoom ~1)."""
+    z = 120
+
+    def __init__(self, x, y, t_in, lines, hi=1, size=300, t_out=None, sfx=False):
+        super().__init__(t_in, t_out, None, sfx)
+        self.x, self.y, self.lines, self.hi, self.size = x, y, list(lines), hi, size
+
+    def bounds(self, res):
+        w = max(text_width(res, s, self.size, "nbtitle") for s in self.lines) + self.size
+        return skia.Rect.MakeXYWH(self.x - w / 2, self.y - self.size, w, self.size * 1.35 * len(self.lines) + self.size)
+
+    def draw(self, c, res, t):
+        a = self.fade(t) if t >= self.t_in else 0.0
+        if a <= 0:
+            return
+        u = ease_out_cubic(ramp(t, self.t_in, 0.6))
+        s, lh = self.size, self.size * 1.35
+        c.save(); c.translate(self.x, self.y); c.scale(1.04 - 0.04 * u, 1.04 - 0.04 * u); c.rotate(-1.5)
+        for i, ln in enumerate(self.lines):
+            y = i * lh
+            w = text_width(res, ln, s, "nbtitle")
+            if i == self.hi:
+                c.drawRect(skia.Rect.MakeXYWH(-w / 2 - s * 0.18, y - s * 0.78, w + s * 0.36, s * 1.08), paint(NB["mustard"], 0.95 * a))
+                draw_text(c, res, ln, -w / 2, y, s, "nbtitle", NB["ink"], a, 0.0, "left")
+            else:
+                c.save(); c.translate(8, 14); draw_text(c, res, ln, -w / 2, y, s, "nbtitle", (0, 0, 0), 0.45 * a, 0.0, "left"); c.restore()
+                draw_text(c, res, ln, -w / 2, y, s, "nbtitle", NB["cream"], a, 0.0, "left")
         c.restore()

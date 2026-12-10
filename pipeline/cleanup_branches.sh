@@ -31,9 +31,19 @@ for slug, e in st.items():
         continue
     if d <= cut:
         print(m.group(1))
+# Safety net (2026-12-10): state entries are sometimes rewritten later (e.g. to "considered"), which stranded the
+# 2026-12-01..03 branches. Any staged video or test-upload branch whose name date is 3+ days old is long posted or dead.
+import subprocess
+old = datetime.date.today() - datetime.timedelta(days=3)
+heads = subprocess.run(['git', 'ls-remote', '--heads', 'origin'], capture_output=True, text=True).stdout.split()
+for ref in heads:
+    m = re.match(r'refs/heads/((?:v|test-hq-upload)-?(\d{8})(?:-[A-Za-z0-9._-]+)?)$', ref)
+    if m and datetime.date(int(m.group(2)[:4]), int(m.group(2)[4:6]), int(m.group(2)[6:])) <= old:
+        print(m.group(1))
 PY
 )
-remote=$(git ls-remote --heads origin 'v-*' | sed 's#.*refs/heads/##')
+remote=$(git ls-remote --heads origin | sed 's#.*refs/heads/##')
+branches=$(echo "$branches" | sort -u)
 n=0
 for b in $branches; do
   if echo "$remote" | grep -qx "$b"; then
