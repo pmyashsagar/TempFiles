@@ -45,6 +45,7 @@ leave the viewer with something they can use tonight. A story with no takeaway f
      frame 1 is the thumbnail many viewers decide on. The card leaves at E(1)+0.2, before the story starts.
    - Line 2 is the STAKE (why it matters: the number, the cost, the result). The story starts on line 3 with a clear marker:
      a date or place card ("AUGUST 1939", "JANUARY 1856") and a camera move to a new cluster, so the viewer sees the switch.
+   - Owner-approved reference (2026-12-10): `pipeline/cinematic/examples/mass-observation-diary` (scene.py lines for HOOK + STAKE). Copy its pattern.
    - Hook test (QA, must pass): watch only the first 2 s MUTED. Do you know (a) the topic and (b) what you will get by
      watching? Then watch with sound: does the first sentence sound like the video talking to you, not like a story in the
      middle? Both yes, or rewrite.
