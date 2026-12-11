@@ -1,23 +1,19 @@
 # Learnings from Zernio insights (maintained by the daily agent; read at the start of every run)
 
-Last updated: 2026-12-10. Status: early. No Confirmed rule yet; the duration experiment continues.
+Last updated: 2026-12-11. Status: first Confirmed rule (topic type). Length now follows the content (owner rule 2026-12-09).
 
 ## Confirmed (n >= 5 per side, gap >= 30%)
-- none yet
+- 2026-12-11 TOPIC TYPE: how-to beats story. Mature reels 12-01..12-09, n=9 how-to / 9 story. Instagram mean reach 140 vs 91 (+54%), engagement 3.6% vs 2.3% (+55%); YouTube views 22 vs 9.6 (+130%). Caveats: medians are close (116 vs 110): the gap comes from story reels Instagram barely distributed (truce 16, mass-obs 27, Curie 32); avg watch equal (8.6 vs 8.7 s), skip 47% vs 52%; every story reel was video 1 (posted first), so order is confounded. Use: prefer how-to articles when picking.
 
 ## Watching (not rules)
 - 2026-11-29..12-07 (summarised): early reels 0-240 reach, skip 44-70%, avg watch 4-10 s whatever the length; no gap >= 30% with n >= 5 on duration.
 
-- 2026-12-07 duration experiment, first full read (n=5 per side, posts >= 36 h, 12-01..12-05). Instagram: SHORT reach 109 avg, avg watch 7.2 s, skip 59%, eng 3.8%; STANDARD reach 131, avg watch 9.0 s, skip 50%, eng 3.2%. watch_ratio favours short (~0.19 vs ~0.14) only because the denominator is smaller; absolute watch, skip and reach favour standard (gaps 20-25%, under the bar). YouTube views: SHORT avg 4 vs STANDARD avg 22 (big gap). CONFOUNDED: every short so far was a story, every standard a how-to, so this may be topic, not length. Kept as Watching; experiment continues.
-
-- 2026-12-08 duration read (Instagram reels >= 36 h, durations from YouTube videoDurationSeconds). SHORT (37-44 s) n=5: reach 111, avg watch 7.7 s, skip 56%; STANDARD (62-69 s) n=6: reach 129, avg watch 9.0 s, skip 47%. Reach/avg-watch gaps 16% (under bar). watch_ratio 0.19 vs 0.14 (+37%) only from the smaller denominator while absolute watch and skip favour standard: contradictory, NOT confirmed. YouTube views n=6/6: short avg 7 vs standard 20 (+170%); partly unconfounded now (one-line-a-day = how-to short, Van Gogh = story standard). Strongest lean so far: standard on YouTube. Re-read with n>=8.
-- 2026-12-08 hook_type (young, n=2 each): surprise hooks Beatrix 13.5 s watch / 35% skip, Leonardo 10.2 s / 41%; stakes (memory jar) 9.3 s / 29%; contrast (weekly review) 8.1 s / 57%. Retention package from 12-06 looks better than baseline (skip 29-57% vs ~62%). Carousels still reach 1-8.
-- Best time (Zernio, 12-08): Instagram Mon 01:00 UTC (n=5, eng 3.4), Wed 01:00 (n=5, 2.4), Sun 02:00 (n=8, 2.1); 12:00 UTC slots 0.5-1.4. Posting ~01-02 UTC already matches; not changed.
-- 2026-12-09 read (Instagram reels >= 36 h with experiment label in insights): SHORT n=4 reach 81, avg watch 8.8 s, skip 51%, eng 1.8%; STANDARD n=4 reach 121 (+49%), avg watch 8.0 s, skip 49%, eng 4.1%. Reach/engagement favour standard but n<5 labelled per side: Watching. YouTube views (all experiment posts, n=8/8): short avg ~11 vs standard ~21 (+90%); YouTube gives no reach, so still a lean, not a rule. Best time (Zernio, 12-09): Instagram Tue 01:00 UTC (n=10, eng 2.5), Thu 01:00 (n=5, 2.4), Mon 02:00 (n=8, 2.1); posting ~01-02 UTC matches.
+- 2026-12-07..12-09 duration reads (summarised): SHORT 37-44 s vs STANDARD 61-79 s never cleared the bar on Instagram (reach/watch gaps 16-25%, watch_ratio favoured short only via the smaller denominator); YouTube views favoured standard (+90-170%), partly topic-confounded. Experiment ended by the 2026-12-09 owner rule.
 - 2026-12-10 read (Instagram reels >= 36 h, 12-05..12-08, n=8): hook_type surprise n=3 (Leonardo, Beatrix, Austen) avg watch 11.8 s, skip 38%, reach 128; contrast n=2 (weekly review, first page) 8.6 s, skip 54%, reach 124; stakes n=1 (memory jar) 9.2 s, skip 29%. Surprise beats contrast by ~37% on avg watch and ~30% on skip but n<5: Watching (strongest lean). Story vs how-to reach 104 vs 132 (n=4/4). Carousels: n=12, reach 1-9 each vs reels ~90-165 (format gap >90%, but the owner requires them; no change). YouTube views (n=19): how-to 50-70 s best (first-page 44, 5-min prompts 41, Christmas prompts 35); history shorts 1-30. Best time (Zernio 12-10): Instagram Mon 01:00 UTC (n=10, 2.5), Wed 01:00 (n=5, 2.4), Sun 02:00 (n=8, 2.1); posting ~01-02 UTC matches.
+- 2026-12-11 read: lighthouse-keepers-log (first cinematic film, 76 s) reach 2 / 1 view after 23 h, YouTube 1 view, while year-in-review posted 10 min later had reach 129: re-read at 36 h; if still ~0, check the reel is not restricted. Best time (Zernio 12-11): Instagram Mon 01:00 UTC (n=10, 2.5), Wed 01:00 (n=8, 2.4), Sun 02:00 (n=8, 2.1); YouTube Sun 02:00 (n=3, 1.3). Posting ~01-02 UTC still matches.
 
 ## Experiments in flight
-- STARTS 2026-12-01: duration. Video 1 = SHORT 35-45 s, video 2 = STANDARD 60-80 s (meta.json `experiment`). Baseline to beat (old format, 90-120 s): ~100 reach per reel, skip rate ~62%, avg watch ~5.6 s on a 98 s reel, so watch_ratio ~6%.
+- Length buckets (35-50 / 50-70 / 70-90 s, meta `experiment`) are logged for comparison only. Baseline (old 90-120 s format): ~100 reach, skip ~62%, avg watch ~5.6 s.
 
 ## Changes applied
 - none
@@ -38,3 +34,4 @@ Last updated: 2026-12-10. Status: early. No Confirmed rule yet; the duration exp
 - 2026-12-08: nothing applied (no Confirmed rule). Picked Jane Austen letters (story, cut-paper night, short) + first page of a journal (how-to, sketchnote, standard).
 - 2026-12-09: nothing applied (no Confirmed rule). Picked Christmas truce letters (story, cut-paper night, short) + family time capsule letter (how-to, sketchnote, standard).
 - 2026-12-10: nothing applied as a rule (no Confirmed pattern). Soft preference only: both hooks written as surprise/stakes facts, not contrast (Watching lean). Picked lighthouse-keepers-log (history, cinematic, no photos: Wikimedia and edge-tts blocked from the session, Kokoro bm_george/bf_emma used) + year-in-review-journal (how-to, sketchnote). Considered: what-to-write-in-journal-gift, career-wins-journal.
+- 2026-12-11 APPLIED (1 change, from the Confirmed topic-type rule): picked two how-to articles, letter-to-baby-first-christmas (video 1, cut-paper night opening + sketchnote template, am_michael) and dream-journal-for-beginners (video 2, sketchnote, af_nicole), over wright-brothers-diary (history, would have been the cinematic route). Read next: reach/engagement of these two vs the story mean. Considered: wright-brothers-diary, diarium-alternative (comparison).

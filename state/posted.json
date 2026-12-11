@@ -17,7 +17,7 @@
    "post_id": "1470896674442200"
   }
  },
- "_last_run": "2026-12-10T00:56:51Z",
+ "_last_run": "2026-12-11T00:57:03Z",
  "december-journaling-prompts": {
   "status": "considered",
   "date": "2026-11-27"
@@ -882,5 +882,35 @@
    "permalink": "https://www.instagram.com/p/DgwEvFegkJ2/",
    "note": "create call timed out; verified single post via posts_list, no retry"
   }
+ },
+ "wright-brothers-diary": {
+  "status": "considered",
+  "date": "2026-12-11"
+ },
+ "diarium-alternative": {
+  "status": "considered",
+  "date": "2026-12-11"
+ },
+ "letter-to-baby-first-christmas": {
+  "status": "staged",
+  "date": "2026-12-11",
+  "branch": "v-20261211-letter-to-baby-first-christmas",
+  "order": 1,
+  "style": "cut-paper night + sketchnote",
+  "experiment": "duration=70-90",
+  "hook_type": "stakes",
+  "length_s": 70.3,
+  "voice": "am_michael"
+ },
+ "dream-journal-for-beginners": {
+  "status": "staged",
+  "date": "2026-12-11",
+  "branch": "v-20261211-dream-journal-for-beginners",
+  "order": 2,
+  "style": "sketchnote",
+  "experiment": "duration=70-90",
+  "hook_type": "stakes",
+  "length_s": 82.6,
+  "voice": "af_nicole"
  }
 }
