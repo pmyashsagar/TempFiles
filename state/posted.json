@@ -892,9 +892,9 @@
   "date": "2026-12-11"
  },
  "letter-to-baby-first-christmas": {
-  "status": "staged",
+  "status": "posted",
   "date": "2026-12-11",
-  "branch": "v-20261211-letter-to-baby-first-christmas",
+  "branch": "v-20261211-letter-to-baby-first-christmas (not deleted: branch deletion refused, left for cleanup_branches.sh)",
   "order": 1,
   "style": "cut-paper night + sketchnote",
   "experiment": "duration=70-90",
@@ -933,12 +933,22 @@
    "zernio_post_id": "6b1b544c0531c32e51295a86",
    "platform_id": "18131394323303290",
    "at": "2026-12-11T01:39:41Z"
-  }
+  },
+  "ig_carousel": {
+   "status": "posted",
+   "via": "zernio",
+   "zernio_post_id": "6b1b5969976cbf0474a1c813",
+   "post_id": "17900977371417564",
+   "permalink": "https://www.instagram.com/p/DgynASjCEFA/",
+   "note": "create call timed out; verified a single post via posts_list, no retry",
+   "at": "2026-12-11T02:02:35Z"
+  },
+  "posted_at": "2026-12-11"
  },
  "dream-journal-for-beginners": {
-  "status": "staged",
+  "status": "posted",
   "date": "2026-12-11",
-  "branch": "v-20261211-dream-journal-for-beginners",
+  "branch": "v-20261211-dream-journal-for-beginners (not deleted: branch deletion refused, left for cleanup_branches.sh)",
   "order": 2,
   "style": "sketchnote",
   "experiment": "duration=70-90",
@@ -972,9 +982,20 @@
    "cover": false
   },
   "ig_story": {
-   "status": "attempted",
-   "at": "2026-12-11T01:50:39Z",
-   "via": "zernio"
-  }
+   "status": "posted",
+   "via": "zernio",
+   "zernio_post_id": "6b1b56f0db3a858a837546cc",
+   "at": "2026-12-11T01:50:50Z"
+  },
+  "ig_carousel": {
+   "status": "posted",
+   "via": "zernio",
+   "zernio_post_id": "6b1b5c22e3a7ef518b2ab6ae",
+   "post_id": "18091511492308769",
+   "permalink": "https://www.instagram.com/p/DgyoU6miKn7/",
+   "note": "create call timed out; verified a single post via posts_list, no retry",
+   "at": "2026-12-11T02:14:04Z"
+  },
+  "posted_at": "2026-12-11"
  }
 }
