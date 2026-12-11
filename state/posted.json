@@ -900,7 +900,31 @@
   "experiment": "duration=70-90",
   "hook_type": "stakes",
   "length_s": 70.3,
-  "voice": "am_michael"
+  "voice": "am_michael",
+  "instagram": {
+   "status": "processing",
+   "via": "zernio",
+   "zernio_post_id": "6b1b53cd42c3dc20cdd1e3c0",
+   "cover": true,
+   "at": "2026-12-11T01:37:18Z"
+  },
+  "youtube": {
+   "status": "published",
+   "via": "zernio",
+   "zernio_post_id": "6b1b53db63f8091c46e38487",
+   "video_id": "g5ioNVE3TUA",
+   "url": "https://www.youtube.com/watch?v=g5ioNVE3TUA",
+   "ai_label": "containsSyntheticMedia=true",
+   "cover": true,
+   "at": "2026-12-11T01:37:42Z"
+  },
+  "facebook": {
+   "status": "posted",
+   "via": "zapier page_video",
+   "post_id": "1371689914968021",
+   "at": "2026-12-11T01:38:10Z",
+   "cover": false
+  }
  },
  "dream-journal-for-beginners": {
   "status": "staged",
