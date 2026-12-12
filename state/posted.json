@@ -17,7 +17,7 @@
    "post_id": "1470896674442200"
   }
  },
- "_last_run": "2026-12-11T00:57:03Z",
+ "_last_run": "2026-12-12T00:55:00Z",
  "december-journaling-prompts": {
   "status": "considered",
   "date": "2026-11-27"
@@ -997,5 +997,35 @@
    "at": "2026-12-11T02:14:04Z"
   },
   "posted_at": "2026-12-11"
+ },
+ "tolkien-father-christmas-letters": {
+  "status": "considered",
+  "date": "2026-12-12"
+ },
+ "standard-notes-for-journaling": {
+  "status": "considered",
+  "date": "2026-12-12"
+ },
+ "cozy-evening-routine-journal": {
+  "status": "staged",
+  "date": "2026-12-12",
+  "branch": "v-20261212-cozy-evening-routine-journal",
+  "order": 1,
+  "style": "cut-paper night + sketchnote",
+  "experiment": "duration=50-70",
+  "hook_type": "stakes",
+  "length_s": 69.2,
+  "voice": "af_heart"
+ },
+ "back-up-digital-journal": {
+  "status": "staged",
+  "date": "2026-12-12",
+  "branch": "v-20261212-back-up-digital-journal",
+  "order": 2,
+  "style": "sketchnote",
+  "experiment": "duration=50-70",
+  "hook_type": "stakes",
+  "length_s": 59.7,
+  "voice": "bf_emma"
  }
 }
