@@ -1015,7 +1015,39 @@
   "experiment": "duration=50-70",
   "hook_type": "stakes",
   "length_s": 69.2,
-  "voice": "af_heart"
+  "voice": "af_heart",
+  "instagram": {
+   "status": "posted",
+   "at": "2026-12-12T01:38:35Z",
+   "via": "zernio",
+   "zernio_post_id": "6b1ca53f32422145cc4a347a",
+   "media_id": "18105165008413018",
+   "permalink": "https://www.instagram.com/reel/Dg1I_5UhJ_Y/",
+   "cover": true
+  },
+  "youtube": {
+   "status": "published",
+   "at": "2026-12-12T01:37:58Z",
+   "via": "zernio",
+   "zernio_post_id": "6b1ca547199d87314e81a9e4",
+   "video_id": "uac8unCEVJk",
+   "url": "https://www.youtube.com/watch?v=uac8unCEVJk",
+   "ai_label": "containsSyntheticMedia=true",
+   "cover": true
+  },
+  "facebook": {
+   "status": "posted",
+   "at": "2026-12-12T01:37:17Z",
+   "via": "zapier page_video",
+   "post_id": "1126539527083778",
+   "cover": false
+  },
+  "ig_story": {
+   "status": "attempted",
+   "at": "2026-12-12T01:38:49Z",
+   "via": "zernio",
+   "zernio_post_id": "6b1ca5aa24c3c6bf784fea90"
+  }
  },
  "back-up-digital-journal": {
   "status": "staged",
