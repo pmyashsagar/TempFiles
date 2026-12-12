@@ -1007,9 +1007,9 @@
   "date": "2026-12-12"
  },
  "cozy-evening-routine-journal": {
-  "status": "staged",
+  "status": "posted",
   "date": "2026-12-12",
-  "branch": "v-20261212-cozy-evening-routine-journal",
+  "branch": "v-20261212-cozy-evening-routine-journal (not deleted: branch deletion refused, left for cleanup_branches.sh)",
   "order": 1,
   "style": "cut-paper night + sketchnote",
   "experiment": "duration=50-70",
@@ -1048,7 +1048,16 @@
    "via": "zernio",
    "zernio_post_id": "6b1ca5aa24c3c6bf784fea90",
    "platform_id": "18094172735309176"
-  }
+  },
+  "ig_carousel": {
+   "status": "posted",
+   "at": "2026-12-12T02:07:58Z",
+   "via": "zernio",
+   "zernio_post_id": "6b1cabe30865ca339cd9fee5",
+   "post_id": "18122001109793389",
+   "permalink": "https://www.instagram.com/p/Dg1MbhiCLPP/"
+  },
+  "posted_at": "2026-12-12"
  },
  "back-up-digital-journal": {
   "status": "staged",
@@ -1087,10 +1096,11 @@
    "cover": false
   },
   "ig_story": {
-   "status": "attempted",
-   "at": "2026-12-12T01:53:25Z",
+   "status": "posted",
+   "at": "2026-12-12T01:54:55Z",
    "via": "zernio",
-   "zernio_post_id": "6b1ca915a2742d0292db4c4f"
+   "zernio_post_id": "6b1ca915a2742d0292db4c4f",
+   "platform_id": "18119837234137422"
   }
  }
 }
