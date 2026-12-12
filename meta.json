@@ -1,0 +1,44 @@
+{
+ "slug": "back-up-digital-journal",
+ "source_url": "https://itsmynotebook.com/blog/back-up-digital-journal",
+ "order": 2,
+ "cover": "cover.jpg",
+ "instagram_caption": "How to back up a digital journal in 10 minutes: a 7-step checklist.\nExport everything, pick plain text or Markdown, open the file and check a few entries, name it clearly, save two copies in two places, write your passphrase on paper, set a reminder for next year.\nSave this for your year-end backup.\nFormats compared, plus how export works in Day One and Apple Journal: Link in bio: https://itsmynotebook.com\nWhich app is your journal in right now?\n\n#digitaljournal #journaling #journalingtips #backup",
+ "facebook_title": "How to back up a digital journal in 10 minutes",
+ "facebook_description": "How to back up a digital journal in 10 minutes: export everything, save two copies in two places, and write your passphrase on paper.\nThe 7-step checklist, a format comparison and export steps for popular apps: https://itsmynotebook.com/blog/back-up-digital-journal?utm_source=facebook&utm_medium=short&utm_campaign=back-up-digital-journal\nMore at https://itsmynotebook.com\n#digitaljournal #journaling #journalingtips",
+ "youtube": {
+  "title": "How to Back Up a Digital Journal: 7-Step Checklist #Shorts",
+  "description": "How to back up a digital journal in 10 minutes, with a 7-step year-end checklist.\nhttps://itsmynotebook.com/blog/back-up-digital-journal?utm_source=youtube&utm_medium=short&utm_campaign=back-up-digital-journal\nFormats compared, plus export steps for Day One, Apple Journal and Standard Notes on the blog.\nMore at https://itsmynotebook.com\n#digitaljournal #journaling #journalingtips",
+  "tags": [
+   "back up digital journal",
+   "digital journal",
+   "journaling",
+   "journal backup",
+   "journal app",
+   "year end checklist"
+  ],
+  "category": "EDUCATION",
+  "ai_generated": true
+ },
+ "experiment": "duration=50-70",
+ "hook_type": "stakes",
+ "length_s": 59.7,
+ "voice": "bf_emma",
+ "style": "sketchnote",
+ "carousel": {
+  "slides": [
+   "slides/01.jpg",
+   "slides/02.jpg",
+   "slides/03.jpg",
+   "slides/04.jpg",
+   "slides/05.jpg",
+   "slides/06.jpg",
+   "slides/07.jpg"
+  ],
+  "caption": "How to back up a digital journal: a 10-minute year-end checklist.\nExport, check, name it, two copies in two places, passphrase on paper, reminder.\nSave this for your year-end backup.\nThe full checklist: Link in bio: https://itsmynotebook.com\n\n#digitaljournal #journaling #journalingtips #backup"
+ },
+ "qa": {
+  "passed": true,
+  "notes": "Master 59.7 s, 1080x1920 bt709, CRF 15 master remuxed by finish_hq.sh (29.6 MB). Loudness -14.0 LUFS, TP -1.5; voice 10 dB over music. No black frames. readcheck OK. Contact sheet every 3 s: no overlaps or cropped text. Hook title + 10 min stopwatch on screen by 1.5 s. The open loop (step six matters most if encrypted) is paid off at step 6 rather than in the last line, to keep the article's step order. Facts only from the article."
+ }
+}
