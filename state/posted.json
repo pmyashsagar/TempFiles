@@ -1043,10 +1043,11 @@
    "cover": false
   },
   "ig_story": {
-   "status": "attempted",
-   "at": "2026-12-12T01:38:49Z",
+   "status": "posted",
+   "at": "2026-12-12T01:40:02Z",
    "via": "zernio",
-   "zernio_post_id": "6b1ca5aa24c3c6bf784fea90"
+   "zernio_post_id": "6b1ca5aa24c3c6bf784fea90",
+   "platform_id": "18094172735309176"
   }
  },
  "back-up-digital-journal": {
@@ -1058,6 +1059,38 @@
   "experiment": "duration=50-70",
   "hook_type": "stakes",
   "length_s": 59.7,
-  "voice": "bf_emma"
+  "voice": "bf_emma",
+  "instagram": {
+   "status": "posted",
+   "at": "2026-12-12T01:52:43Z",
+   "via": "zernio",
+   "zernio_post_id": "6b1ca85fa5e326441bf62b6c",
+   "media_id": "18101778161432186",
+   "permalink": "https://www.instagram.com/reel/Dg1Km4zhe4Q/",
+   "cover": true
+  },
+  "youtube": {
+   "status": "published",
+   "at": "2026-12-12T01:51:47Z",
+   "via": "zernio",
+   "zernio_post_id": "6b1ca862565e8642da080d6d",
+   "video_id": "EkVWSbu0A-A",
+   "url": "https://www.youtube.com/watch?v=EkVWSbu0A-A",
+   "ai_label": "containsSyntheticMedia=true",
+   "cover": true
+  },
+  "facebook": {
+   "status": "posted",
+   "at": "2026-12-12T01:50:18Z",
+   "via": "zapier page_video",
+   "post_id": "1688786246369789",
+   "cover": false
+  },
+  "ig_story": {
+   "status": "attempted",
+   "at": "2026-12-12T01:53:25Z",
+   "via": "zernio",
+   "zernio_post_id": "6b1ca915a2742d0292db4c4f"
+  }
  }
 }
