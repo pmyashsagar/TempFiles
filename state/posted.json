@@ -1060,9 +1060,9 @@
   "posted_at": "2026-12-12"
  },
  "back-up-digital-journal": {
-  "status": "staged",
+  "status": "posted",
   "date": "2026-12-12",
-  "branch": "v-20261212-back-up-digital-journal",
+  "branch": "v-20261212-back-up-digital-journal (not deleted: branch deletion refused, left for cleanup_branches.sh)",
   "order": 2,
   "style": "sketchnote",
   "experiment": "duration=50-70",
@@ -1101,6 +1101,15 @@
    "via": "zernio",
    "zernio_post_id": "6b1ca915a2742d0292db4c4f",
    "platform_id": "18119837234137422"
-  }
+  },
+  "ig_carousel": {
+   "status": "posted",
+   "at": "2026-12-12T02:19:50Z",
+   "via": "zernio",
+   "zernio_post_id": "6b1caeea86cc49ca5c0549f2",
+   "post_id": "18102381515441838",
+   "permalink": "https://www.instagram.com/p/Dg1NyaOCi5_/"
+  },
+  "posted_at": "2026-12-12"
  }
 }
