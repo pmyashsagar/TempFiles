@@ -17,7 +17,7 @@
    "post_id": "1470896674442200"
   }
  },
- "_last_run": "2026-12-12T00:55:00Z",
+ "_last_run": "2026-12-13T00:57:21Z",
  "december-journaling-prompts": {
   "status": "considered",
   "date": "2026-11-27"
@@ -1111,5 +1111,55 @@
    "permalink": "https://www.instagram.com/p/Dg1NyaOCi5_/"
   },
   "posted_at": "2026-12-12"
+ },
+ "christmas-carol-manuscript": {
+  "status": "considered",
+  "date": "2026-12-13"
+ },
+ "apple-journal-app-alternative": {
+  "status": "considered",
+  "date": "2026-12-13"
+ },
+ "christmas-bird-count-journal": {
+  "status": "staged",
+  "date": "2026-12-13",
+  "branch": "v-20261213-christmas-bird-count-journal",
+  "order": 1,
+  "style": "cut-paper winter + sketchnote",
+  "experiment": "duration=70-90",
+  "hook_type": "stakes",
+  "length_s": 70.2,
+  "voice": "am_michael (quote af_nicole)",
+  "instagram": {
+   "status": "queued",
+   "at": "2026-12-13T01:55Z",
+   "via": "zernio-v2",
+   "idempotencyKey": "reel-20261213-christmas-bird-count-journal",
+   "zernio_post_id": "6b1df72fa0085685abcac0cc"
+  },
+  "youtube": {
+   "status": "queued",
+   "at": "2026-12-13T01:39Z",
+   "via": "zernio-v2",
+   "idempotencyKey": "yt-20261213-christmas-bird-count-journal",
+   "zernio_post_id": "6b1df73ecb760678899a9e17"
+  },
+  "facebook": {
+   "status": "posted",
+   "post_id": "1108482212236069",
+   "via": "zapier",
+   "at": "2026-12-13T01:40Z"
+  }
+ },
+ "winter-break-journal": {
+  "status": "staged",
+  "date": "2026-12-13",
+  "order": 2,
+  "style": "sketchnote",
+  "experiment": "duration=70-90",
+  "hook_type": "stakes",
+  "length_s": 76.5,
+  "voice": "af_nicole (quote am_michael)",
+  "branch": "v-20261213-winter-break-journal"
  }
 }
