@@ -1156,10 +1156,11 @@
    "at": "2026-12-13T01:40Z"
   },
   "ig_story": {
-   "status": "attempted",
-   "at": "2026-12-13T01:49Z",
+   "status": "posted",
    "via": "zernio-v2",
-   "idempotencyKey": "story-20261213-christmas-bird-count-journal"
+   "zernio_post_id": "6b1df7da5aa9da16086d6241",
+   "platform_id": "18142557373693449",
+   "at": "2026-12-13T01:43:01Z"
   }
  },
  "winter-break-journal": {
