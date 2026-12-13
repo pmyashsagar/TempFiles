@@ -1121,9 +1121,9 @@
   "date": "2026-12-13"
  },
  "christmas-bird-count-journal": {
-  "status": "staged",
+  "status": "posted",
   "date": "2026-12-13",
-  "branch": "v-20261213-christmas-bird-count-journal",
+  "branch": "v-20261213-christmas-bird-count-journal (not deleted: branch deletion refused, left for cleanup_branches.sh)",
   "order": 1,
   "style": "cut-paper winter + sketchnote",
   "experiment": "duration=70-90",
@@ -1163,12 +1163,14 @@
    "at": "2026-12-13T01:43:01Z"
   },
   "ig_carousel": {
-   "status": "queued",
-   "at": "2026-12-13T02:07Z",
+   "status": "posted",
    "via": "zernio-v2",
-   "idempotencyKey": "carousel-20261213-christmas-bird-count-journal",
-   "zernio_post_id": "6b1dfd7fd3c505fb0f608aca"
-  }
+   "post_id": "6b1dfd7fd3c505fb0f608aca",
+   "media_id": "18107026394385225",
+   "permalink": "https://www.instagram.com/p/Dg3xNOfipg9/",
+   "at": "2026-12-13T02:07:48Z"
+  },
+  "posted_at": "2026-12-13"
  },
  "winter-break-journal": {
   "status": "staged",
