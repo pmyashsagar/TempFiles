@@ -1213,6 +1213,13 @@
    "zernio_post_id": "6b1dfad1eaff182c9766b4a5",
    "platform_id": "18120770996612066",
    "at": "2026-12-13T01:55:52Z"
+  },
+  "ig_carousel": {
+   "status": "queued",
+   "at": "2026-12-13T02:18Z",
+   "via": "zernio-v2",
+   "idempotencyKey": "carousel-20261213-winter-break-journal",
+   "zernio_post_id": "6b1e00604ce06ed0e15e8a18"
   }
  }
 }
