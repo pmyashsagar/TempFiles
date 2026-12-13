@@ -1174,24 +1174,36 @@
   "voice": "af_nicole (quote am_michael)",
   "branch": "v-20261213-winter-break-journal",
   "instagram": {
-   "status": "queued",
-   "at": "2026-12-13T01:52Z",
+   "status": "posted",
    "via": "zernio-v2",
-   "idempotencyKey": "reel-20261213-winter-break-journal",
-   "zernio_post_id": "6b1dfa16a2565a2b8755adca"
+   "post_id": "6b1dfa16a2565a2b8755adca",
+   "media_id": "18380433256208717",
+   "permalink": "https://www.instagram.com/reel/Dg3vabTof88/",
+   "cover": true,
+   "published_at": "2026-12-13T01:52:38Z"
   },
   "youtube": {
-   "status": "queued",
-   "at": "2026-12-13T01:52Z",
+   "status": "posted",
    "via": "zernio-v2",
-   "idempotencyKey": "yt-20261213-winter-break-journal",
-   "zernio_post_id": "6b1dfa1a1b6e1b7356cac60c"
+   "post_id": "6b1dfa1a1b6e1b7356cac60c",
+   "video_id": "5CZ4XqwIpZY",
+   "url": "https://www.youtube.com/watch?v=5CZ4XqwIpZY",
+   "ai_label": true,
+   "cover": true,
+   "published_at": "2026-12-13T01:52:42Z"
   },
   "facebook": {
    "status": "posted",
    "post_id": "1497373785685184",
    "via": "zapier",
    "at": "2026-12-13T01:52Z"
+  },
+  "ig_story": {
+   "status": "queued",
+   "at": "2026-12-13T01:55Z",
+   "via": "zernio-v2",
+   "idempotencyKey": "story-20261213-winter-break-journal",
+   "zernio_post_id": "6b1dfad1eaff182c9766b4a5"
   }
  }
 }
