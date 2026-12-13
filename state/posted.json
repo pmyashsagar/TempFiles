@@ -1172,6 +1172,26 @@
   "hook_type": "stakes",
   "length_s": 76.5,
   "voice": "af_nicole (quote am_michael)",
-  "branch": "v-20261213-winter-break-journal"
+  "branch": "v-20261213-winter-break-journal",
+  "instagram": {
+   "status": "queued",
+   "at": "2026-12-13T01:52Z",
+   "via": "zernio-v2",
+   "idempotencyKey": "reel-20261213-winter-break-journal",
+   "zernio_post_id": "6b1dfa16a2565a2b8755adca"
+  },
+  "youtube": {
+   "status": "queued",
+   "at": "2026-12-13T01:52Z",
+   "via": "zernio-v2",
+   "idempotencyKey": "yt-20261213-winter-break-journal",
+   "zernio_post_id": "6b1dfa1a1b6e1b7356cac60c"
+  },
+  "facebook": {
+   "status": "posted",
+   "post_id": "1497373785685184",
+   "via": "zapier",
+   "at": "2026-12-13T01:52Z"
+  }
  }
 }
