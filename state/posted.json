@@ -1131,24 +1131,35 @@
   "length_s": 70.2,
   "voice": "am_michael (quote af_nicole)",
   "instagram": {
-   "status": "queued",
-   "at": "2026-12-13T01:55Z",
+   "status": "posted",
    "via": "zernio-v2",
-   "idempotencyKey": "reel-20261213-christmas-bird-count-journal",
-   "zernio_post_id": "6b1df72fa0085685abcac0cc"
+   "post_id": "6b1df72fa0085685abcac0cc",
+   "media_id": "18121609787121684",
+   "permalink": "https://www.instagram.com/reel/Dg3uHRgx1kI/",
+   "cover": true,
+   "published_at": "2026-12-13T01:41:25Z"
   },
   "youtube": {
-   "status": "queued",
-   "at": "2026-12-13T01:39Z",
+   "status": "posted",
    "via": "zernio-v2",
-   "idempotencyKey": "yt-20261213-christmas-bird-count-journal",
-   "zernio_post_id": "6b1df73ecb760678899a9e17"
+   "post_id": "6b1df73ecb760678899a9e17",
+   "video_id": "ntdpPJqWBcg",
+   "url": "https://www.youtube.com/watch?v=ntdpPJqWBcg",
+   "ai_label": true,
+   "cover": true,
+   "published_at": "2026-12-13T01:39:43Z"
   },
   "facebook": {
    "status": "posted",
    "post_id": "1108482212236069",
    "via": "zapier",
    "at": "2026-12-13T01:40Z"
+  },
+  "ig_story": {
+   "status": "attempted",
+   "at": "2026-12-13T01:49Z",
+   "via": "zernio-v2",
+   "idempotencyKey": "story-20261213-christmas-bird-count-journal"
   }
  },
  "winter-break-journal": {
