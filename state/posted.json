@@ -1277,7 +1277,8 @@
   "ig_carousel": {
    "status": "attempted",
    "via": "zernio-v2",
-   "at": "pending"
+   "post_id": "6b1f50b7f1f6559cdb464768",
+   "at": "2026-12-14T02:13:12Z"
   }
  },
  "journal-passphrase": {
@@ -1316,10 +1317,11 @@
    "at": "2026-12-14T01:58Z"
   },
   "ig_story": {
-   "status": "attempted",
+   "status": "posted",
    "via": "zernio-v2",
    "zernio_post_id": "6b1f4d95d80c3fce4dbe018b",
-   "at": "2026-12-14T01:59:49Z"
+   "platform_id": "18142344097652283",
+   "at": "2026-12-14T02:02:58Z"
   }
  }
 }
