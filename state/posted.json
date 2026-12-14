@@ -1233,7 +1233,7 @@
   "date": "2026-12-14"
  },
  "between-christmas-new-year-journal": {
-  "status": "staged",
+  "status": "posted",
   "date": "2026-12-14",
   "order": 1,
   "style": "cut-paper night + sketchnote",
@@ -1241,7 +1241,7 @@
   "hook_type": "surprise",
   "length_s": 72.5,
   "voice": "af_heart (quotes am_michael)",
-  "branch": "v-20261214-between-christmas-new-year-journal",
+  "branch": "v-20261214-between-christmas-new-year-journal (not deleted: branch deletion refused, left for cleanup_branches.sh)",
   "instagram": {
    "status": "posted",
    "via": "zernio-v2",
@@ -1275,11 +1275,14 @@
    "at": "2026-12-14T01:50:00Z"
   },
   "ig_carousel": {
-   "status": "attempted",
+   "status": "posted",
    "via": "zernio-v2",
    "post_id": "6b1f50b7f1f6559cdb464768",
-   "at": "2026-12-14T02:13:12Z"
-  }
+   "media_id": "18355839610266294",
+   "permalink": "https://www.instagram.com/p/Dg6W0WCCAKl/",
+   "at": "2026-12-14T02:14:57Z"
+  },
+  "posted_at": "2026-12-14"
  },
  "journal-passphrase": {
   "status": "staged",
@@ -1322,6 +1325,11 @@
    "zernio_post_id": "6b1f4d95d80c3fce4dbe018b",
    "platform_id": "18142344097652283",
    "at": "2026-12-14T02:02:58Z"
+  },
+  "ig_carousel": {
+   "status": "attempted",
+   "via": "zernio-v2",
+   "at": "2026-12-14T02:25Z"
   }
  }
 }
