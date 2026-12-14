@@ -1285,7 +1285,7 @@
   "posted_at": "2026-12-14"
  },
  "journal-passphrase": {
-  "status": "staged",
+  "status": "posted",
   "date": "2026-12-14",
   "order": 2,
   "style": "sketchnote",
@@ -1293,7 +1293,7 @@
   "hook_type": "stakes",
   "length_s": 67.4,
   "voice": "bf_emma (quote bm_george)",
-  "branch": "v-20261214-journal-passphrase",
+  "branch": "v-20261214-journal-passphrase (not deleted: branch deletion refused, left for cleanup_branches.sh)",
   "instagram": {
    "status": "posted",
    "via": "zernio-v2",
@@ -1327,9 +1327,13 @@
    "at": "2026-12-14T02:02:58Z"
   },
   "ig_carousel": {
-   "status": "attempted",
+   "status": "posted",
    "via": "zernio-v2",
-   "at": "2026-12-14T02:25Z"
-  }
+   "post_id": "6b1f53892e897453056cf9d2",
+   "media_id": "17935917351167223",
+   "permalink": "https://www.instagram.com/p/Dg6YMFYCO2H/",
+   "at": "2026-12-14T02:27:01Z"
+  },
+  "posted_at": "2026-12-14"
  }
 }
