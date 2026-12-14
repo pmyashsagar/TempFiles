@@ -1241,7 +1241,38 @@
   "hook_type": "surprise",
   "length_s": 72.5,
   "voice": "af_heart (quotes am_michael)",
-  "branch": "v-20261214-between-christmas-new-year-journal"
+  "branch": "v-20261214-between-christmas-new-year-journal",
+  "instagram": {
+   "status": "posted",
+   "via": "zernio-v2",
+   "post_id": "6b1f4a45ebfa1704294f9904",
+   "media_id": "18152713693576343",
+   "permalink": "https://www.instagram.com/reel/Dg6ToGhBsMw/",
+   "cover": true,
+   "published_at": "2026-12-14T01:47:38Z"
+  },
+  "youtube": {
+   "status": "posted",
+   "via": "zernio-v2",
+   "post_id": "6b1f4a5161b4f278ea1dfced",
+   "video_id": "v6IUnU1fxW4",
+   "url": "https://www.youtube.com/watch?v=v6IUnU1fxW4",
+   "ai_label": true,
+   "cover": true,
+   "published_at": "2026-12-14T01:46:46Z"
+  },
+  "facebook": {
+   "status": "posted",
+   "post_id": "1834465107856139",
+   "via": "zapier",
+   "at": "2026-12-14T01:46Z"
+  },
+  "ig_story": {
+   "status": "attempted",
+   "via": "zernio-v2",
+   "zernio_post_id": "6b1f4afe02308cba6ef66f76",
+   "at": "2026-12-14T01:48:47Z"
+  }
  },
  "journal-passphrase": {
   "status": "staged",
