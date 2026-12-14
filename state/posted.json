@@ -17,7 +17,7 @@
    "post_id": "1470896674442200"
   }
  },
- "_last_run": "2026-12-13T00:57:21Z",
+ "_last_run": "2026-12-14T00:57:14Z",
  "december-journaling-prompts": {
   "status": "considered",
   "date": "2026-11-27"
@@ -1223,5 +1223,35 @@
    "at": "2026-12-13T02:19:53Z"
   },
   "posted_at": "2026-12-13"
+ },
+ "louisa-may-alcott-journal": {
+  "status": "considered",
+  "date": "2026-12-14"
+ },
+ "google-keep-for-journaling": {
+  "status": "considered",
+  "date": "2026-12-14"
+ },
+ "between-christmas-new-year-journal": {
+  "status": "staged",
+  "date": "2026-12-14",
+  "order": 1,
+  "style": "cut-paper night + sketchnote",
+  "experiment": "duration=70-90",
+  "hook_type": "surprise",
+  "length_s": 72.5,
+  "voice": "af_heart (quotes am_michael)",
+  "branch": "v-20261214-between-christmas-new-year-journal"
+ },
+ "journal-passphrase": {
+  "status": "staged",
+  "date": "2026-12-14",
+  "order": 2,
+  "style": "sketchnote",
+  "experiment": "duration=50-70",
+  "hook_type": "stakes",
+  "length_s": 67.4,
+  "voice": "bf_emma (quote bm_george)",
+  "branch": "v-20261214-journal-passphrase"
  }
 }
