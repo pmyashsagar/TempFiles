@@ -1389,6 +1389,13 @@
    "zernio_post_id": "6b209c695af442494f22bba7",
    "platform_id": "17943657273407747",
    "at": "2026-12-15T01:49:53Z"
+  },
+  "ig_carousel": {
+   "status": "attempted",
+   "via": "zernio-v2",
+   "at": "2026-12-15T02:12:53Z",
+   "idempotency_key": "carousel-20261215-questions-to-ask-grandparents",
+   "post_id": "6b20a22c1056a733e691bfb1"
   }
  },
  "best-pens-for-journaling": {
@@ -1431,10 +1438,11 @@
    "post_id": "1716004793443677"
   },
   "ig_story": {
-   "status": "attempted",
+   "status": "posted",
    "via": "zernio-v2",
-   "at": "2026-12-15T02:00:57Z",
-   "idempotency_key": "story-20261215-best-pens-for-journaling"
+   "zernio_post_id": "6b209f5e1410ba4046d7233e",
+   "platform_id": "18101637035559263",
+   "at": "2026-12-15T02:02:27Z"
   }
  }
 }
