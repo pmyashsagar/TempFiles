@@ -1401,7 +1401,7 @@
   "posted_at": "2026-12-15"
  },
  "best-pens-for-journaling": {
-  "status": "staged",
+  "status": "posted",
   "date": "2026-12-15",
   "order": 2,
   "style": "sketchnote",
@@ -1409,7 +1409,7 @@
   "hook_type": "surprise",
   "length_s": 86.6,
   "voice": "af_nicole (quote am_michael)",
-  "branch": "v-20261215-best-pens-for-journaling",
+  "branch": "v-20261215-best-pens-for-journaling (not deleted: branch deletion refused, left for cleanup_branches.sh)",
   "instagram": {
    "status": "posted",
    "via": "zernio-v2",
@@ -1447,10 +1447,13 @@
    "at": "2026-12-15T02:02:27Z"
   },
   "ig_carousel": {
-   "status": "attempted",
+   "status": "posted",
    "via": "zernio-v2",
-   "at": "2026-12-15T02:25:00Z",
-   "idempotency_key": "carousel-20261215-best-pens-for-journaling"
-  }
+   "post_id": "6b20a5070ab018c5caa9d0e0",
+   "media_id": "18108172244639090",
+   "permalink": "https://www.instagram.com/p/Dg88-c6CE3z/",
+   "at": "2026-12-15T02:26:52Z"
+  },
+  "posted_at": "2026-12-15"
  }
 }
