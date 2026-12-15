@@ -17,7 +17,7 @@
    "post_id": "1470896674442200"
   }
  },
- "_last_run": "2026-12-14T00:57:14Z",
+ "_last_run": "2026-12-15T00:57:07Z",
  "december-journaling-prompts": {
   "status": "considered",
   "date": "2026-11-27"
@@ -1335,5 +1335,24 @@
    "at": "2026-12-14T02:27:01Z"
   },
   "posted_at": "2026-12-14"
+ },
+ "anne-lister-diary": {
+  "status": "considered",
+  "date": "2026-12-15"
+ },
+ "daylio-alternative": {
+  "status": "considered",
+  "date": "2026-12-15"
+ },
+ "questions-to-ask-grandparents": {
+  "status": "staged",
+  "date": "2026-12-15",
+  "order": 1,
+  "style": "cut-paper night + sketchnote",
+  "experiment": "duration=70-90",
+  "hook_type": "stakes",
+  "length_s": 77.5,
+  "voice": "am_michael (quotes af_nicole)",
+  "branch": "v-20261215-questions-to-ask-grandparents"
  }
 }
