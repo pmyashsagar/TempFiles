@@ -1345,7 +1345,7 @@
   "date": "2026-12-15"
  },
  "questions-to-ask-grandparents": {
-  "status": "staged",
+  "status": "posted",
   "date": "2026-12-15",
   "order": 1,
   "style": "cut-paper night + sketchnote",
@@ -1353,7 +1353,7 @@
   "hook_type": "stakes",
   "length_s": 77.5,
   "voice": "am_michael (quotes af_nicole)",
-  "branch": "v-20261215-questions-to-ask-grandparents",
+  "branch": "v-20261215-questions-to-ask-grandparents (not deleted: branch deletion refused, left for cleanup_branches.sh)",
   "instagram": {
    "status": "posted",
    "via": "zernio-v2",
@@ -1391,12 +1391,14 @@
    "at": "2026-12-15T01:49:53Z"
   },
   "ig_carousel": {
-   "status": "attempted",
+   "status": "posted",
    "via": "zernio-v2",
-   "at": "2026-12-15T02:12:53Z",
-   "idempotency_key": "carousel-20261215-questions-to-ask-grandparents",
-   "post_id": "6b20a22c1056a733e691bfb1"
-  }
+   "post_id": "6b20a22c1056a733e691bfb1",
+   "media_id": "18143889025767148",
+   "permalink": "https://www.instagram.com/p/Dg87l5DCI1e/",
+   "at": "2026-12-15T02:14:46Z"
+  },
+  "posted_at": "2026-12-15"
  },
  "best-pens-for-journaling": {
   "status": "staged",
@@ -1443,6 +1445,12 @@
    "zernio_post_id": "6b209f5e1410ba4046d7233e",
    "platform_id": "18101637035559263",
    "at": "2026-12-15T02:02:27Z"
+  },
+  "ig_carousel": {
+   "status": "attempted",
+   "via": "zernio-v2",
+   "at": "2026-12-15T02:25:00Z",
+   "idempotency_key": "carousel-20261215-best-pens-for-journaling"
   }
  }
 }
