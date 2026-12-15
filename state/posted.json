@@ -1384,10 +1384,11 @@
    "post_id": "1102854049480783"
   },
   "ig_story": {
-   "status": "attempted",
+   "status": "posted",
    "via": "zernio-v2",
-   "at": "2026-12-15T01:48:22Z",
-   "idempotency_key": "story-20261215-questions-to-ask-grandparents"
+   "zernio_post_id": "6b209c695af442494f22bba7",
+   "platform_id": "17943657273407747",
+   "at": "2026-12-15T01:49:53Z"
   }
  },
  "best-pens-for-journaling": {
@@ -1399,6 +1400,41 @@
   "hook_type": "surprise",
   "length_s": 86.6,
   "voice": "af_nicole (quote am_michael)",
-  "branch": "v-20261215-best-pens-for-journaling"
+  "branch": "v-20261215-best-pens-for-journaling",
+  "instagram": {
+   "status": "posted",
+   "via": "zernio-v2",
+   "at": "2026-12-15T01:57:46Z",
+   "idempotency_key": "reel-20261215-best-pens-for-journaling",
+   "post_id": "6b209ea24c386c1710c128b2",
+   "media_id": "18119174810169885",
+   "permalink": "https://www.instagram.com/reel/Dg85y3nz61Z/",
+   "cover": true,
+   "published_at": "2026-12-15T01:59:33Z"
+  },
+  "youtube": {
+   "status": "posted",
+   "via": "zernio-v2",
+   "at": "2026-12-15T01:58:03Z",
+   "idempotency_key": "yt-20261215-best-pens-for-journaling",
+   "post_id": "6b209eac5954ec193d969b58",
+   "video_id": "_MhyNNx-xa0",
+   "url": "https://www.youtube.com/watch?v=_MhyNNx-xa0",
+   "ai_label": true,
+   "cover": true,
+   "published_at": "2026-12-15T01:58:45Z"
+  },
+  "facebook": {
+   "status": "posted",
+   "via": "zapier",
+   "at": "2026-12-15T01:58:10Z",
+   "post_id": "1716004793443677"
+  },
+  "ig_story": {
+   "status": "attempted",
+   "via": "zernio-v2",
+   "at": "2026-12-15T02:00:57Z",
+   "idempotency_key": "story-20261215-best-pens-for-journaling"
+  }
  }
 }
