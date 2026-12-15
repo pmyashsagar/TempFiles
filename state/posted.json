@@ -1353,6 +1353,52 @@
   "hook_type": "stakes",
   "length_s": 77.5,
   "voice": "am_michael (quotes af_nicole)",
-  "branch": "v-20261215-questions-to-ask-grandparents"
+  "branch": "v-20261215-questions-to-ask-grandparents",
+  "instagram": {
+   "status": "posted",
+   "via": "zernio-v2",
+   "at": "2026-12-15T01:45:00Z",
+   "idempotency_key": "reel-20261215-questions-to-ask-grandparents",
+   "post_id": "6b209ba1c9d03ca65f98153a",
+   "media_id": "18116313689332259",
+   "permalink": "https://www.instagram.com/reel/Dg84aVltGog/",
+   "cover": true,
+   "published_at": "2026-12-15T01:47:25Z"
+  },
+  "youtube": {
+   "status": "posted",
+   "via": "zernio-v2",
+   "at": "2026-12-15T01:45:23Z",
+   "idempotency_key": "yt-20261215-questions-to-ask-grandparents",
+   "post_id": "6b209bb30d7e7394e1291ee4",
+   "video_id": "UwK9VHpAmUI",
+   "url": "https://www.youtube.com/watch?v=UwK9VHpAmUI",
+   "ai_label": true,
+   "cover": true,
+   "published_at": "2026-12-15T01:46:45Z"
+  },
+  "facebook": {
+   "status": "posted",
+   "via": "zapier",
+   "at": "2026-12-15T01:45:32Z",
+   "post_id": "1102854049480783"
+  },
+  "ig_story": {
+   "status": "attempted",
+   "via": "zernio-v2",
+   "at": "2026-12-15T01:48:22Z",
+   "idempotency_key": "story-20261215-questions-to-ask-grandparents"
+  }
+ },
+ "best-pens-for-journaling": {
+  "status": "staged",
+  "date": "2026-12-15",
+  "order": 2,
+  "style": "sketchnote",
+  "experiment": "duration=70-90",
+  "hook_type": "surprise",
+  "length_s": 86.6,
+  "voice": "af_nicole (quote am_michael)",
+  "branch": "v-20261215-best-pens-for-journaling"
  }
 }
