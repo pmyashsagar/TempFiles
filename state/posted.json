@@ -1552,10 +1552,12 @@
    "post_id": "2979977135693098"
   },
   "ig_story": {
-   "status": "attempted",
+   "status": "posted",
    "via": "zernio-v2",
-   "at": "2026-12-16T01:50:43Z",
-   "idempotency_key": "story-20261216-organize-a-digital-journal"
+   "at": "2026-12-16T01:51:56Z",
+   "idempotency_key": "story-20261216-organize-a-digital-journal",
+   "zernio_post_id": "6b21ee765a5866ebb6e4214c",
+   "platform_id": "18369162121219334"
   }
  }
 }
