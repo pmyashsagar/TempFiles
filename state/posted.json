@@ -1504,10 +1504,12 @@
    "post_id": "2100329798037075"
   },
   "ig_story": {
-   "status": "attempted",
+   "status": "posted",
    "via": "zernio-v2",
-   "at": "2026-12-16T01:37:03Z",
-   "idempotency_key": "story-20261216-jolabokaflod-reading-night"
+   "at": "2026-12-16T01:37:57Z",
+   "idempotency_key": "story-20261216-jolabokaflod-reading-night",
+   "zernio_post_id": "6b21eb4520031533def33945",
+   "platform_id": "18122394479115213"
   }
  },
  "organize-a-digital-journal": {
@@ -1519,6 +1521,41 @@
   "hook_type": "stakes",
   "length_s": 73.2,
   "voice": "bf_emma (quote bm_george)",
-  "branch": "v-20261216-organize-a-digital-journal"
+  "branch": "v-20261216-organize-a-digital-journal",
+  "instagram": {
+   "status": "posted",
+   "via": "zernio-v2",
+   "at": "2026-12-16T01:48:11Z",
+   "idempotency_key": "reel-20261216-organize-a-digital-journal",
+   "post_id": "6b21ede78150fb3341a44fa9",
+   "media_id": "18114314090364001",
+   "permalink": "https://www.instagram.com/reel/Dg_djkqPp2Z/",
+   "cover": true,
+   "published_at": "2026-12-16T01:50:33Z"
+  },
+  "youtube": {
+   "status": "posted",
+   "via": "zernio-v2",
+   "at": "2026-12-16T01:48:11Z",
+   "idempotency_key": "yt-20261216-organize-a-digital-journal",
+   "post_id": "6b21edf10564c7722d7ba985",
+   "video_id": "m2nTj-M0VK4",
+   "url": "https://www.youtube.com/watch?v=m2nTj-M0VK4",
+   "ai_label": true,
+   "cover": true,
+   "published_at": "2026-12-16T01:49:43Z"
+  },
+  "facebook": {
+   "status": "posted",
+   "via": "zapier",
+   "at": "2026-12-16T01:48:11Z",
+   "post_id": "2979977135693098"
+  },
+  "ig_story": {
+   "status": "attempted",
+   "via": "zernio-v2",
+   "at": "2026-12-16T01:50:43Z",
+   "idempotency_key": "story-20261216-organize-a-digital-journal"
+  }
  }
 }
