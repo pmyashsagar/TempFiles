@@ -24,6 +24,7 @@ Public cover URL: `https://raw.githubusercontent.com/pmyashsagar/TempFiles/<bran
 - Metricool YouTube: `info.videoThumbnailUrl` = the cover URL.
 - Zapier YouTube `upload_video`: `thumbnail` = the cover URL.
 - Facebook (Zapier `page_video`): no cover field; nothing to pass.
+COVER CHECK (owner report 2026-12-16: no covers on the Instagram reels since the switch to Zernio v2 on 2026-12-13, although state said `"cover": true`). Cause: the v2 recipe put the cover in `mediaItems[].thumbnail`, which Instagram does not read; validatePost said so as a WARNING and the post went out with Instagram's automatic cover. In v2 the Instagram reel cover is `platforms[].platformOptions.thumbnailUrl` (validated 2026-12-16, no warnings); YouTube keeps `mediaItems[].thumbnail`. Belt and braces: since 2026-12-16 the cover is also frame 0 of video.mp4 (finish_hq.sh --cover), so even a dropped cover falls back to our design; before posting, check frame 0 of the staged video.mp4 is the cover. Record `"cover": true` only when validatePost had NO cover warning.
 If a cover URL is rejected, post again WITHOUT the cover only after the verify step shows the first attempt did not publish. Record `"cover": true|false` per platform in state/posted.json.
 
 ## 2a-2. INSTAGRAM STORY (owner request 2026-11-29: stories were missing)
@@ -60,9 +61,11 @@ search_operations, call_operation; load with ToolSearch `select:...`), use it IN
 missing or a v2 call fails with a non-retryable error before anything was created, use the v1 calls above as before. Same accounts:
 Instagram `6b0980a733e982d064533e8b`, YouTube `6b098156cc1f25f7624e53b8`. Tested 2026-12-10 with validatePost (no posting):
 - BEFORE every post: `call_operation` `validatePost` with the same body as below. It checks every destination without publishing and refuses
-  unknown fields. Post only when `valid: true`.
-- Reel + cover: `create_post` body `{content: meta.instagram_caption, mediaItems:[{type:"video", url:<video raw URL>, thumbnail:<cover raw URL>}],
-  platforms:[{platform:"instagram", accountId:"6b0980a733e982d064533e8b"}], publishNow:true}`, `idempotencyKey:"reel-<date>-<slug>"`.
+  unknown fields. Post only when `valid: true` AND `issues` is empty: a WARNING is a real problem (a warning is how the lost covers showed); fix the body and validate again.
+- Reel + cover: `create_post` body `{content: meta.instagram_caption, mediaItems:[{type:"video", url:<video raw URL>}],
+  platforms:[{platform:"instagram", accountId:"6b0980a733e982d064533e8b", platformOptions:{thumbnailUrl:<cover raw URL>}}], publishNow:true}`,
+  `idempotencyKey:"reel-<date>-<slug>"`. The Instagram cover goes ONLY in platformOptions.thumbnailUrl (mediaItems[].thumbnail is ignored by
+  Instagram: that is why 12-13..12-16 reels had no cover).
 - YouTube Short: `create_post` body `{content: youtube.description, tags: youtube.tags, mediaItems:[{type:"video", url, thumbnail:<cover>}],
   platforms:[{platform:"youtube", accountId:"6b098156cc1f25f7624e53b8", platformOptions:{title: youtube.title, visibility:"public",
   madeForKids:false, containsSyntheticMedia:true, categoryId:"27"}}], publishNow:true}`, `idempotencyKey:"yt-<date>-<slug>"`. The AI label is

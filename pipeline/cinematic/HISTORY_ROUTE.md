@@ -128,7 +128,8 @@ Subtitles are the notebook style: cream dotted slip, washi tape, Patrick Hand, m
 running text, as in the hard rules.
 
 ## 7. Then the normal pipeline (RUNBOOK_CREATE section 5 onwards, unchanged)
-FINISH WITH `pipeline/finish_hq.sh --copy out/master.mp4 video.mp4` (owner decision 2026-12-10: no quality loss; this
+MAKE THE COVER FIRST (make_cover.mjs, below), THEN FINISH WITH `pipeline/finish_hq.sh --cover cover.jpg out/master.mp4 video.mp4`
+(the cover becomes frame 0, see RUNBOOK_CREATE 5 FINISH; owner decision 2026-12-10: no quality loss; this
 replaces compress_cinematic.sh). It only remuxes the CRF-14 master for fast start when it is under 95 MB (typical 35-60 MB for
 60-90 s) and re-encodes at CRF 15-21 only if it is larger; if it exits 1, do not stage. Then QA contact sheet,
 cover with `make_cover.mjs` (frame = the hero photo, map or page at its best moment, from out/film.mp4 which has no subtitles; a tall hero such as a page must be cropped to a band about 600 px high, e.g. `--crop 560,1200`, or the card hits the brand line), carousel, meta.json, stage.
