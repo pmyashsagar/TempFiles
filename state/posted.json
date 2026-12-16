@@ -17,7 +17,7 @@
    "post_id": "1470896674442200"
   }
  },
- "_last_run": "2026-12-15T00:57:07Z",
+ "_last_run": "2026-12-16T00:57:33Z",
  "december-journaling-prompts": {
   "status": "considered",
   "date": "2026-11-27"
@@ -1523,7 +1523,7 @@
   "posted_at": "2026-12-16"
  },
  "organize-a-digital-journal": {
-  "status": "staged",
+  "status": "posted",
   "date": "2026-12-16",
   "order": 2,
   "style": "sketchnote",
@@ -1531,7 +1531,7 @@
   "hook_type": "stakes",
   "length_s": 73.2,
   "voice": "bf_emma (quote bm_george)",
-  "branch": "v-20261216-organize-a-digital-journal",
+  "branch": "v-20261216-organize-a-digital-journal (not deleted: branch deletion refused, left for cleanup_branches.sh)",
   "instagram": {
    "status": "posted",
    "via": "zernio-v2",
@@ -1570,10 +1570,14 @@
    "platform_id": "18369162121219334"
   },
   "ig_carousel": {
-   "status": "attempted",
+   "status": "posted",
    "via": "zernio-v2",
-   "at": "pending-slot",
-   "idempotency_key": "carousel-20261216-organize-a-digital-journal"
-  }
+   "idempotency_key": "carousel-20261216-organize-a-digital-journal",
+   "post_id": "6b21f3ff93ec50b6b0f339bd",
+   "media_id": "18125115844957577",
+   "permalink": "https://www.instagram.com/p/Dg_goQtCjFH/",
+   "at": "2026-12-16T02:16:55Z"
+  },
+  "posted_at": "2026-12-16"
  }
 }
