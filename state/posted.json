@@ -1601,7 +1601,44 @@
   "pick": "VIDEO PICK 7/10: moment 2, tonight 1, bridge 1, hook 2, send 1 (normal length)",
   "length_s": 68.3,
   "voice": "edge-tts en-US-AndrewNeural (no quote lines)",
-  "branch": "v-20261217-anne-frank-rewrote-her-diary"
+  "branch": "v-20261217-anne-frank-rewrote-her-diary",
+  "instagram": {
+   "status": "posted",
+   "via": "zernio-v2",
+   "at": "2026-12-17T01:44:37Z",
+   "idempotency_key": "reel-20261217-anne-frank-rewrote-her-diary",
+   "post_id": "6b233e851c441745d898c281",
+   "media_id": "18140414914735428",
+   "permalink": "https://www.instagram.com/reel/DhCB5yCOUTr/",
+   "cover": true,
+   "published_at": "2026-12-17T01:46:41Z"
+  },
+  "youtube": {
+   "status": "posted",
+   "via": "zernio-v2",
+   "at": "2026-12-17T01:44:41Z",
+   "idempotency_key": "yt-20261217-anne-frank-rewrote-her-diary",
+   "post_id": "6b233e899dbddac85beddbff",
+   "video_id": "1X-y-daBMgk",
+   "url": "https://www.youtube.com/watch?v=1X-y-daBMgk",
+   "ai_label": true,
+   "cover": true,
+   "published_at": "2026-12-17T01:45:51Z"
+  },
+  "facebook": {
+   "status": "posted",
+   "via": "zapier",
+   "at": "2026-12-17T01:44:45Z",
+   "post_id": "2796509314114634"
+  },
+  "ig_story": {
+   "status": "posted",
+   "via": "zernio-v2",
+   "at": "2026-12-17T01:49:48Z",
+   "idempotency_key": "story-20261217-anne-frank-rewrote-her-diary",
+   "zernio_post_id": "6b233fbc61f5e8e8e16dcf66",
+   "platform_id": "18108590582033413"
+  }
  },
  "letter-to-future-self-new-year": {
   "status": "staged",
@@ -1614,6 +1651,42 @@
   "pick": "VIDEO PICK 9/10: moment 2, tonight 2, bridge 2, hook 2, send 1 (normal length)",
   "length_s": 73.8,
   "voice": "af_nicole (quote am_michael)",
-  "branch": "v-20261217-letter-to-future-self-new-year"
+  "branch": "v-20261217-letter-to-future-self-new-year",
+  "instagram": {
+   "status": "posted",
+   "via": "zernio-v2",
+   "at": "2026-12-17T01:55:59Z",
+   "idempotency_key": "reel-20261217-letter-to-future-self-new-year",
+   "post_id": "6b23412ff18a79f8c2757753",
+   "media_id": "18004605374817525",
+   "permalink": "https://www.instagram.com/reel/DhCDJopSg8t/",
+   "cover": true,
+   "published_at": "2026-12-17T01:57:38Z"
+  },
+  "youtube": {
+   "status": "posted",
+   "via": "zernio-v2",
+   "at": "2026-12-17T01:56:03Z",
+   "idempotency_key": "yt-20261217-letter-to-future-self-new-year",
+   "post_id": "6b234133eeadd58da9d26475",
+   "video_id": "dwFYqmcl4to",
+   "url": "https://www.youtube.com/watch?v=dwFYqmcl4to",
+   "ai_label": true,
+   "cover": true,
+   "published_at": "2026-12-17T01:56:41Z"
+  },
+  "facebook": {
+   "status": "posted",
+   "via": "zapier",
+   "at": "2026-12-17T01:56:06Z",
+   "post_id": "1740821770990024"
+  },
+  "ig_story": {
+   "status": "attempted",
+   "via": "zernio-v2",
+   "at": "2026-12-17T02:00:15Z",
+   "idempotency_key": "story-20261217-letter-to-future-self-new-year",
+   "zernio_post_id": "6b23422fb7c1b41fab578feb"
+  }
  }
 }
