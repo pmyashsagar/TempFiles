@@ -1589,5 +1589,31 @@
   "status": "considered",
   "date": "2026-12-17",
   "pick_score": 5
+ },
+ "anne-frank-rewrote-her-diary": {
+  "status": "staged",
+  "date": "2026-12-17",
+  "order": 1,
+  "style": "cinematic",
+  "experiment": "duration=50-70",
+  "hook_type": "surprise",
+  "topic_type": "story",
+  "pick": "VIDEO PICK 7/10: moment 2, tonight 1, bridge 1, hook 2, send 1 (normal length)",
+  "length_s": 68.3,
+  "voice": "edge-tts en-US-AndrewNeural (no quote lines)",
+  "branch": "v-20261217-anne-frank-rewrote-her-diary"
+ },
+ "letter-to-future-self-new-year": {
+  "status": "staged",
+  "date": "2026-12-17",
+  "order": 2,
+  "style": "cut-paper night + sketchnote",
+  "experiment": "duration=70-90",
+  "hook_type": "stakes",
+  "topic_type": "moment",
+  "pick": "VIDEO PICK 9/10: moment 2, tonight 2, bridge 2, hook 2, send 1 (normal length)",
+  "length_s": 73.8,
+  "voice": "af_nicole (quote am_michael)",
+  "branch": "v-20261217-letter-to-future-self-new-year"
  }
 }
