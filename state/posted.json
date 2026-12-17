@@ -17,7 +17,7 @@
    "post_id": "1470896674442200"
   }
  },
- "_last_run": "2026-12-16T00:57:33Z",
+ "_last_run": "2026-12-17T00:54:34Z",
  "december-journaling-prompts": {
   "status": "considered",
   "date": "2026-11-27"
@@ -1579,5 +1579,15 @@
    "at": "2026-12-16T02:16:55Z"
   },
   "posted_at": "2026-12-16"
+ },
+ "end-of-year-reflection-questions": {
+  "status": "considered",
+  "date": "2026-12-17",
+  "pick_score": 6
+ },
+ "how-to-do-morning-pages": {
+  "status": "considered",
+  "date": "2026-12-17",
+  "pick_score": 5
  }
 }
