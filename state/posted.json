@@ -1591,7 +1591,7 @@
   "pick_score": 5
  },
  "anne-frank-rewrote-her-diary": {
-  "status": "staged",
+  "status": "posted",
   "date": "2026-12-17",
   "order": 1,
   "style": "cinematic",
@@ -1601,7 +1601,7 @@
   "pick": "VIDEO PICK 7/10: moment 2, tonight 1, bridge 1, hook 2, send 1 (normal length)",
   "length_s": 68.3,
   "voice": "edge-tts en-US-AndrewNeural (no quote lines)",
-  "branch": "v-20261217-anne-frank-rewrote-her-diary",
+  "branch": "v-20261217-anne-frank-rewrote-her-diary (not deleted: branch deletion refused, left for cleanup_branches.sh)",
   "instagram": {
    "status": "posted",
    "via": "zernio-v2",
@@ -1638,10 +1638,20 @@
    "idempotency_key": "story-20261217-anne-frank-rewrote-her-diary",
    "zernio_post_id": "6b233fbc61f5e8e8e16dcf66",
    "platform_id": "18108590582033413"
-  }
+  },
+  "ig_carousel": {
+   "status": "posted",
+   "via": "zernio-v2",
+   "idempotency_key": "carousel-20261217-anne-frank-rewrote-her-diary",
+   "post_id": "6b23440a43826113d5e75ba5",
+   "media_id": "18194704624364376",
+   "permalink": "https://www.instagram.com/p/DhCEoVYCJ0l/",
+   "at": "2026-12-17T02:09:59Z"
+  },
+  "posted_at": "2026-12-17"
  },
  "letter-to-future-self-new-year": {
-  "status": "staged",
+  "status": "posted",
   "date": "2026-12-17",
   "order": 2,
   "style": "cut-paper night + sketchnote",
@@ -1651,7 +1661,7 @@
   "pick": "VIDEO PICK 9/10: moment 2, tonight 2, bridge 2, hook 2, send 1 (normal length)",
   "length_s": 73.8,
   "voice": "af_nicole (quote am_michael)",
-  "branch": "v-20261217-letter-to-future-self-new-year",
+  "branch": "v-20261217-letter-to-future-self-new-year (not deleted: branch deletion refused, left for cleanup_branches.sh)",
   "instagram": {
    "status": "posted",
    "via": "zernio-v2",
@@ -1682,11 +1692,22 @@
    "post_id": "1740821770990024"
   },
   "ig_story": {
-   "status": "attempted",
+   "status": "posted",
    "via": "zernio-v2",
    "at": "2026-12-17T02:00:15Z",
    "idempotency_key": "story-20261217-letter-to-future-self-new-year",
-   "zernio_post_id": "6b23422fb7c1b41fab578feb"
-  }
+   "zernio_post_id": "6b23422fb7c1b41fab578feb",
+   "platform_id": "18080476097746579"
+  },
+  "ig_carousel": {
+   "status": "posted",
+   "via": "zernio-v2",
+   "idempotency_key": "carousel-20261217-letter-to-future-self-new-year",
+   "post_id": "6b2346726159c1f44651cc55",
+   "media_id": "18141017146738077",
+   "permalink": "https://www.instagram.com/p/DhCF4TviO9f/",
+   "at": "2026-12-17T02:20:54Z"
+  },
+  "posted_at": "2026-12-17"
  }
 }
