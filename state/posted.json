@@ -17,7 +17,7 @@
    "post_id": "1470896674442200"
   }
  },
- "_last_run": "2026-12-17T00:54:34Z",
+ "_last_run": "2026-12-18T00:56:48Z",
  "december-journaling-prompts": {
   "status": "considered",
   "date": "2026-11-27"
@@ -1709,5 +1709,41 @@
    "at": "2026-12-17T02:20:54Z"
   },
   "posted_at": "2026-12-17"
+ },
+ "encrypt-digital-diary": {
+  "status": "considered",
+  "date": "2026-12-18",
+  "pick": "VIDEO PICK 3/10: moment 0, tonight 1, bridge 1, hook 1, send 0"
+ },
+ "shackleton-endurance-diary": {
+  "status": "considered",
+  "date": "2026-12-18",
+  "pick": "VIDEO PICK 7/10: moment 1, tonight 2, bridge 2, hook 1, send 1 (story, cinematic); lost the tie with freewriting-exercises on the history-film watch note"
+ },
+ "freewriting-exercises": {
+  "status": "staged",
+  "date": "2026-12-18",
+  "order": 1,
+  "style": "sketchnote",
+  "experiment": "duration=50-70",
+  "hook_type": "stakes",
+  "topic_type": "practice",
+  "pick": "VIDEO PICK 7/10: moment 1, tonight 2, bridge 2, hook 2, send 0 (normal length); tie with shackleton-endurance-diary (7) broken by the history-film watch note (anne-frank 12-17 reach 96, skip 73%)",
+  "length_s": 51.5,
+  "voice": "af_heart",
+  "branch": "v-20261218-freewriting-exercises"
+ },
+ "letter-of-gratitude-examples": {
+  "status": "staged",
+  "date": "2026-12-18",
+  "order": 2,
+  "style": "cut-paper night + sketchnote",
+  "experiment": "duration=50-70",
+  "hook_type": "stakes",
+  "topic_type": "moment",
+  "pick": "VIDEO PICK 10/10: moment 2, tonight 2, bridge 2, hook 2, send 2 (normal length)",
+  "length_s": 58.9,
+  "voice": "bf_emma (quotes am_michael)",
+  "branch": "v-20261218-letter-of-gratitude-examples"
  }
 }

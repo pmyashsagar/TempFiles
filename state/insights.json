@@ -3779,8 +3779,8 @@
   "18114314090364001": {
    "id": "18114314090364001",
    "platform": "instagram",
-   "reach": 98,
-   "views": 115,
+   "reach": 100,
+   "views": 117,
    "likes": 0,
    "shares": 0,
    "saves": 2,
@@ -3789,13 +3789,19 @@
    "slug": "organize-a-digital-journal",
    "style": "sketchnote",
    "duration": 73.2,
-   "read_at": "2026-12-17"
+   "read_at": "2026-12-18",
+   "topic_type": null,
+   "order": 2,
+   "igReelsAvgWatchTime": 10268,
+   "reelsSkipRate": 54.3,
+   "watch_ratio": 0.14,
+   "engagement": 0.02
   },
   "18115959227618255": {
    "id": "18115959227618255",
    "platform": "instagram",
-   "reach": 46,
-   "views": 52,
+   "reach": 52,
+   "views": 57,
    "likes": 1,
    "shares": 0,
    "saves": 0,
@@ -3804,7 +3810,13 @@
    "slug": "jolabokaflod-reading-night",
    "style": "cut-paper night + sketchnote",
    "duration": 77.7,
-   "read_at": "2026-12-17"
+   "read_at": "2026-12-18",
+   "topic_type": null,
+   "order": 1,
+   "igReelsAvgWatchTime": 8122,
+   "reelsSkipRate": 61.1,
+   "watch_ratio": 0.105,
+   "engagement": 0.0
   },
   "18125115844957577": {
    "id": "18125115844957577",
@@ -3831,11 +3843,13 @@
   "m2nTj-M0VK4": {
    "id": "m2nTj-M0VK4",
    "platform": "youtube",
-   "views": 16,
+   "views": 19,
    "slug": "organize-a-digital-journal",
    "style": "sketchnote",
    "duration": 73.2,
-   "read_at": "2026-12-17"
+   "read_at": "2026-12-18",
+   "topic_type": null,
+   "order": 2
   },
   "BsXwsFRXccI": {
    "id": "BsXwsFRXccI",
@@ -3844,8 +3858,70 @@
    "slug": "jolabokaflod-reading-night",
    "style": "cut-paper night + sketchnote",
    "duration": 77.7,
-   "read_at": "2026-12-17"
+   "read_at": "2026-12-18",
+   "topic_type": null,
+   "order": 1
+  },
+  "18004605374817525": {
+   "id": "18004605374817525",
+   "platform": "instagram",
+   "slug": "letter-to-future-self-new-year",
+   "style": "cut-paper night + sketchnote",
+   "duration": 73.8,
+   "topic_type": "moment",
+   "order": 2,
+   "read_at": "2026-12-18",
+   "reach": 1166,
+   "views": 1343,
+   "shares": 24,
+   "saves": 49,
+   "igReelsAvgWatchTime": 10295,
+   "reelsSkipRate": 56.3,
+   "watch_ratio": 0.139,
+   "engagement": 0.063
+  },
+  "18140414914735428": {
+   "id": "18140414914735428",
+   "platform": "instagram",
+   "slug": "anne-frank-rewrote-her-diary",
+   "style": "cinematic",
+   "duration": 68.3,
+   "topic_type": "story",
+   "order": 1,
+   "read_at": "2026-12-18",
+   "reach": 96,
+   "views": 111,
+   "shares": 0,
+   "saves": 2,
+   "igReelsAvgWatchTime": 10248,
+   "reelsSkipRate": 73.3,
+   "watch_ratio": 0.15,
+   "engagement": 0.021
+  },
+  "dwFYqmcl4to": {
+   "id": "dwFYqmcl4to",
+   "platform": "youtube",
+   "slug": "letter-to-future-self-new-year",
+   "style": "cut-paper night + sketchnote",
+   "duration": 73.8,
+   "topic_type": "moment",
+   "order": 2,
+   "read_at": "2026-12-18",
+   "views": 9,
+   "likes": 0
+  },
+  "1X-y-daBMgk": {
+   "id": "1X-y-daBMgk",
+   "platform": "youtube",
+   "slug": "anne-frank-rewrote-her-diary",
+   "style": "cinematic",
+   "duration": 68.3,
+   "topic_type": "story",
+   "order": 1,
+   "read_at": "2026-12-18",
+   "views": 28,
+   "likes": 1
   }
  },
- "_updated": "2026-12-17"
+ "_updated": "2026-12-18"
 }
