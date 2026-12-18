@@ -1721,7 +1721,7 @@
   "pick": "VIDEO PICK 7/10: moment 1, tonight 2, bridge 2, hook 1, send 1 (story, cinematic); lost the tie with freewriting-exercises on the history-film watch note"
  },
  "freewriting-exercises": {
-  "status": "staged",
+  "status": "posted",
   "date": "2026-12-18",
   "order": 1,
   "style": "sketchnote",
@@ -1731,10 +1731,48 @@
   "pick": "VIDEO PICK 7/10: moment 1, tonight 2, bridge 2, hook 2, send 0 (normal length); tie with shackleton-endurance-diary (7) broken by the history-film watch note (anne-frank 12-17 reach 96, skip 73%)",
   "length_s": 51.5,
   "voice": "af_heart",
-  "branch": "v-20261218-freewriting-exercises"
+  "branch": "v-20261218-freewriting-exercises (not deleted: branch deletion refused, left for cleanup_branches.sh)",
+  "instagram": {
+   "status": "posted",
+   "via": "zernio-v2",
+   "idempotency_key": "reel-20261218-freewriting-exercises",
+   "post_id": "6b248c5d0548ee8f144e8e7d",
+   "media_id": "18106151741416862",
+   "permalink": "https://www.instagram.com/reel/DhEk253MdEv/",
+   "cover": true,
+   "published_at": "2026-12-18T01:30:36Z"
+  },
+  "youtube": {
+   "status": "posted",
+   "via": "zernio-v2",
+   "idempotency_key": "yt-20261218-freewriting-exercises",
+   "post_id": "6b248c6829fff97d0fcc2312",
+   "video_id": "cV7ciUufQDQ",
+   "url": "https://www.youtube.com/watch?v=cV7ciUufQDQ",
+   "ai_label": "containsSyntheticMedia:true",
+   "thumbnail": true,
+   "published_at": "2026-12-18T01:29:45Z"
+  },
+  "facebook": {
+   "status": "posted",
+   "via": "zapier page_video",
+   "id": "1984962602886383"
+  },
+  "ig_story": {
+   "status": "posted",
+   "via": "zernio-v2",
+   "post_id": "6b248cf4608bf13547feb1f5",
+   "media_id": "18139165021662158"
+  },
+  "ig_carousel": {
+   "via": "zernio-v2",
+   "post_id": "6b2492ce18a42edcc5c8ca3e",
+   "media_id": "18002522667050892",
+   "permalink": "https://www.instagram.com/p/DhEoL95CGiV/"
+  }
  },
  "letter-of-gratitude-examples": {
-  "status": "staged",
+  "status": "posted",
   "date": "2026-12-18",
   "order": 2,
   "style": "cut-paper night + sketchnote",
@@ -1744,6 +1782,44 @@
   "pick": "VIDEO PICK 10/10: moment 2, tonight 2, bridge 2, hook 2, send 2 (normal length)",
   "length_s": 58.9,
   "voice": "bf_emma (quotes am_michael)",
-  "branch": "v-20261218-letter-of-gratitude-examples"
+  "branch": "v-20261218-letter-of-gratitude-examples (not deleted: branch deletion refused, left for cleanup_branches.sh)",
+  "instagram": {
+   "status": "posted",
+   "via": "zernio-v2",
+   "idempotency_key": "reel-20261218-letter-of-gratitude-examples",
+   "post_id": "6b248f214d97e5ca13458809",
+   "media_id": "18034802927921564",
+   "permalink": "https://www.instagram.com/reel/DhEmOlEtsWY/",
+   "cover": true,
+   "published_at": "2026-12-18T01:42:33Z"
+  },
+  "youtube": {
+   "status": "posted",
+   "via": "zernio-v2",
+   "idempotency_key": "yt-20261218-letter-of-gratitude-examples",
+   "post_id": "6b248f241d1d2d6cdf29bda7",
+   "video_id": "Ri5wiSK_p_M",
+   "url": "https://www.youtube.com/watch?v=Ri5wiSK_p_M",
+   "ai_label": "containsSyntheticMedia:true",
+   "thumbnail": true,
+   "published_at": "2026-12-18T01:41:51Z"
+  },
+  "facebook": {
+   "status": "posted",
+   "via": "zapier page_video",
+   "id": "1158019203787777"
+  },
+  "ig_story": {
+   "status": "posted",
+   "via": "zernio-v2",
+   "post_id": "6b2490271d1d2d6cdf29bdae",
+   "media_id": "18355941910280427"
+  },
+  "ig_carousel": {
+   "via": "zernio-v2",
+   "post_id": "6b249529d29c36fc6469d36d",
+   "media_id": "18124295290782639",
+   "permalink": "https://www.instagram.com/p/DhEpTc2iqid/"
+  }
  }
 }
