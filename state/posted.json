@@ -17,7 +17,7 @@
    "post_id": "1470896674442200"
   }
  },
- "_last_run": "2026-12-18T00:56:48Z",
+ "_last_run": "2026-12-19T00:56:22Z",
  "december-journaling-prompts": {
   "status": "considered",
   "date": "2026-11-27"
@@ -1820,6 +1820,108 @@
    "post_id": "6b249529d29c36fc6469d36d",
    "media_id": "18124295290782639",
    "permalink": "https://www.instagram.com/p/DhEpTc2iqid/"
+  }
+ },
+ "martha-ballard-diary": {
+  "status": "considered",
+  "date": "2026-12-19",
+  "pick": "VIDEO PICK 6/10: moment 1, tonight 2, bridge 1, hook 1, send 1 (story; history films weak on Instagram)"
+ },
+ "online-diary": {
+  "status": "considered",
+  "date": "2026-12-19",
+  "pick": "VIDEO PICK 6/10: moment 1, tonight 2, bridge 2, hook 1, send 0 (utility)"
+ },
+ "thank-you-letter-to-mentor": {
+  "status": "staged",
+  "date": "2026-12-19",
+  "order": 1,
+  "style": "sketchnote",
+  "experiment": "duration=70-90",
+  "hook_type": "stakes",
+  "topic_type": "moment",
+  "pick": "VIDEO PICK 10/10: moment 2, tonight 2, bridge 2, hook 2, send 2 (normal length)",
+  "length_s": 76.1,
+  "voice": "am_michael + af_nicole (quote)",
+  "branch": "v-20261219-thank-you-letter-to-mentor",
+  "cover": true,
+  "instagram": {
+   "via": "zernio-v2",
+   "post_id": "6b25de520cb79fc432801e9f",
+   "media_id": "17987905977131345",
+   "permalink": "https://www.instagram.com/reel/DhHJ8W2RtPQ/",
+   "cover": true,
+   "at": "2026-12-19T01:33:18Z"
+  },
+  "youtube": {
+   "via": "zernio-v2",
+   "post_id": "6b25de61a7e9215f78299e3d",
+   "video_id": "K1m5AYtE3u0",
+   "url": "https://www.youtube.com/watch?v=K1m5AYtE3u0",
+   "status": "PUBLISHED",
+   "ai_label": "containsSyntheticMedia",
+   "thumbnail": true
+  },
+  "facebook": {
+   "via": "zapier page_video",
+   "id": "1173189355199766"
+  },
+  "ig_story": {
+   "status": "posted",
+   "via": "zernio-v2",
+   "post_id": "6b25dfa7d9718f8c035a6558",
+   "media_id": "18094518365513712"
+  },
+  "ig_carousel": {
+   "status": "scheduled",
+   "via": "zernio-v2",
+   "post_id": "6b25e22917ab6e62265b2c8e",
+   "scheduledFor": "2026-12-19T01:59:00Z"
+  }
+ },
+ "how-to-journal": {
+  "status": "staged",
+  "date": "2026-12-19",
+  "order": 2,
+  "style": "cut-paper night + sketchnote",
+  "experiment": "duration=70-90",
+  "hook_type": "contrast",
+  "topic_type": "practice",
+  "pick": "VIDEO PICK 8/10: moment 1, tonight 2, bridge 2, hook 2, send 1 (normal length)",
+  "length_s": 75.4,
+  "voice": "af_nicole + am_michael (example)",
+  "branch": "v-20261219-how-to-journal",
+  "cover": true,
+  "instagram": {
+   "via": "zernio-v2",
+   "post_id": "6b25e11bd1b524d5834d85b4",
+   "media_id": "18084673724562161",
+   "permalink": "https://www.instagram.com/reel/DhHLQjzBzal/",
+   "cover": true,
+   "at": "2026-12-19T01:44:46Z"
+  },
+  "youtube": {
+   "via": "zernio-v2",
+   "post_id": "6b25e12a46aa4e51d90db357",
+   "video_id": "SpQiPR42UcM",
+   "url": "https://www.youtube.com/watch?v=SpQiPR42UcM",
+   "status": "PUBLISHED",
+   "ai_label": "containsSyntheticMedia",
+   "thumbnail": true
+  },
+  "facebook": {
+   "via": "zapier page_video",
+   "id": "1825738212041483"
+  },
+  "ig_story": {
+   "status": "attempted",
+   "post_id": "6b25e215b7d1550530469cae"
+  },
+  "ig_carousel": {
+   "status": "scheduled",
+   "via": "zernio-v2",
+   "post_id": "6b25e22e4130dbf7f0adc891",
+   "scheduledFor": "2026-12-19T02:10:00Z"
   }
  }
 }
