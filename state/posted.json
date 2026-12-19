@@ -1833,7 +1833,7 @@
   "pick": "VIDEO PICK 6/10: moment 1, tonight 2, bridge 2, hook 1, send 0 (utility)"
  },
  "thank-you-letter-to-mentor": {
-  "status": "staged",
+  "status": "posted",
   "date": "2026-12-19",
   "order": 1,
   "style": "sketchnote",
@@ -1843,7 +1843,7 @@
   "pick": "VIDEO PICK 10/10: moment 2, tonight 2, bridge 2, hook 2, send 2 (normal length)",
   "length_s": 76.1,
   "voice": "am_michael + af_nicole (quote)",
-  "branch": "v-20261219-thank-you-letter-to-mentor",
+  "branch": "v-20261219-thank-you-letter-to-mentor (not deleted)",
   "cover": true,
   "instagram": {
    "via": "zernio-v2",
@@ -1873,14 +1873,14 @@
    "media_id": "18094518365513712"
   },
   "ig_carousel": {
-   "status": "scheduled",
    "via": "zernio-v2",
    "post_id": "6b25e22917ab6e62265b2c8e",
-   "scheduledFor": "2026-12-19T01:59:00Z"
+   "media_id": "18460248172120242",
+   "permalink": "https://www.instagram.com/p/DhHNNJiAp2D/"
   }
  },
  "how-to-journal": {
-  "status": "staged",
+  "status": "posted",
   "date": "2026-12-19",
   "order": 2,
   "style": "cut-paper night + sketchnote",
@@ -1890,7 +1890,7 @@
   "pick": "VIDEO PICK 8/10: moment 1, tonight 2, bridge 2, hook 2, send 1 (normal length)",
   "length_s": 75.4,
   "voice": "af_nicole + am_michael (example)",
-  "branch": "v-20261219-how-to-journal",
+  "branch": "v-20261219-how-to-journal (not deleted)",
   "cover": true,
   "instagram": {
    "via": "zernio-v2",
@@ -1914,14 +1914,16 @@
    "id": "1825738212041483"
   },
   "ig_story": {
-   "status": "attempted",
-   "post_id": "6b25e215b7d1550530469cae"
+   "status": "posted",
+   "via": "zernio-v2",
+   "post_id": "6b25e215b7d1550530469cae",
+   "media_id": "17890683291502163"
   },
   "ig_carousel": {
-   "status": "scheduled",
    "via": "zernio-v2",
    "post_id": "6b25e22e4130dbf7f0adc891",
-   "scheduledFor": "2026-12-19T02:10:00Z"
+   "media_id": "17992558991885452",
+   "permalink": "https://www.instagram.com/p/DhHOYihDPae/"
   }
  }
 }
