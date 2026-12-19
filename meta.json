@@ -1,0 +1,45 @@
+{
+ "slug": "how-to-journal",
+ "source_url": "https://itsmynotebook.com/blog/how-to-journal",
+ "order": 2,
+ "cover": "cover.jpg",
+ "instagram_caption": "How to journal when you're stuck: 3 easy ways 📓\n\n1. The three-line entry: what happened, what you noticed, what comes next.\n2. The plain log: date, weather, who you saw, one thing worth keeping.\n3. The list: a title and 5 to 10 short items.\nSet a 3-minute timer and stop when it rings.\n\nSave this for tonight.\n\nWorked examples and a 7-day plan: link in bio: https://itsmynotebook.com\n\nWhich shape are you trying first: lines, log or list?\n\n#howtojournal #journaling #journalprompts #journalingforbeginners",
+ "facebook_title": "Stuck on a blank page? 3 easy ways to journal",
+ "facebook_description": "You're not missing a topic, you're missing a shape. Try the three-line entry, the plain log or the list, and stop when a 3-minute timer rings.\n\nWorked examples and a 7-day plan: https://itsmynotebook.com/blog/how-to-journal?utm_source=facebook&utm_medium=short&utm_campaign=how-to-journal\nMore at https://itsmynotebook.com\n\n#howtojournal #journaling #journalprompts",
+ "youtube": {
+  "title": "How to Journal: 3 Easy Ways When You're Stuck #Shorts",
+  "description": "How to journal when you're stuck: three small page shapes (three lines, a plain log, a list) and a 3-minute rule.\nhttps://itsmynotebook.com/blog/how-to-journal?utm_source=youtube&utm_medium=short&utm_campaign=how-to-journal\nMore at https://itsmynotebook.com\n#howtojournal #journaling #journalprompts",
+  "tags": [
+   "how to journal",
+   "journaling for beginners",
+   "journal prompts",
+   "journaling",
+   "three line journal"
+  ],
+  "category": "EDUCATION",
+  "ai_generated": true
+ },
+ "experiment": "duration=70-90",
+ "hook_type": "contrast",
+ "topic_type": "practice",
+ "style": "cut-paper night + sketchnote",
+ "voice": "af_nicole + am_michael (example)",
+ "length_s": 75.4,
+ "carousel": {
+  "slides": [
+   "slides/01.jpg",
+   "slides/02.jpg",
+   "slides/03.jpg",
+   "slides/04.jpg",
+   "slides/05.jpg",
+   "slides/06.jpg",
+   "slides/07.jpg"
+  ],
+  "caption": "How to journal when you're stuck: 3 shapes (save this) 📓\n\nThree lines, a plain log, or a list. Three minutes. Stop when the timer rings.\n\nSave this for tonight.\nWorked examples and a 7-day plan: link in bio: https://itsmynotebook.com\n\n#howtojournal #journaling #journalprompts #journalingforbeginners"
+ },
+ "qa": {
+  "passed": true,
+  "pick": "VIDEO PICK 8/10: moment 1, tonight 2, bridge 2, hook 2, send 1 (normal length)",
+  "notes": "75.4 s, -14.2 LUFS, 1080x1920, frame 0 = cover, voice 10 dB over music, no black frames, contact sheets clean; caption hidden on l05 (example on the card)."
+ }
+}
