@@ -1927,7 +1927,7 @@
   }
  },
  "missed-day-journaling": {
-  "status": "staged",
+  "status": "posted",
   "date": "2026-12-20",
   "order": 1,
   "style": "sketchnote",
@@ -1937,7 +1937,7 @@
   "pick": "VIDEO PICK 8/10: moment 1, tonight 2, bridge 2, hook 2, send 1 (normal length)",
   "length_s": 67.7,
   "voice": "af_heart + am_michael (example)",
-  "branch": "v-20261220-missed-day-journaling",
+  "branch": "v-20261220-missed-day-journaling (not deleted)",
   "cover": true,
   "instagram": {
    "via": "zernio-v2",
@@ -1965,10 +1965,16 @@
    "via": "zernio-v2",
    "post_id": "6b273022e40abd1de284a8d5",
    "media_id": "18122050645815947"
+  },
+  "ig_carousel": {
+   "via": "zernio-v2",
+   "post_id": "6b2735f9f0307f2080950230",
+   "media_id": "18118004699233349",
+   "permalink": "https://www.instagram.com/p/DhJxwtogoqc/"
   }
  },
  "journal-templates": {
-  "status": "staged",
+  "status": "posted",
   "date": "2026-12-20",
   "order": 2,
   "style": "sketchnote",
@@ -1978,7 +1984,7 @@
   "pick": "VIDEO PICK 6/10: moment 0, tonight 2, bridge 2, hook 1, send 1 (SHORT; tie with darwin broken by history-film watch note)",
   "length_s": 40.2,
   "voice": "bf_emma",
-  "branch": "v-20261220-journal-templates",
+  "branch": "v-20261220-journal-templates (not deleted)",
   "cover": true,
   "instagram": {
    "via": "zernio-v2",
@@ -2002,9 +2008,16 @@
    "id": "1727765635412878"
   },
   "ig_story": {
-   "status": "attempted",
+   "status": "posted",
    "via": "zernio-v2",
-   "post_id": "6b273336ddc4296655801195"
+   "post_id": "6b273336ddc4296655801195",
+   "media_id": "17992535064085654"
+  },
+  "ig_carousel": {
+   "via": "zernio-v2",
+   "post_id": "6b2738ccde5b4fe709bb5268",
+   "media_id": "18152822674559859",
+   "permalink": "https://www.instagram.com/p/DhJzINbCn62/"
   }
  },
  "multiple-journals": {
