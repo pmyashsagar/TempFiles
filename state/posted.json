@@ -1938,7 +1938,34 @@
   "length_s": 67.7,
   "voice": "af_heart + am_michael (example)",
   "branch": "v-20261220-missed-day-journaling",
-  "cover": true
+  "cover": true,
+  "instagram": {
+   "via": "zernio-v2",
+   "post_id": "6b272f83f1ef0c185ba3d7f9",
+   "media_id": "18159950527532243",
+   "permalink": "https://www.instagram.com/reel/DhJum48g-9z/",
+   "cover": true,
+   "at": "2026-12-20T01:32:06Z"
+  },
+  "youtube": {
+   "via": "zernio-v2",
+   "post_id": "6b272f900ad10818c2abaaa9",
+   "video_id": "9JK3-rabqwQ",
+   "url": "https://www.youtube.com/watch?v=9JK3-rabqwQ",
+   "status": "PUBLISHED",
+   "ai_label": "containsSyntheticMedia",
+   "thumbnail": true
+  },
+  "facebook": {
+   "via": "zapier page_video",
+   "id": "1182149957512285"
+  },
+  "ig_story": {
+   "status": "posted",
+   "via": "zernio-v2",
+   "post_id": "6b273022e40abd1de284a8d5",
+   "media_id": "18122050645815947"
+  }
  },
  "journal-templates": {
   "status": "staged",
@@ -1952,7 +1979,33 @@
   "length_s": 40.2,
   "voice": "bf_emma",
   "branch": "v-20261220-journal-templates",
-  "cover": true
+  "cover": true,
+  "instagram": {
+   "via": "zernio-v2",
+   "post_id": "6b27327f1d29c900f5cdc1e5",
+   "media_id": "18110018714642197",
+   "permalink": "https://www.instagram.com/reel/DhJwC68uCv9/",
+   "cover": true,
+   "at": "2026-12-20T01:44:40Z"
+  },
+  "youtube": {
+   "via": "zernio-v2",
+   "post_id": "6b27320cf12384f20314ac2d",
+   "video_id": "XD8DKB6ovzc",
+   "url": "https://www.youtube.com/watch?v=XD8DKB6ovzc",
+   "status": "PUBLISHED",
+   "ai_label": "containsSyntheticMedia",
+   "thumbnail": true
+  },
+  "facebook": {
+   "via": "zapier page_video",
+   "id": "1727765635412878"
+  },
+  "ig_story": {
+   "status": "attempted",
+   "via": "zernio-v2",
+   "post_id": "6b273336ddc4296655801195"
+  }
  },
  "multiple-journals": {
   "status": "considered",

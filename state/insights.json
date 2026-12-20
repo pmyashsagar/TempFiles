@@ -3941,16 +3941,19 @@
    "type": "REEL",
    "slug": "freewriting-exercises",
    "duration": 51.5,
-   "views": 217,
-   "reach": 221,
+   "views": 219,
+   "reach": 223,
    "likes": 5,
    "shares": 0,
    "saves": 8,
    "avgwatch_ms": 10592,
    "skip": 52.3,
-   "engagement": 0.0588,
-   "watch_ratio": 0.206,
-   "mature": false
+   "engagement": 0.058,
+   "watch_ratio": 0.205,
+   "mature": false,
+   "duration_s": 51.5,
+   "igReelsAvgWatchTime": 10558,
+   "reelsSkipRate": 52.0
   },
   "18034802927921564": {
    "id": "18034802927921564",
@@ -3959,29 +3962,76 @@
    "type": "REEL",
    "slug": "letter-of-gratitude-examples",
    "duration": 58.9,
-   "views": 154,
-   "reach": 164,
+   "views": 157,
+   "reach": 165,
    "likes": 2,
    "shares": 0,
    "saves": 2,
    "avgwatch_ms": 10974,
    "skip": 41.7,
-   "engagement": 0.0244,
-   "watch_ratio": 0.186,
-   "mature": false
+   "engagement": 0.024,
+   "watch_ratio": 0.14,
+   "mature": false,
+   "duration_s": 80,
+   "igReelsAvgWatchTime": 11181,
+   "reelsSkipRate": 41.8
   },
   "cV7ciUufQDQ": {
    "id": "cV7ciUufQDQ",
    "platform": "youtube",
    "slug": "freewriting-exercises",
-   "views": 33
+   "views": 47
   },
   "Ri5wiSK_p_M": {
    "id": "Ri5wiSK_p_M",
    "platform": "youtube",
    "slug": "letter-of-gratitude-examples",
-   "views": 50
+   "views": 62
+  },
+  "17987905977131345": {
+   "id": "17987905977131345",
+   "platform": "instagram",
+   "slug": "thank-you-letter-to-mentor",
+   "publishedAt": "2026-12-19T01:33:05Z",
+   "duration_s": 76.1,
+   "reach": 128,
+   "views": 139,
+   "likes": 3,
+   "shares": 2,
+   "saves": 3,
+   "igReelsAvgWatchTime": 8051,
+   "reelsSkipRate": 66.7,
+   "watch_ratio": 0.106,
+   "engagement": 0.062
+  },
+  "18084673724562161": {
+   "id": "18084673724562161",
+   "platform": "instagram",
+   "slug": "how-to-journal",
+   "publishedAt": "2026-12-19T01:44:32Z",
+   "duration_s": 75.4,
+   "reach": 183,
+   "views": 223,
+   "likes": 3,
+   "shares": 0,
+   "saves": 5,
+   "igReelsAvgWatchTime": 8144,
+   "reelsSkipRate": 58.5,
+   "watch_ratio": 0.108,
+   "engagement": 0.044
+  },
+  "K1m5AYtE3u0": {
+   "id": "K1m5AYtE3u0",
+   "platform": "youtube",
+   "slug": "thank-you-letter-to-mentor",
+   "views": 4
+  },
+  "SpQiPR42UcM": {
+   "id": "SpQiPR42UcM",
+   "platform": "youtube",
+   "slug": "how-to-journal",
+   "views": 51
   }
  },
- "_updated": "2026-12-19"
+ "_updated": "2026-12-20"
 }
