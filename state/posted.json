@@ -17,7 +17,7 @@
    "post_id": "1470896674442200"
   }
  },
- "_last_run": "2026-12-19T00:56:22Z",
+ "_last_run": "2026-12-20T00:55:24Z",
  "december-journaling-prompts": {
   "status": "considered",
   "date": "2026-11-27"
@@ -1925,5 +1925,43 @@
    "media_id": "17992558991885452",
    "permalink": "https://www.instagram.com/p/DhHOYihDPae/"
   }
+ },
+ "missed-day-journaling": {
+  "status": "staged",
+  "date": "2026-12-20",
+  "order": 1,
+  "style": "sketchnote",
+  "experiment": "duration=50-70",
+  "hook_type": "question",
+  "topic_type": "moment",
+  "pick": "VIDEO PICK 8/10: moment 1, tonight 2, bridge 2, hook 2, send 1 (normal length)",
+  "length_s": 67.7,
+  "voice": "af_heart + am_michael (example)",
+  "branch": "v-20261220-missed-day-journaling",
+  "cover": true
+ },
+ "journal-templates": {
+  "status": "staged",
+  "date": "2026-12-20",
+  "order": 2,
+  "style": "sketchnote",
+  "experiment": "duration=35-50",
+  "hook_type": "stakes",
+  "topic_type": "utility",
+  "pick": "VIDEO PICK 6/10: moment 0, tonight 2, bridge 2, hook 1, send 1 (SHORT; tie with darwin broken by history-film watch note)",
+  "length_s": 40.2,
+  "voice": "bf_emma",
+  "branch": "v-20261220-journal-templates",
+  "cover": true
+ },
+ "multiple-journals": {
+  "status": "considered",
+  "date": "2026-12-20",
+  "pick": "VIDEO PICK 4/10: moment 0, tonight 1, bridge 2, hook 1, send 0 (utility/organising)"
+ },
+ "darwin-beagle-diary": {
+  "status": "considered",
+  "date": "2026-12-20",
+  "pick": "VIDEO PICK 6/10: moment 1, tonight 2, bridge 1, hook 1, send 1 (story; tie at 6 lost to journal-templates: history films weak on Instagram)"
  }
 }
