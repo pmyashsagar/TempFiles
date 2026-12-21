@@ -2031,7 +2031,7 @@
   "pick": "VIDEO PICK 6/10: moment 1, tonight 2, bridge 1, hook 1, send 1 (story; tie at 6 lost to journal-templates: history films weak on Instagram)"
  },
  "rauhnaechte-twelve-nights-journal": {
-  "status": "staged",
+  "status": "posted",
   "date": "2026-12-21",
   "order": 1,
   "style": "cut-paper night + sketchnote",
@@ -2041,11 +2041,44 @@
   "pick": "VIDEO PICK 10/10: moment 2, tonight 2, bridge 2, hook 2, send 2 (normal length)",
   "length_s": 83.4,
   "voice": "am_michael + af_nicole (night question)",
-  "branch": "v-20261221-rauhnaechte-twelve-nights-journal",
-  "cover": true
+  "branch": "v-20261221-rauhnaechte-twelve-nights-journal (not deleted)",
+  "cover": true,
+  "instagram": {
+   "via": "zernio-v2",
+   "post_id": "6b2881609e21729270bd4f61",
+   "media_id": "17981343944933726",
+   "permalink": "https://www.instagram.com/reel/DhMTehOvLff/",
+   "cover": true,
+   "at": "2026-12-21T01:32:33Z"
+  },
+  "youtube": {
+   "via": "zernio-v2",
+   "post_id": "6b288164547f50ed558bf3d2",
+   "video_id": "I0CRXPPJefg",
+   "url": "https://www.youtube.com/watch?v=I0CRXPPJefg",
+   "status": "PUBLISHED",
+   "ai_label": "containsSyntheticMedia",
+   "thumbnail": true
+  },
+  "facebook": {
+   "via": "zapier page_video",
+   "id": "1198799942569723"
+  },
+  "ig_story": {
+   "status": "posted",
+   "via": "zernio-v2",
+   "post_id": "6b2881d6624619aa04596179",
+   "media_id": "18011330693792722"
+  },
+  "ig_carousel": {
+   "via": "zernio-v2",
+   "post_id": "6b28875d4baf61903f98fc79",
+   "media_id": "18137916103667280",
+   "permalink": "https://www.instagram.com/p/DhMWitRCiWm/"
+  }
  },
  "how-to-start-a-journal-entry": {
-  "status": "staged",
+  "status": "posted",
   "date": "2026-12-21",
   "order": 2,
   "style": "sketchnote",
@@ -2055,8 +2088,41 @@
   "pick": "VIDEO PICK 8/10: moment 1, tonight 2, bridge 2, hook 2, send 1 (normal length)",
   "length_s": 68.8,
   "voice": "af_bella (af_nicole too slow)",
-  "branch": "v-20261221-how-to-start-a-journal-entry",
-  "cover": true
+  "branch": "v-20261221-how-to-start-a-journal-entry (not deleted)",
+  "cover": true,
+  "instagram": {
+   "via": "zernio-v2",
+   "post_id": "6b28842e39ebc67dcfa480bc",
+   "media_id": "18122894126107509",
+   "permalink": "https://www.instagram.com/reel/DhMU25rPI2F/",
+   "cover": true,
+   "at": "2026-12-21T01:44:44Z"
+  },
+  "youtube": {
+   "via": "zernio-v2",
+   "post_id": "6b2884312f0a672c999a61c5",
+   "video_id": "Qfed6_WDeAM",
+   "url": "https://www.youtube.com/watch?v=Qfed6_WDeAM",
+   "status": "PUBLISHED",
+   "ai_label": "containsSyntheticMedia",
+   "thumbnail": true
+  },
+  "facebook": {
+   "via": "zapier page_video",
+   "id": "1171322878975866"
+  },
+  "ig_story": {
+   "status": "posted",
+   "via": "zernio-v2",
+   "post_id": "6b2884aa6214285600bf18b2",
+   "media_id": "18119331623645513"
+  },
+  "ig_carousel": {
+   "via": "zernio-v2",
+   "post_id": "6b288a51e7b55620b4d45b81",
+   "media_id": "18105941999077501",
+   "permalink": "https://www.instagram.com/p/DhMYA6sCOmY/"
+  }
  },
  "thoreau-journal-winter-walks": {
   "status": "considered",
