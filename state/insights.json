@@ -3871,20 +3871,21 @@
    "topic_type": "moment",
    "order": 2,
    "read_at": "2026-12-18",
-   "reach": 1182,
-   "views": 1360,
+   "reach": 1189,
+   "views": 1375,
    "shares": 26,
    "saves": 50,
-   "igReelsAvgWatchTime": 10295,
-   "reelsSkipRate": 56.3,
+   "igReelsAvgWatchTime": 10248,
+   "reelsSkipRate": 56.2,
    "watch_ratio": 0.139,
-   "engagement": 0.0905,
+   "engagement": 0.09,
    "publishedAt": "2026-12-17T01:57:25Z",
    "type": "REEL",
    "likes": 31,
    "avgwatch_ms": 10289,
    "skip": 56.3,
-   "mature": true
+   "mature": true,
+   "comments": 0
   },
   "18140414914735428": {
    "id": "18140414914735428",
@@ -3941,19 +3942,20 @@
    "type": "REEL",
    "slug": "freewriting-exercises",
    "duration": 51.5,
-   "views": 219,
-   "reach": 223,
+   "views": 220,
+   "reach": 224,
    "likes": 5,
    "shares": 0,
    "saves": 8,
    "avgwatch_ms": 10592,
    "skip": 52.3,
    "engagement": 0.058,
-   "watch_ratio": 0.205,
+   "watch_ratio": 0.204,
    "mature": false,
    "duration_s": 51.5,
-   "igReelsAvgWatchTime": 10558,
-   "reelsSkipRate": 52.0
+   "igReelsAvgWatchTime": 10509,
+   "reelsSkipRate": 52.3,
+   "comments": 0
   },
   "18034802927921564": {
    "id": "18034802927921564",
@@ -3969,24 +3971,25 @@
    "saves": 2,
    "avgwatch_ms": 10974,
    "skip": 41.7,
-   "engagement": 0.024,
+   "engagement": 0.0242,
    "watch_ratio": 0.14,
    "mature": false,
    "duration_s": 80,
    "igReelsAvgWatchTime": 11181,
-   "reelsSkipRate": 41.8
+   "reelsSkipRate": 41.8,
+   "comments": 0
   },
   "cV7ciUufQDQ": {
    "id": "cV7ciUufQDQ",
    "platform": "youtube",
    "slug": "freewriting-exercises",
-   "views": 47
+   "views": 49
   },
   "Ri5wiSK_p_M": {
    "id": "Ri5wiSK_p_M",
    "platform": "youtube",
    "slug": "letter-of-gratitude-examples",
-   "views": 62
+   "views": 65
   },
   "17987905977131345": {
    "id": "17987905977131345",
@@ -3994,15 +3997,17 @@
    "slug": "thank-you-letter-to-mentor",
    "publishedAt": "2026-12-19T01:33:05Z",
    "duration_s": 76.1,
-   "reach": 128,
-   "views": 139,
+   "reach": 133,
+   "views": 144,
    "likes": 3,
    "shares": 2,
    "saves": 3,
-   "igReelsAvgWatchTime": 8051,
-   "reelsSkipRate": 66.7,
-   "watch_ratio": 0.106,
-   "engagement": 0.062
+   "igReelsAvgWatchTime": 7809,
+   "reelsSkipRate": 66.4,
+   "watch_ratio": 0.103,
+   "engagement": 0.0602,
+   "comments": 0,
+   "duration": 76
   },
   "18084673724562161": {
    "id": "18084673724562161",
@@ -4010,28 +4015,76 @@
    "slug": "how-to-journal",
    "publishedAt": "2026-12-19T01:44:32Z",
    "duration_s": 75.4,
-   "reach": 183,
-   "views": 223,
+   "reach": 186,
+   "views": 229,
    "likes": 3,
    "shares": 0,
    "saves": 5,
-   "igReelsAvgWatchTime": 8144,
+   "igReelsAvgWatchTime": 8061,
    "reelsSkipRate": 58.5,
-   "watch_ratio": 0.108,
-   "engagement": 0.044
+   "watch_ratio": 0.107,
+   "engagement": 0.043,
+   "comments": 0,
+   "duration": 75
   },
   "K1m5AYtE3u0": {
    "id": "K1m5AYtE3u0",
    "platform": "youtube",
    "slug": "thank-you-letter-to-mentor",
-   "views": 4
+   "views": 16
   },
   "SpQiPR42UcM": {
    "id": "SpQiPR42UcM",
    "platform": "youtube",
    "slug": "how-to-journal",
-   "views": 51
+   "views": 77
+  },
+  "18159950527532243": {
+   "id": "18159950527532243",
+   "platform": "instagram",
+   "slug": "missed-day-journaling",
+   "publishedAt": "2026-12-20T01:31:52Z",
+   "reach": 1115,
+   "views": 1255,
+   "likes": 51,
+   "comments": 0,
+   "shares": 11,
+   "saves": 38,
+   "igReelsAvgWatchTime": 18551,
+   "reelsSkipRate": 41.3,
+   "engagement": 0.0897,
+   "duration": 67.7,
+   "watch_ratio": 0.274
+  },
+  "18110018714642197": {
+   "id": "18110018714642197",
+   "platform": "instagram",
+   "slug": "journal-templates",
+   "publishedAt": "2026-12-20T01:44:26Z",
+   "reach": 141,
+   "views": 153,
+   "likes": 3,
+   "comments": 0,
+   "shares": 0,
+   "saves": 3,
+   "igReelsAvgWatchTime": 4928,
+   "reelsSkipRate": 66,
+   "engagement": 0.0426,
+   "duration": 40.2,
+   "watch_ratio": 0.123
+  },
+  "XD8DKB6ovzc": {
+   "id": "XD8DKB6ovzc",
+   "platform": "youtube",
+   "slug": "journal-templates",
+   "views": 19
+  },
+  "9JK3-rabqwQ": {
+   "id": "9JK3-rabqwQ",
+   "platform": "youtube",
+   "slug": "missed-day-journaling",
+   "views": 18
   }
  },
- "_updated": "2026-12-20"
+ "_updated": "2026-12-21"
 }

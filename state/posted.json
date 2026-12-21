@@ -17,7 +17,7 @@
    "post_id": "1470896674442200"
   }
  },
- "_last_run": "2026-12-20T00:55:24Z",
+ "_last_run": "2026-12-21T01:00:02Z",
  "december-journaling-prompts": {
   "status": "considered",
   "date": "2026-11-27"
@@ -2029,5 +2029,43 @@
   "status": "considered",
   "date": "2026-12-20",
   "pick": "VIDEO PICK 6/10: moment 1, tonight 2, bridge 1, hook 1, send 1 (story; tie at 6 lost to journal-templates: history films weak on Instagram)"
+ },
+ "rauhnaechte-twelve-nights-journal": {
+  "status": "staged",
+  "date": "2026-12-21",
+  "order": 1,
+  "style": "cut-paper night + sketchnote",
+  "experiment": "duration=70-90",
+  "hook_type": "stakes",
+  "topic_type": "moment",
+  "pick": "VIDEO PICK 10/10: moment 2, tonight 2, bridge 2, hook 2, send 2 (normal length)",
+  "length_s": 83.4,
+  "voice": "am_michael + af_nicole (night question)",
+  "branch": "v-20261221-rauhnaechte-twelve-nights-journal",
+  "cover": true
+ },
+ "how-to-start-a-journal-entry": {
+  "status": "staged",
+  "date": "2026-12-21",
+  "order": 2,
+  "style": "sketchnote",
+  "experiment": "duration=50-70",
+  "hook_type": "question",
+  "topic_type": "moment",
+  "pick": "VIDEO PICK 8/10: moment 1, tonight 2, bridge 2, hook 2, send 1 (normal length)",
+  "length_s": 68.8,
+  "voice": "af_bella (af_nicole too slow)",
+  "branch": "v-20261221-how-to-start-a-journal-entry",
+  "cover": true
+ },
+ "thoreau-journal-winter-walks": {
+  "status": "considered",
+  "date": "2026-12-21",
+  "pick": "VIDEO PICK 6/10: moment 1, tonight 2, bridge 1, hook 1, send 1 (story/history)"
+ },
+ "goodnotes-for-journaling": {
+  "status": "considered",
+  "date": "2026-12-21",
+  "pick": "VIDEO PICK 3/10: moment 0, tonight 1, bridge 1, hook 1, send 0 (comparison)"
  }
 }
