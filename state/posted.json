@@ -17,7 +17,7 @@
    "post_id": "1470896674442200"
   }
  },
- "_last_run": "2026-12-21T01:00:02Z",
+ "_last_run": "2026-12-22T00:57:04Z",
  "december-journaling-prompts": {
   "status": "considered",
   "date": "2026-11-27"
@@ -2132,6 +2132,110 @@
  "goodnotes-for-journaling": {
   "status": "considered",
   "date": "2026-12-21",
+  "pick": "VIDEO PICK 3/10: moment 0, tonight 1, bridge 1, hook 1, send 0 (comparison)"
+ },
+ "review-old-journal-entries": {
+  "status": "posted",
+  "date": "2026-12-22",
+  "order": 1,
+  "style": "cut-paper night + sketchnote",
+  "experiment": "duration=50-70",
+  "hook_type": "question",
+  "topic_type": "moment",
+  "pick": "VIDEO PICK 9/10: moment 2, tonight 2, bridge 2, hook 2, send 1 (normal length)",
+  "length_s": 57.6,
+  "voice": "af_heart",
+  "branch": "v-20261222-review-old-journal-entries (not deleted)",
+  "cover": true,
+  "instagram": {
+   "via": "zernio-v2",
+   "post_id": "6b29d24611c7fc12c864deea",
+   "media_id": "17985174534137509",
+   "permalink": "https://www.instagram.com/reel/DhO4FfCKdUa/",
+   "cover": true,
+   "at": "2026-12-22T01:31:02Z"
+  },
+  "youtube": {
+   "via": "zernio-v2",
+   "post_id": "6b29d249e34fa7bca46981a5",
+   "video_id": "xkAmAoKJJ6E",
+   "url": "https://www.youtube.com/watch?v=xkAmAoKJJ6E",
+   "status": "PUBLISHED",
+   "ai_label": "containsSyntheticMedia",
+   "thumbnail": true
+  },
+  "facebook": {
+   "via": "zapier page_video",
+   "id": "30523373813930109"
+  },
+  "ig_story": {
+   "status": "posted",
+   "via": "zernio-v2",
+   "post_id": "6b29d327bc7241177155f2a0",
+   "media_id": "18007780545013715"
+  },
+  "ig_carousel": {
+   "via": "zernio-v2",
+   "post_id": "6b29d8185b150e71d8194fcb",
+   "media_id": "18125628100958704",
+   "permalink": "https://www.instagram.com/p/DhO7AByiMy_/"
+  }
+ },
+ "gratitude-journal-prompts-new-job-home": {
+  "status": "posted",
+  "date": "2026-12-22",
+  "order": 2,
+  "style": "sketchnote",
+  "experiment": "duration=50-70",
+  "hook_type": "question",
+  "topic_type": "moment",
+  "pick": "VIDEO PICK 10/10: moment 2, tonight 2, bridge 2, hook 2, send 2 (normal length)",
+  "length_s": 55.3,
+  "voice": "bf_emma + bm_george (example entry)",
+  "branch": "v-20261222-gratitude-journal-prompts-new-job-home (not deleted)",
+  "cover": true,
+  "instagram": {
+   "via": "zernio-v2",
+   "post_id": "6b29d4ac996a78e5c9e71243",
+   "media_id": "18120228566178241",
+   "permalink": "https://www.instagram.com/reel/DhO5P1uhxnJ/",
+   "cover": true,
+   "at": "2026-12-22T01:41:15Z"
+  },
+  "youtube": {
+   "via": "zernio-v2",
+   "post_id": "6b29d4b031917db0b64df46f",
+   "video_id": "1KNGtXX4Pgk",
+   "url": "https://www.youtube.com/watch?v=1KNGtXX4Pgk",
+   "status": "PUBLISHED",
+   "ai_label": "containsSyntheticMedia",
+   "thumbnail": true
+  },
+  "facebook": {
+   "via": "zapier page_video",
+   "id": "1161098340025098"
+  },
+  "ig_story": {
+   "status": "posted",
+   "via": "zernio-v2",
+   "post_id": "6b29d5602c84249e03c7d849",
+   "media_id": "18120866528015227"
+  },
+  "ig_carousel": {
+   "via": "zernio-v2",
+   "post_id": "6b29db26dfd5699f9bdd28b8",
+   "media_id": "17956208187084152",
+   "permalink": "https://www.instagram.com/p/DhO8fAbilNq/"
+  }
+ },
+ "thomas-edison-notebooks": {
+  "status": "considered",
+  "date": "2026-12-22",
+  "pick": "VIDEO PICK 6/10: moment 1, tonight 1, bridge 1, hook 2, send 1 (story/history)"
+ },
+ "joplin-for-journaling": {
+  "status": "considered",
+  "date": "2026-12-22",
   "pick": "VIDEO PICK 3/10: moment 0, tonight 1, bridge 1, hook 1, send 0 (comparison)"
  }
 }

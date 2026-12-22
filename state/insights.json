@@ -3952,7 +3952,6 @@
    "engagement": 0.058,
    "watch_ratio": 0.204,
    "mature": false,
-   "duration_s": 51.5,
    "igReelsAvgWatchTime": 10509,
    "reelsSkipRate": 52.3,
    "comments": 0
@@ -3963,7 +3962,7 @@
    "publishedAt": "2026-12-18T01:42:19Z",
    "type": "REEL",
    "slug": "letter-of-gratitude-examples",
-   "duration": 58.9,
+   "duration": 80,
    "views": 157,
    "reach": 165,
    "likes": 2,
@@ -3974,7 +3973,6 @@
    "engagement": 0.0242,
    "watch_ratio": 0.14,
    "mature": false,
-   "duration_s": 80,
    "igReelsAvgWatchTime": 11181,
    "reelsSkipRate": 41.8,
    "comments": 0
@@ -3996,7 +3994,6 @@
    "platform": "instagram",
    "slug": "thank-you-letter-to-mentor",
    "publishedAt": "2026-12-19T01:33:05Z",
-   "duration_s": 76.1,
    "reach": 133,
    "views": 144,
    "likes": 3,
@@ -4007,14 +4004,13 @@
    "watch_ratio": 0.103,
    "engagement": 0.0602,
    "comments": 0,
-   "duration": 76
+   "duration": 76.1
   },
   "18084673724562161": {
    "id": "18084673724562161",
    "platform": "instagram",
    "slug": "how-to-journal",
    "publishedAt": "2026-12-19T01:44:32Z",
-   "duration_s": 75.4,
    "reach": 186,
    "views": 229,
    "likes": 3,
@@ -4025,7 +4021,7 @@
    "watch_ratio": 0.107,
    "engagement": 0.043,
    "comments": 0,
-   "duration": 75
+   "duration": 75.4
   },
   "K1m5AYtE3u0": {
    "id": "K1m5AYtE3u0",
@@ -4044,15 +4040,15 @@
    "platform": "instagram",
    "slug": "missed-day-journaling",
    "publishedAt": "2026-12-20T01:31:52Z",
-   "reach": 1115,
-   "views": 1255,
-   "likes": 51,
+   "reach": 1131,
+   "views": 1275,
+   "likes": 53,
    "comments": 0,
    "shares": 11,
    "saves": 38,
-   "igReelsAvgWatchTime": 18551,
-   "reelsSkipRate": 41.3,
-   "engagement": 0.0897,
+   "igReelsAvgWatchTime": 18536,
+   "reelsSkipRate": 41.2,
+   "engagement": 0.0902,
    "duration": 67.7,
    "watch_ratio": 0.274
   },
@@ -4061,30 +4057,106 @@
    "platform": "instagram",
    "slug": "journal-templates",
    "publishedAt": "2026-12-20T01:44:26Z",
-   "reach": 141,
-   "views": 153,
+   "reach": 144,
+   "views": 158,
    "likes": 3,
    "comments": 0,
    "shares": 0,
    "saves": 3,
-   "igReelsAvgWatchTime": 4928,
-   "reelsSkipRate": 66,
-   "engagement": 0.0426,
-   "duration": 40.2,
-   "watch_ratio": 0.123
+   "igReelsAvgWatchTime": 5283,
+   "reelsSkipRate": 65.5,
+   "engagement": 0.0417,
+   "duration": 40,
+   "watch_ratio": 0.132
   },
   "XD8DKB6ovzc": {
    "id": "XD8DKB6ovzc",
    "platform": "youtube",
    "slug": "journal-templates",
-   "views": 19
+   "views": 21
   },
   "9JK3-rabqwQ": {
    "id": "9JK3-rabqwQ",
    "platform": "youtube",
    "slug": "missed-day-journaling",
-   "views": 18
+   "views": 19
+  },
+  "18122894126107509": {
+   "id": "18122894126107509",
+   "platform": "instagram",
+   "slug": "how-to-start-a-journal-entry",
+   "reach": 961,
+   "views": 1098,
+   "shares": 12,
+   "saves": 34,
+   "likes": 34,
+   "comments": 0,
+   "igReelsAvgWatchTime": 11448,
+   "reelsSkipRate": 48.3,
+   "publishedAt": null,
+   "watch_ratio": 0.166,
+   "engagement": 0.0832,
+   "duration": 68.8
+  },
+  "17981343944933726": {
+   "id": "17981343944933726",
+   "platform": "instagram",
+   "slug": "rauhnaechte-twelve-nights-journal",
+   "reach": 158,
+   "views": 181,
+   "shares": 1,
+   "saves": 3,
+   "likes": 4,
+   "comments": 0,
+   "igReelsAvgWatchTime": 11388,
+   "reelsSkipRate": 58.8,
+   "publishedAt": null,
+   "watch_ratio": 0.137,
+   "engagement": 0.0506,
+   "duration": 83.4
+  },
+  "18137916103667280": {
+   "id": "18137916103667280",
+   "platform": "instagram",
+   "slug": "rauhnaechte-twelve-nights-journal carousel",
+   "reach": 9,
+   "views": 26,
+   "shares": 0,
+   "saves": 2,
+   "likes": 1,
+   "comments": 0,
+   "igReelsAvgWatchTime": 0,
+   "reelsSkipRate": 0,
+   "publishedAt": null,
+   "engagement": 0.3333
+  },
+  "18105941999077501": {
+   "id": "18105941999077501",
+   "platform": "instagram",
+   "slug": "how-to-start-a-journal-entry carousel",
+   "reach": 9,
+   "views": 12,
+   "shares": 0,
+   "saves": 1,
+   "likes": 3,
+   "comments": 2,
+   "igReelsAvgWatchTime": 0,
+   "reelsSkipRate": 0,
+   "publishedAt": null,
+   "engagement": 0.6667
+  },
+  "Qfed6_WDeAM": {
+   "id": "Qfed6_WDeAM",
+   "platform": "youtube",
+   "slug": "how-to-start-a-journal-entry",
+   "views": 102
+  },
+  "I0CRXPPJefg": {
+   "id": "I0CRXPPJefg",
+   "platform": "youtube",
+   "slug": "rauhnaechte-twelve-nights-journal",
+   "views": 4
   }
  },
- "_updated": "2026-12-21"
+ "_updated": "2026-12-22"
 }
