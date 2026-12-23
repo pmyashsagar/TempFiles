@@ -17,7 +17,7 @@
    "post_id": "1470896674442200"
   }
  },
- "_last_run": "2026-12-22T00:57:04Z",
+ "_last_run": "2026-12-23T01:00:23Z",
  "december-journaling-prompts": {
   "status": "considered",
   "date": "2026-11-27"
@@ -2236,6 +2236,44 @@
  "joplin-for-journaling": {
   "status": "considered",
   "date": "2026-12-22",
+  "pick": "VIDEO PICK 3/10: moment 0, tonight 1, bridge 1, hook 1, send 0 (comparison)"
+ },
+ "garden-journal-template": {
+  "status": "staged",
+  "date": "2026-12-23",
+  "order": 1,
+  "style": "cut-paper night + sketchnote",
+  "experiment": "duration=50-70",
+  "hook_type": "question",
+  "topic_type": "moment",
+  "pick": "VIDEO PICK 8/10: moment 2, tonight 2, bridge 1, hook 2, send 1 (normal length)",
+  "length_s": 61.0,
+  "voice": "am_michael + af_heart (example entry)",
+  "branch": "v-20261223-garden-journal-template",
+  "cover": true
+ },
+ "work-journal-format": {
+  "status": "staged",
+  "date": "2026-12-23",
+  "order": 2,
+  "style": "sketchnote",
+  "experiment": "duration=50-70",
+  "hook_type": "question",
+  "topic_type": "moment",
+  "pick": "VIDEO PICK 9/10: moment 2, tonight 2, bridge 2, hook 2, send 1 (normal length)",
+  "length_s": 62.6,
+  "voice": "af_bella + bm_george (example entry)",
+  "branch": "v-20261223-work-journal-format",
+  "cover": true
+ },
+ "queen-victoria-first-diary": {
+  "status": "considered",
+  "date": "2026-12-23",
+  "pick": "VIDEO PICK 7/10: moment 1, tonight 2, bridge 2, hook 1, send 1 (story/history)"
+ },
+ "best-journal-app-windows": {
+  "status": "considered",
+  "date": "2026-12-23",
   "pick": "VIDEO PICK 3/10: moment 0, tonight 1, bridge 1, hook 1, send 0 (comparison)"
  }
 }
