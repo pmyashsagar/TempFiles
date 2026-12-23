@@ -2249,7 +2249,7 @@
   "pick": "VIDEO PICK 8/10: moment 2, tonight 2, bridge 1, hook 2, send 1 (normal length)",
   "length_s": 61.0,
   "voice": "am_michael + af_heart (example entry)",
-  "branch": "v-20261223-garden-journal-template",
+  "branch": "v-20261223-garden-journal-template (not deleted)",
   "cover": true,
   "instagram": {
    "via": "zernio-v2",
@@ -2277,6 +2277,12 @@
    "via": "zernio-v2",
    "post_id": "6b2b2591118e67406b8213e4",
    "media_id": "18018189872761119"
+  },
+  "ig_carousel": {
+   "via": "zernio-v2",
+   "post_id": "6b2b2aeaa4accf3f85450d84",
+   "media_id": "18113669396219287",
+   "permalink": "https://www.instagram.com/p/DhRgTrRDDaJ/"
   }
  },
  "work-journal-format": {
@@ -2290,7 +2296,7 @@
   "pick": "VIDEO PICK 9/10: moment 2, tonight 2, bridge 2, hook 2, send 1 (normal length)",
   "length_s": 62.6,
   "voice": "af_bella + bm_george (example entry)",
-  "branch": "v-20261223-work-journal-format",
+  "branch": "v-20261223-work-journal-format (not deleted)",
   "cover": true,
   "instagram": {
    "via": "zernio-v2",
@@ -2314,8 +2320,16 @@
    "id": "1411679067540856"
   },
   "ig_story": {
-   "status": "attempted",
-   "via": "zernio-v2"
+   "status": "posted",
+   "via": "zernio-v2",
+   "post_id": "6b2b285bb9596eccd6c914ee",
+   "media_id": "18113780222264121"
+  },
+  "ig_carousel": {
+   "via": "zernio-v2",
+   "post_id": "6b2b2da20a115d40906e54cd",
+   "media_id": "18113584109637020",
+   "permalink": "https://www.instagram.com/p/DhRhv47iOxk/"
   }
  },
  "queen-victoria-first-diary": {
