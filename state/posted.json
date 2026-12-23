@@ -2250,7 +2250,33 @@
   "length_s": 61.0,
   "voice": "am_michael + af_heart (example entry)",
   "branch": "v-20261223-garden-journal-template",
-  "cover": true
+  "cover": true,
+  "instagram": {
+   "via": "zernio-v2",
+   "post_id": "6b2b248dc7a7843ea63386ad",
+   "media_id": "18112214599973480",
+   "permalink": "https://www.instagram.com/reel/DhRdQf0h40q/",
+   "cover": true,
+   "at": "2026-12-23T01:34:29Z"
+  },
+  "youtube": {
+   "via": "zernio-v2",
+   "post_id": "6b2b24907ca9f69c110ce784",
+   "video_id": "yHPl5FfmQPg",
+   "url": "https://www.youtube.com/watch?v=yHPl5FfmQPg",
+   "status": "PUBLISHED",
+   "ai_label": "containsSyntheticMedia",
+   "thumbnail": true
+  },
+  "facebook": {
+   "via": "zapier page_video",
+   "id": "4318290335130228"
+  },
+  "ig_story": {
+   "status": "attempted",
+   "via": "zernio-v2",
+   "post_id": "6b2b2591118e67406b8213e4"
+  }
  },
  "work-journal-format": {
   "status": "staged",
