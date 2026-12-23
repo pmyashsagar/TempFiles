@@ -2239,7 +2239,7 @@
   "pick": "VIDEO PICK 3/10: moment 0, tonight 1, bridge 1, hook 1, send 0 (comparison)"
  },
  "garden-journal-template": {
-  "status": "staged",
+  "status": "posted",
   "date": "2026-12-23",
   "order": 1,
   "style": "cut-paper night + sketchnote",
@@ -2273,13 +2273,14 @@
    "id": "4318290335130228"
   },
   "ig_story": {
-   "status": "attempted",
+   "status": "posted",
    "via": "zernio-v2",
-   "post_id": "6b2b2591118e67406b8213e4"
+   "post_id": "6b2b2591118e67406b8213e4",
+   "media_id": "18018189872761119"
   }
  },
  "work-journal-format": {
-  "status": "staged",
+  "status": "posted",
   "date": "2026-12-23",
   "order": 2,
   "style": "sketchnote",
@@ -2290,7 +2291,32 @@
   "length_s": 62.6,
   "voice": "af_bella + bm_george (example entry)",
   "branch": "v-20261223-work-journal-format",
-  "cover": true
+  "cover": true,
+  "instagram": {
+   "via": "zernio-v2",
+   "post_id": "6b2b279580acf2efa4253aba",
+   "media_id": "18290422720291071",
+   "permalink": "https://www.instagram.com/reel/DhRevfkBBFm/",
+   "cover": true,
+   "at": "2026-12-23T01:47:24Z"
+  },
+  "youtube": {
+   "via": "zernio-v2",
+   "post_id": "6b2b2798a9f9c48dc37f745f",
+   "video_id": "lXsniIhLMfY",
+   "url": "https://www.youtube.com/watch?v=lXsniIhLMfY",
+   "status": "PUBLISHED",
+   "ai_label": "containsSyntheticMedia",
+   "thumbnail": true
+  },
+  "facebook": {
+   "via": "zapier page_video",
+   "id": "1411679067540856"
+  },
+  "ig_story": {
+   "status": "attempted",
+   "via": "zernio-v2"
+  }
  },
  "queen-victoria-first-diary": {
   "status": "considered",
