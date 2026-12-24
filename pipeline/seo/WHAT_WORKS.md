@@ -27,7 +27,8 @@ Read before the script. Evidence first, then the rules taken from it. Numbers: Y
 1. FIRST FRAME = the useful thing itself: a page with writing on it, the list, the real object. Not a title about a topic.
 2. HOOK in the viewer's words, promising a thing they can copy: "What to write when your diary is empty", "5 lines for tonight".
 3. READABLE PAGE: at least one frame per video is a complete page or list worth a screenshot.
-4. ONE THING TO DO TOGETHER: where it fits, end on something viewers can answer in the comments in a few words ("Leave one line for yourself in 2027"). The first comment repeats it. Never beg ("comment YES").
+- LENGTH (owner decision): long enough to deliver the value, not 12-18 s. Take the fast start from the short hits, not their length.
+4. ONE THING TO DO TOGETHER: where it fits, offer in the caption and first comment something viewers can answer in the comments in a few words ("Leave one line for yourself in 2027"). The first comment repeats it. Never beg ("comment YES").
 5. HISTORY: open on the puzzle or the astonishing line (awe), and show the real words of the diary. Never open on who the person was.
 6. SERIES: when a format fits, name it the same way each time ("Five lines, no. 3"), so one good video leads to the next.
 7. Never copy another creator's video, script or pictures. Take the pattern, not the work.
