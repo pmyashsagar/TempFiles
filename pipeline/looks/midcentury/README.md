@@ -11,6 +11,6 @@ Best for: a story with a person in it, humour, then a "do this tonight" list. Fi
 | `mix.py` | jazz trio + foley. The cue times and the choir belong to the first film: rewrite the cue list for yours |
 | `sheet.sh` | `LIB=.. sh sheet.sh a 0 2.5 ...` -> contact sheet st_a/sheet.png |
 
-Build: copy these files to `<slug>/` (example_film.js -> film.js as a start), the style engine `toon.js` from the library (`$STYLES/styles/midcentury-toon/demo/engine/toon.js`, MIT) to `<slug>/engine/`, fonts kalam700, caveat600, bricolage800 to `<slug>/fonts/`.
+Build: copy these files to `<slug>/` (example_film.js -> film.js as a start), the style engine `engine/toon.js` (kept here, MIT) to `<slug>/engine/`, fonts kalam700, caveat600, bricolage800 to `<slug>/fonts/`.
 Render 1080x1920 with `video.mjs` (2150 frames in 2 min on 4 workers), mux, then the Remotion plan with `"look": "ink"` on every card.
 Learned: captions end at the scene cut; nothing rises through the caption area (start at y >= 2300); keep y 215-700 calm under the hook card; end on the first picture so the video loops.

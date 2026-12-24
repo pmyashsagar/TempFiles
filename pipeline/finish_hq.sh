@@ -1,11 +1,12 @@
 #!/usr/bin/env bash
+[ -n "${BASH_VERSION:-}" ] || exec bash "$0" "$@"   # also works when started with sh
 # High-quality upload file (owner decision 2026-12-10: "I do not want to degrade the quality").
-# Replaces compress.sh / compress_cinematic.sh for staging. Encodes ONCE from the best source you have
+# Replaces compress.sh for staging. Encodes ONCE from the best source you have
 # (a lossless or CRF<=16 render), H.264 High, CRF 15 (visually lossless), max 20 Mbit/s, faststart, AAC 192k.
 # If the file is over 95 MB (GitHub refuses files over 100 MB; Zernio/Instagram reels allow 300 MB), it retries at
 # CRF 17, 19, 21. Typical results: 30-60 MB for 60-90 s. Exits 1 if nothing fits (then do NOT stage).
 # Usage: pipeline/finish_hq.sh <source.mp4> <video.mp4>
-#   If the source is already the final CRF<=16 caption burn (cinematic: burn_captions --crf 14), pass --copy to
+#   If the source is already the final CRF<=16 caption burn, pass --copy to
 #   only remux it (no second generation loss) when it is under 95 MB.
 # --cover cover.jpg (MANDATORY when the video has a cover; owner report 2026-12-16 "I am not seeing cover images on the
 #   instagram videos"): the cover is shown full-frame for the first 0.3 s, then fades out by 0.5 s (inside the 0.3 s

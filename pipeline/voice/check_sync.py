@@ -3,9 +3,7 @@ Aligns the words again on the sound of the video itself (music included), line b
 import json, os, subprocess, sys, numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); from align import Aligner
 F, V = sys.argv[1:3]; A = Aligner(os.environ.get('MODELS', '/root/voices') + '/wav2vec2-base-960h'); sr = 16000
-if os.path.exists(F + '/audio/timing.json'):                        # cinematic route
-    LINES = [dict(id=g['id'], text=g['caption'].replace('"', ''), t0=g['start'], t1=g['end'], w=[[w, t, t] for w, t in zip(g['caption'].replace('"', '').split(), g['cap_t'])]) for g in json.load(open(F + '/audio/timing.json'))['segments']]
-else: LINES = json.load(open(F + '/timeline.json'))['lines']
+LINES = json.load(open(F + '/timeline.json'))['lines']
 x = np.frombuffer(subprocess.run([os.environ.get('FFMPEG', 'ffmpeg'), '-v', 'error', '-i', V, '-ac', '1', '-ar', str(sr), '-f', 'f32le', '-'], capture_output=True, check=True).stdout, np.float32); D = []
 for l in LINES:
     a = max(0, l['t0'] - .4); y = x[int(a * sr):int((l['t1'] + .4) * sr)]; r = A(y, sr, l.get('say', l['text']).split())

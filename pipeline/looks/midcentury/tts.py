@@ -33,7 +33,16 @@ async def take(i, run, sem):
             a = max(a, ws[0][1] - .08) if j else 0.0; cut(src, a, b, f"voice/{l['id']}.wav"); l['w'] = [[x, s - a, e - a] for x, s, e in ws]; a = b
 async def main(): sem = asyncio.Semaphore(4); await asyncio.gather(*[take(i, r, sem) for i, r in enumerate(runs)])
 asyncio.run(main()); t = 0
+def words(l):                                                          # the service returns bare words: give back the script's own words, with their punctuation
+    norm = lambda s: ''.join(c for c in s.lower() if c.isalnum()); d = l['text'].split(); h = list(l['w']); out = []
+    if len(d) == len(h): return [[x, a, b] for x, (_, a, b) in zip(d, h)]
+    for x in d:
+        got, a, b = '', None, out[-1][2] if out else 0.0
+        while h and len(got) < len(norm(x)): y, s, e = h.pop(0); got += norm(y); a = s if a is None else a; b = e
+        out.append([x, b if a is None else a, b])
+    return out
 for l in L:
+    l['w'] = words(l)
     t += l['gap']; end = l['w'][-1][2]; l['t0'] = round(t, 3); l['w'] = [[a, round(t + b, 3), round(t + c, 3)] for a, b, c in l['w']]; t += end; l['t1'] = round(t, 3)
 json.dump({'lines': L, 'dur': round(t + 1.6, 2)}, open('timeline.json', 'w'), indent=0)
 for l in L: print(l['id'], l['t0'], l['t1'])

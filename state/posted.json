@@ -2437,9 +2437,49 @@
   }
  },
  "parson-woodforde-diary": {
-  "status": "considered",
+  "status": "posted",
   "date": "2026-12-24",
-  "pick": "VIDEO PICK 8/10: moment 2, tonight 2, bridge 2, hook 1, send 1 (story/history; tie at 8 broken by the history-film watch note)"
+  "order": 3,
+  "style": "midcentury",
+  "experiment": "duration=70-90",
+  "hook_type": "stakes",
+  "topic_type": "story",
+  "pick": "VIDEO PICK 8/10: moment 2, tonight 2, bridge 2, hook 1, send 1 (story/history; tie at 8 broken by the history-film watch note)",
+  "note": "extra video of the day, requested by the owner",
+  "length_s": 73.8,
+  "voice": "Aiden + quote-old-parson",
+  "branch": "v-20261224-parson-woodforde-diary (not deleted)",
+  "cover": true,
+  "instagram": {
+   "via": "zernio-v2",
+   "post_id": "6b2cca210909af98ef3b0fb6",
+   "media_id": "18463503898193144",
+   "permalink": "https://www.instagram.com/reel/DhUrDWvBfXr/",
+   "cover": true,
+   "at": "2026-12-24T07:32:35Z"
+  },
+  "youtube": {
+   "via": "zernio-v2",
+   "post_id": "6b2cca26d61f98ebda65153e",
+   "video_id": "gOgitPDdrXo",
+   "url": "https://www.youtube.com/watch?v=gOgitPDdrXo",
+   "status": "PUBLISHED",
+   "ai_label": "containsSyntheticMedia",
+   "thumbnail": true
+  },
+  "facebook": {
+   "via": "zapier page_video",
+   "id": "2259831881600513"
+  },
+  "ig_story": {
+   "status": "posted",
+   "via": "zernio-v2",
+   "post_id": "6b2ccadc2444288d5c57dfb7",
+   "media_id": "18143850145631686"
+  },
+  "ig_carousel": {
+   "status": "attempted"
+  }
  },
  "samsung-notes-for-journaling": {
   "status": "considered",
