@@ -70,7 +70,7 @@ Instagram `6b0980a733e982d064533e8b`, YouTube `6b098156cc1f25f7624e53b8`. Tested
   platforms:[{platform:"youtube", accountId:"6b098156cc1f25f7624e53b8", platformOptions:{title: youtube.title, visibility:"public",
   madeForKids:false, containsSyntheticMedia:true, categoryId:"27"}}], publishNow:true}`, `idempotencyKey:"yt-<date>-<slug>"`. The AI label is
   `containsSyntheticMedia:true` and stays mandatory.
-- SUBTITLES on YouTube (search reads them): add `subtitles:[{url:<captions.srt raw URL>, language:"en"}]` to the YouTube `mediaItems[0]` and `defaultLanguage:"en"` to its platformOptions. If validatePost rejects either, post without it. Missing after upload: `call_operation` `createYouTubeVideoEdit` {accountId, videoId, body:{platformOptions:{subtitles:[...]}}}.
+- SUBTITLES on YouTube (search reads them): add `subtitles:[{url:<captions.srt raw URL>, language:"en"}]` to the YouTube `mediaItems[0]` and `defaultLanguage:"en"` to its platformOptions. If validatePost rejects either, post without it. Missing after upload (or "quota exhausted", which resets at midnight Pacific; never repost the video for it): `call_operation` `createYouTubeVideoEdit` {accountId, videoId, body:{platformOptions:{subtitles:[...]}}}.
 - ALT TEXT: every carousel image gets `altText` = the matching `meta.carousel.alt`.
 - Story: `create_post` body `{content:"", mediaItems:[{type:"image", url:<cover>}], platforms:[{platform:"instagram", accountId:...,
   platformOptions:{contentType:"story"}}], publishNow:true}`, `idempotencyKey:"story-<date>-<slug>"`.
