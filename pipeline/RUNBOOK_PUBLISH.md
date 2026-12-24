@@ -34,12 +34,7 @@ After a reel is CONFIRMED live on Instagram, post its cover as a Story on the sa
 - A Story failure NEVER fails the run: record `"ig_story": "posted"|"failed"` in state/posted.json and mention it in the push notification. Stories disappear after 24 h, so there is nothing to clean up.
 - If `meta.cover` is null, skip the Story.
 
-## 2a-3. INSTAGRAM CAROUSEL (added 2026-11-30)
-Every staged branch has its own `meta.carousel` (null only if it failed QA twice). Post the carousels AFTER both reels and their Stories are done: carousel 1, then carousel 2, each at least 10 minutes after the previous Instagram post.
-- Public slide URLs: `https://raw.githubusercontent.com/pmyashsagar/TempFiles/<branch>/slides/NN.jpg` (check HTTP 200 for each).
-- Order: 1) Zernio `posts_create_post` with `platforms=[{"platform":"instagram","accountId":"6b0980a733e982d064533e8b"}]`, `media_items=[{"type":"image","url":<slide1>}, ...]` in order, `content`=meta.carousel.caption, `publish_now=true`, `idempotency_key`="carousel-<date>-<slug>"; 2) Windsor `execute_action` connector=instagram, account=17841477130761070, action=`create_carousel_post` (read its schema with list_actions first).
-- Same safety rules as reels: a timeout is UNKNOWN, check `posts_get`/analytics (or Windsor get_data) before using the other service; never post two carousels for one slug; record `"ig_carousel": {"via": ..., "post_id": ..., "permalink": ...}` or `"failed"` in state/posted.json. A carousel failure NEVER fails the run; mention it in the push notification.
-- The branch is deleted only after the reel, Story and carousel are all handled.
+## 2a-3. NO CAROUSELS (owner, 2026-12-24: "Stop the instagram carousels, post only reels and stories"). Instagram gets one reel and one Story per video, nothing else. Never make slides, never post a carousel through any service. The branch is deleted after the reel and the Story are handled.
 
 ## 2b. PLATFORM ORDER (owner-decided 2026-11-28) and fallbacks
 Try in this order. Move to the next ONLY after the verify step in 3a shows the previous one did not publish, or it failed definitively.
@@ -76,11 +71,8 @@ Instagram `6b0980a733e982d064533e8b`, YouTube `6b098156cc1f25f7624e53b8`. Tested
 - SUBTITLES on YouTube (search reads them): add `subtitles:[{url:<captions.srt raw URL>, language:"en"}]` to the YouTube `mediaItems[0]` and `defaultLanguage:"en"` to its platformOptions. If validatePost rejects either, post without it. Missing after upload (or "quota exhausted", which resets at midnight Pacific; never repost the video for it): `call_operation` `createYouTubeVideoEdit` {accountId, videoId, body:{platformOptions:{subtitles:[...]}}}.
 - AI LABEL ON INSTAGRAM IS MANDATORY (2026-12-24): `isAiGenerated:true` in the platformOptions of every reel (realistic AI voice). Since 2026-12-02 Instagram does not recommend unlabelled realistic AI video or audio. Validated with no issues.
 - FIRST COMMENT: `firstComment: meta.instagram_first_comment` (Instagram reel) and `firstComment: meta.youtube.first_comment` (YouTube) in platformOptions. A failed comment never fails the post.
-- ALT TEXT: every carousel image gets `altText` = the matching `meta.carousel.alt`.
 - Story: `create_post` body `{content:"", mediaItems:[{type:"image", url:<cover>}], platforms:[{platform:"instagram", accountId:...,
   platformOptions:{contentType:"story"}}], publishNow:true}`, `idempotencyKey:"story-<date>-<slug>"`.
-- Carousel: `create_post` with the slide images in order as `mediaItems` (type image), content = meta.carousel.caption,
-  `idempotencyKey:"carousel-<date>-<slug>"`.
 - A post that answers a job (202): follow it with `get_job` until it succeeds or fails. Then `get_post` (postId) shows each platform's
   `status`, `platformPostId` and `platformPostUrl`: record those in state. After a timeout, send the SAME idempotencyKey again: it returns the
   first result instead of a second post (never a new key for the same post).
@@ -93,7 +85,7 @@ Instagram `6b0980a733e982d064533e8b`, YouTube `6b098156cc1f25f7624e53b8`. Tested
 - Errors: branch on `error.code`; retry only when `error.retryable` is true (wait `Retry-After` on 429). v2 ids are `id`, not `_id`.
 
 ## 2b-3. RIGHT TEXT TO THE RIGHT PLATFORM (owner, 2026-12-24: "Make sure right metadata goes to the right platform")
-- Per video: `node pipeline/seo/build_posts.mjs <staging folder> <branch>` must say ROUTING OK. Send the bodies of its `posts.json` UNCHANGED: `instagram_reel`, `instagram_story`, `instagram_carousel` and `youtube` to validatePost, then create_post; `facebook` as the params of `post_reel`. Never retype or shorten a text. This replaces the hand-written bodies in 2b-2; its keys, order, waits and fallbacks stay. A fallback service gets the text of the SAME platform.
+- Per video: `node pipeline/seo/build_posts.mjs <staging folder> <branch>` must say ROUTING OK. Send the bodies of its `posts.json` UNCHANGED: `instagram_reel`, `instagram_story` and `youtube` to validatePost, then create_post; `facebook` as the params of `post_reel`. Never retype or shorten a text. This replaces the hand-written bodies in 2b-2; its keys, order, waits and fallbacks stay. A fallback service gets the text of the SAME platform.
 - AFTER posting, read back (get_post for Instagram and YouTube, page_video_stats for Facebook) and compare title and text with posts.json. Wrong text on YouTube: fix it with `createYouTubeVideoEdit` or updatePostMetadata. Wrong on Instagram or Facebook: do not repost, tell the owner. Record `"metadata_checked": true|false` per platform in state/posted.json.
 
 ## 2c. METADATA RULES (effective 2026-12-01; use them when writing the post from meta.json, do not pad with extra hashtags)
