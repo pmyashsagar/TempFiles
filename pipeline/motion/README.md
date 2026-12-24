@@ -20,3 +20,5 @@ Rules
 - Do not draw a second end card or the same steps in the film itself.
 - New card types are welcome (a chart, a calendar filling, a timeline): add a component to src/cards.jsx and an entry in src/Root.jsx, same colours and fonts, and keep it in the repository.
 - If Remotion fails twice, draw the steps and end card in the engine as before and say so in the notification.
+
+Since 2026-12-24: every card takes `"look": "ink"` (solid ink line, flat shadow) to match drawn styles; `steps` takes `subs` (a small example under each item) and shows empty circles until each item lands; `number` takes `speed` (14 = slow count, 60 = quick); `end` with `look: "ink"` is a card at the top, so the film can show its opening picture below it and loop.
