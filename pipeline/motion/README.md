@@ -1,0 +1,22 @@
+# Motion graphics with Remotion (brand cards over any style)
+
+Remotion 4.0.551, free licence (individuals and companies of up to 3 people; ask the owner before use if that changes). No account, no download of a browser: it uses the preinstalled Chromium.
+Setup once per run: `cd pipeline/motion && npm install` (about 15 s; not committed).
+Use: `node pipeline/motion/motion.mjs plan.json <in.mp4> <out.mp4>` (about 60 s for three cards). Example: `example_plan.json`.
+
+| card | what it does | props |
+|---|---|---|
+| `hook` | taped paper title, readable on frame 0, mustard highlight sweeps under the key words, flies up | lines[], mark, tag, top, sec |
+| `steps` | paper slides up, each step springs in and its tick draws itself | title, items[] (max 4, up to 18 characters each), at[] (seconds when each is spoken), top, sec |
+| `number` | dial fills while the number counts | from, to, unit, note, top, sec |
+| `end` | shared end card: notebook, It's My Notebook, itsmynotebook.com | line, sec (3-4) |
+
+Rules
+- Every film: `end`, plus 1-2 of `hook` / `steps` / `number` where the words need a graphic. No more: the drawn style is the star.
+- ORDER: render film + sound -> mux master -> QA -> `motion.mjs` on the master -> cover -> finish_hq.sh. Audio is copied untouched.
+- `at` and `t` come from timeline.json (the spoken word). While a card is up, the engine's captions must not repeat its words: leave those phrases out of cues.json.
+- A card covers y ~440-1150. Put it over a calm moment: no title, face or key drawing behind it (plan that scene as background only).
+- With a `hook` card the film itself draws no title in y 200-700 for those seconds.
+- Do not draw a second end card or the same steps in the film itself.
+- New card types are welcome (a chart, a calendar filling, a timeline): add a component to src/cards.jsx and an entry in src/Root.jsx, same colours and fonts, and keep it in the repository.
+- If Remotion fails twice, draw the steps and end card in the engine as before and say so in the notification.
