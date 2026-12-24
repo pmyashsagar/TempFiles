@@ -51,3 +51,4 @@ Last updated: 2026-12-24. Status: YouTube order gap (video 2 ahead) is weaker th
 - 2026-12-24 (owner): stop steering by our own few posts; outside evidence leads (pipeline/seo/WHAT_WORKS.md). Our numbers are only logged for now.
 - 2026-12-24 (owner): Instagram carousels stopped. Reels and Stories only. The 2026-11-30 carousel entry above no longer applies.
 - 2026-12-24 rehearsal of the full run with an old article (one-line-a-day-journal, oneline, Serena + Aiden, 77 s, NOT posted): every step worked. Fixed: suggest.mjs usage in the runbook (one phrase per pair of quotes), fonts now in the repository, how to resume after a session restart. Style oneline used once in rehearsal only: it still counts as fresh.
+- 2026-12-24 (owner): one voice per film. The rehearsal swapped narrator and "diary" voice ten times and it did not sound natural. Exception: a real quoted person, at most 2 short quotes.
