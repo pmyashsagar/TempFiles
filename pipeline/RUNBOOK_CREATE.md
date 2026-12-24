@@ -1,5 +1,6 @@
 # Daily run, steps 1-9: make the videos (rewritten clean 2026-12-24)
 Ten steps, in this order. Each has a GATE. Do not start a step before the gate of the step before it is passed. Step 10 is RUNBOOK_PUBLISH.md, in the same session. This page and the pages it names are the only rules. LEARNINGS.md and STYLE_NOTES.md are logs: never take rules from them. Never ask questions; nobody is there.
+**If the routine prompt says something else, this page wins** (an older prompt speaks of refreshing LEARNINGS.md from analytics first, a "section 0b", and 30-45 s videos for low scores: all dropped by the owner on 2026-12-24).
 
 **What it is for (owner):** "I want to create great great quality videos which adds value to the viewers so that they engage with it and at the same time it brings users to the platform itsmynotebook.com." In doubt: quality first, then value, then visits.
 
