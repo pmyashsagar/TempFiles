@@ -4,6 +4,8 @@ Ten steps, in this order. Each has a GATE. Do not start a step before the gate o
 
 **What it is for (owner):** "I want to create great great quality videos which adds value to the viewers so that they engage with it and at the same time it brings users to the platform itsmynotebook.com." In doubt: quality first, then value, then visits.
 
+**THE STANDARD (owner, 2026-12-24: "Yes, use this standard"):** `pipeline/example/standard/`: SCRIPT.md, sheet.jpg (whole film), frame0_and_cover.jpg, meta.json. Look at all four before step 2, and again next to your own contact sheet at step 6. Yours must be as good: a hook with a choice in it, a clear start, every scene a finished place with a person doing something, small jokes, one page worth a screenshot, a separate cover. Match the quality, never the pictures, the house, the hook or the style: each story gets its own. Shorter than its 88 s.
+
 **Always**
 - Free tools only. Firecrawl is off. Films are made only with Lemo Opuscar and Remotion.
 - Facts only from the article. About the product, only what the site says (private, encrypted in the browser with your own passphrase, no AI).
