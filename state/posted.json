@@ -2377,13 +2377,14 @@
    "id": "2281979286068415"
   },
   "ig_story": {
-   "status": "attempted",
+   "status": "posted",
    "via": "zernio-v2",
-   "post_id": "6b2c79ab993cfd8d540fb9bc"
+   "post_id": "6b2c79ab993cfd8d540fb9bc",
+   "media_id": "17984496677918299"
   }
  },
  "digital-gratitude-journal-setup": {
-  "status": "staged",
+  "status": "posted",
   "date": "2026-12-24",
   "order": 2,
   "style": "sketchnote",
@@ -2394,7 +2395,28 @@
   "length_s": 70.0,
   "voice": "bf_emma + bm_george (example entries)",
   "branch": "v-20261224-digital-gratitude-journal-setup",
-  "cover": true
+  "cover": true,
+  "instagram": {
+   "via": "zernio-v2",
+   "post_id": "6b2c7bf8f5aab49ce6a6f52a",
+   "media_id": "17969214129252926",
+   "permalink": "https://www.instagram.com/reel/DhUE8oJx-ud/",
+   "cover": true,
+   "at": "2026-12-24T01:59:34Z"
+  },
+  "youtube": {
+   "via": "zernio-v2",
+   "post_id": "6b2c7bfbcf47bb993fc57145",
+   "video_id": "QHETwGHt6uw",
+   "url": "https://www.youtube.com/watch?v=QHETwGHt6uw",
+   "status": "PUBLISHED",
+   "ai_label": "containsSyntheticMedia",
+   "thumbnail": true
+  },
+  "facebook": {
+   "via": "zapier page_video",
+   "id": "2468820580191307"
+  }
  },
  "parson-woodforde-diary": {
   "status": "considered",
