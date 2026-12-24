@@ -17,7 +17,7 @@
    "post_id": "1470896674442200"
   }
  },
- "_last_run": "2026-12-23T01:00:23Z",
+ "_last_run": "2026-12-24T00:57:18Z",
  "december-journaling-prompts": {
   "status": "considered",
   "date": "2026-11-27"
@@ -2341,5 +2341,43 @@
   "status": "considered",
   "date": "2026-12-23",
   "pick": "VIDEO PICK 3/10: moment 0, tonight 1, bridge 1, hook 1, send 0 (comparison)"
+ },
+ "universal-letter-writing-week": {
+  "status": "staged",
+  "date": "2026-12-24",
+  "order": 1,
+  "style": "cut-paper night + sketchnote",
+  "experiment": "duration=70-90",
+  "hook_type": "question",
+  "topic_type": "moment",
+  "pick": "VIDEO PICK 10/10: moment 2, tonight 2, bridge 2, hook 2, send 2 (normal length)",
+  "length_s": 77.8,
+  "voice": "af_heart + am_michael (first lines)",
+  "branch": "v-20261224-universal-letter-writing-week",
+  "cover": true
+ },
+ "digital-gratitude-journal-setup": {
+  "status": "staged",
+  "date": "2026-12-24",
+  "order": 2,
+  "style": "sketchnote",
+  "experiment": "duration=50-70",
+  "hook_type": "question",
+  "topic_type": "moment",
+  "pick": "VIDEO PICK 8/10: moment 2, tonight 2, bridge 2, hook 2, send 0 (normal length)",
+  "length_s": 70.0,
+  "voice": "bf_emma + bm_george (example entries)",
+  "branch": "v-20261224-digital-gratitude-journal-setup",
+  "cover": true
+ },
+ "parson-woodforde-diary": {
+  "status": "considered",
+  "date": "2026-12-24",
+  "pick": "VIDEO PICK 8/10: moment 2, tonight 2, bridge 2, hook 1, send 1 (story/history; tie at 8 broken by the history-film watch note)"
+ },
+ "samsung-notes-for-journaling": {
+  "status": "considered",
+  "date": "2026-12-24",
+  "pick": "VIDEO PICK 3/10: moment 0, tonight 2, bridge 0, hook 1, send 0 (utility)"
  }
 }
