@@ -53,6 +53,7 @@ def main():
     ap.add_argument("--quote-voice", default="en-GB-SoniaNeural")
     ap.add_argument("--rate", default="-3%")
     ap.add_argument("--fresh", action="store_true", help="re-synthesise lines already on disk")
+    ap.add_argument("--cast", action="store_true", help="realistic voices: <project>/cast.json + pipeline/voice/say.py (see pipeline/voice/README.md)")
     a = ap.parse_args()
     proj = pathlib.Path(a.project).resolve()
     s = json.loads((proj / "script.json").read_text())
@@ -61,6 +62,13 @@ def main():
     sil = tmp / "sil.wav"
     subprocess.run([FF, "-y", "-v", "error", "-f", "lavfi", "-i", "anullsrc=r=48000:cl=mono", "-t", "0.75", str(sil)], check=True)
     used = set()
+    if a.cast:                                                        # whole passages with the cast's voices; a failure falls back to edge-tts below
+        lines = [{"id": f"{ln['id']:02d}", "v": "q" if ln.get("quote") else "n", "gap": 0.3, "text": ln["spoken"], "mood": ln.get("mood"), "take": k == 0}
+                 for t in s["takes"] for k, ln in enumerate(t["lines"])]
+        (proj / "lines.json").write_text(json.dumps(lines))
+        ok = subprocess.run([os.environ.get("VOICE_PY", "/root/voices/venv/bin/python"), str(REPO / "pipeline/voice/say.py"), str(proj)]).returncode == 0
+        a.cast = ok
+        if ok: used.add("cast " + (proj / "cast.json").read_text().strip())
     for t in s["takes"]:
         parts = []
         for ln in t["lines"]:
@@ -68,6 +76,9 @@ def main():
             mp, wv = tmp / f"{ln['id']:02d}.mp3", tmp / f"{ln['id']:02d}.wav"
             key = tmp / f"{ln['id']:02d}.key"   # cache key: the spoken text and the voice, so an edited line is re-voiced
             want = json.dumps([ln["spoken"], a.quote_voice if q else a.voice, a.rate])
+            if a.cast:
+                subprocess.run([FF, "-y", "-v", "error", "-i", str(proj / "voice" / f"{ln['id']:02d}.wav"), "-ar", "48000", "-ac", "1", str(wv)], check=True)
+                key.unlink(missing_ok=True); parts.append(wv); continue
             if a.fresh or not wv.exists() or not key.exists() or key.read_text() != want:
                 if edge(ln["spoken"], a.quote_voice if q else a.voice, mp, a.rate):
                     subprocess.run([FF, "-y", "-v", "error", "-i", str(mp), "-ar", "48000", "-ac", "1", str(wv)], check=True)

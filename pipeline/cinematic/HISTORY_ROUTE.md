@@ -81,7 +81,7 @@ Write `script.json` (takes -> lines with id, text, spoken, hero, typed, optional
    `make_map.py`, then `prep_assets.py` (grade `bw` for archive photos).
 
 ## 4. Voice
-Since 2026-12-24 pass the voices of RUNBOOK_CREATE section 3 VOICE: `--voice en-US-AvaMultilingualNeural --quote-voice en-US-BrianMultilingualNeural --rate +0%`.
+Since 2026-12-24: rank and cast the voices as in RUNBOOK_CREATE section 3 VOICE, write `cast.json` ({"n": "...", "q": "..."}) in the project, give each line in script.json a `mood`, and add `--cast` to the command below (needs `sh pipeline/voice/setup.sh design`). Without `--cast`, or if it fails: `--voice en-US-AvaMultilingualNeural --quote-voice en-US-BrianMultilingualNeural --rate +0%`.
 `lib/.venv/bin/python -I $C/voice.py /root/films/<slug>` (edge-tts: even days en-GB-RyanNeural, odd days en-US-AndrewNeural; quote
 lines en-GB-SoniaNeural; any line edge-tts cannot do falls back to offline Kokoro automatically). Then
 `split_takes.py --gap 0.22 --take-gap 0.45` and `build_narration.py --lead 0.3` (the first word must start by 0.4 s; the default lead is 0.9 s). Listen-check: every line `split_takes.py` flags must be fixed.

@@ -4,7 +4,7 @@
   "t": 0,
   "props": {
    "look": "ink",
-   "sec": 2.89,
+   "sec": 2.94,
    "top": 215,
    "lines": [
     "This Christmas",
@@ -16,10 +16,10 @@
  },
  {
   "card": "number",
-  "t": 40.5,
+  "t": 43.12,
   "props": {
    "look": "ink",
-   "sec": 3.95,
+   "sec": 4.2,
    "from": 1775,
    "to": 1793,
    "unit": "18 years later",
@@ -29,10 +29,10 @@
  },
  {
   "card": "steps",
-  "t": 53.9,
+  "t": 57.46,
   "props": {
    "look": "ink",
-   "sec": 9.63,
+   "sec": 7.64,
    "top": 235,
    "title": "Tonight, just five lines",
    "items": [
@@ -50,19 +50,19 @@
     "Took a plate next door"
    ],
    "at": [
-    2.93,
-    4.28,
-    5.65,
-    7.1,
-    8.66
+    2.57,
+    3.49,
+    4.41,
+    5.41,
+    6.63
    ]
   }
  },
  {
   "card": "end",
-  "t": 65.94,
+  "t": 67.34,
   "props": {
-   "sec": 6.09,
+   "sec": 6.43,
    "line": "Private and encrypted. Only yours.",
    "look": "ink"
   }

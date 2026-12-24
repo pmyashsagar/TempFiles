@@ -1,0 +1,69 @@
+{
+ "Aiden": {
+  "kind": "ready",
+  "speaker": "Aiden",
+  "who": "young man, American, sunny, clear",
+  "energy": "low to high, follows direction",
+  "world": "modern, everyday, any",
+  "fits": "humour, surprising stories, friendly how-to, habits",
+  "avoid": "grief, very old or solemn voices",
+  "mood": "Warm, relaxed storyteller, talking to one friend. Conversational, natural pauses.",
+  "owner": "liked for realism 2026-12-24"
+ },
+ "Ryan": {
+  "kind": "ready",
+  "speaker": "Ryan",
+  "who": "man, American, dynamic, strong rhythm",
+  "energy": "medium to high",
+  "world": "modern, adventure, work",
+  "fits": "tension, stakes, exploration, lists with drive",
+  "avoid": "quiet, tender, bedtime",
+  "mood": "Confident, engaged storyteller. Natural and conversational, never like an announcer.",
+  "owner": ""
+ },
+ "Serena": {
+  "kind": "ready",
+  "speaker": "Serena",
+  "who": "young woman, warm, gentle",
+  "energy": "low to medium",
+  "world": "modern, home, feelings",
+  "fits": "letters, gratitude, grief, self-care, evening routines",
+  "avoid": "jokes, action",
+  "mood": "Gentle, close and sincere, talking quietly to one friend.",
+  "owner": ""
+ },
+ "narrator-woman": {
+  "kind": "clone",
+  "ref": "narrator-woman.flac",
+  "ref_text": "This Christmas will be a blur by New Year. Five lines can stop that. The proof? A country parson... and one very rude sentence. April, seventeen seventy-five. James Woodforde visits his new church, and the choir starts to sing. That day, he writes: Ouch. But he moves in anyway, and he keeps on writing.",
+  "who": "woman in her thirties, British, soft, husky",
+  "energy": "low to medium, fixed",
+  "world": "British history, home, books",
+  "fits": "letters, women diarists, quiet true stories",
+  "avoid": "high energy, fast lists",
+  "owner": ""
+ },
+ "narrator-man": {
+  "kind": "clone",
+  "ref": "narrator-man.flac",
+  "ref_text": "This Christmas will be a blur by New Year. Five lines can stop that. The proof? A country parson... and one very rude sentence. April, seventeen seventy-five. James Woodforde visits his new church, and the choir starts to sing. That day, he writes: Ouch. But he moves in anyway, and he keeps on writing.",
+  "who": "man in his late thirties, British, low, dry humour",
+  "energy": "low to medium, fixed",
+  "world": "British history, travel, war",
+  "fits": "history, explorers, dry humour",
+  "avoid": "high energy, teenagers, self-care",
+  "owner": ""
+ },
+ "quote-old-parson": {
+  "kind": "clone",
+  "who": "old man, British, plummy, dry",
+  "energy": "low, dry, fixed",
+  "world": "before 1900, Britain",
+  "fits": "quotes from old men: clergy, scholars, officials",
+  "avoid": "narration",
+  "owner": "heard in the samples of 2026-12-24",
+  "ref": "quote-old-parson.flac",
+  "ref_text": "The worst singing I ever heard in a Church.",
+  "made_from": "An elderly eighteenth-century English country clergyman, plummy, dry, slow and precise, muttering to himself as he writes in his diary. Appalled, disgusted."
+ }
+}

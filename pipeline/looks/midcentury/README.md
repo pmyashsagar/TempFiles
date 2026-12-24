@@ -6,7 +6,8 @@ Best for: a story with a person in it, humour, then a "do this tonight" list. Fi
 |---|---|
 | `cast.js` | brand palette, `bust()` (faces: eye dot/wide/closed/happy/squeeze, mouth smile/grin/flat/grim/sing), `parson`, `parsonWalk`, `limb`, family / choir / old men |
 | `example_film.js` | the whole first film. Reuse the helpers (page + quill writing on the spoken word, table, food, bunting, year sign, church, choir, captions, iris and wipe). Write NEW scenes for a new story, never reshoot these |
-| `tts.py` | lines.json -> voice/*.wav + timeline.json with a time for every word (free Microsoft voices). If the voice service fails: Kokoro + `engine/timeline_gen.mjs` |
+| voice | `pipeline/voice/say.py` with lines.json (a `mood` on every line) and cast.json; see `example_lines.json`, `example_cast.json`. `tts.py` (Microsoft voices) is only the fallback |
+| `retime.py` | after the voice: writes the card times of plan.json from timeline.json. Adapt its line ids to your script |
 | `mix.py` | jazz trio + foley. The cue times and the choir belong to the first film: rewrite the cue list for yours |
 | `sheet.sh` | `LIB=.. sh sheet.sh a 0 2.5 ...` -> contact sheet st_a/sheet.png |
 

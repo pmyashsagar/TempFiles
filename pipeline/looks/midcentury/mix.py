@@ -7,7 +7,7 @@ L = {l['id']: l for l in TL['lines']}; w = lambda i, k: L[i]['w'][k][1]
 rms = lambda x: float(np.sqrt(np.mean(x ** 2) + 1e-12)); st = lambda x: np.stack([x, x], 1)
 vo = np.zeros(N); vm = np.zeros(N)
 for l in TL['lines']:
-    x, _ = sf.read(f"voice/{l['id']}.wav"); i = int(l['t0'] * SR); n = min(len(x), N - i); vo[i:i + n] += x[:n] / rms(x[np.abs(x) > .01]) * .1; vm[i:int(l['t1'] * SR)] = 1
+    x, sr = sf.read(f"voice/{l['id']}.wav"); assert sr == SR, 'voice files must be 48 kHz'; i = int(l['t0'] * SR); n = min(len(x), N - i); vo[i:i + n] += x[:n] / rms(x[np.abs(x) > .01]) * .1; vm[i:int(l['t1'] * SR)] = 1
 vo = compress(hp(vo, 85), thr=.2, ratio=2.5); k = int(.18 * SR); duck = np.convolve(vm, np.ones(k) / k, 'same')
 # ---- a five-voice choir, "aah": sung sharp, flat and late in 1775, in tune in 1793
 def sing(notes, dur, bad, seed):
@@ -31,14 +31,13 @@ for i in ('l05', 'l13'):
     for j, (_, a, b) in enumerate(L[i]['w']): put(scratch(b - a + .05, j % 3), a - .04, .55, .2)
 for t in (L['l02']['t0'] - .15, L['l03']['t0'] - .15, L['l06']['t0'] - .1, L['l08']['t0'] - .12, L['l11']['t0'] - .15, w('l11', 6) - .1, L['l14']['t0'] - .1, L['l15']['t0'] - .12, L['l16']['t0'] - .12, L['l18']['t0'] - .1): put(lp(whoosh(.34), 2600), t - .02, .12)
 for t in (w('l02', 8), w('l03', 1) + .05, w('l08', 1), w('l10', 1)): put(thump(1, 90), t, .22); put(pop(), t, .12)
-for t in [w('l08', 2), w('l08', 6), w('l01', 9) - .1] + [w('l08', 15) + i * .24 for i in range(4)] + [53.9 + a for a in PLAN[2]['props']['at']]: put(pop(), t, .16)
+for t in [w('l08', 2), w('l08', 6), w('l01', 9) - .1] + [w('l08', 15) + i * .24 for i in range(4)] + [PLAN[2]['t'] + a for a in PLAN[2]['props']['at']]: put(pop(), t, .16)
 for i in range(11): put(clack(.6 + i * .06), w('l06', 7) - .1 + i * .091, .09)
 a = w('l07', 0) - .1; d = w('l07', 6) - a; t = np.arange(int(d * SR)) / SR; put(lp(bp(R.standard_normal(len(t)), 250, 1100), 1400) * (.55 + .45 * np.sin(2 * np.pi * .9 * t)) * np.clip(t / .2, 0, 1) * np.clip((d - t) / .2, 0, 1), a, .1)
 for i in range(4): put(creak(), a + .3 + i * .42, .1, (-1) ** i * .4)
 for i in range(7): put(hp(click(1.8 + i * .15), 2000), w('l07', 9) + i * .1, .12); 
-for i in range(8): put(scratch(.18, i), 40.65 + i * .3, .0)
-for i in range(18): put(click(1 + i * .03), 40.7 + (i / 18) ** 1.7 * 2.4, .1)       # the year dial, one tick a year
-put(ding(), 43.2, .1); put(scratch(.35, 1), w('l05', 2) + .5, .5)
+for i in range(18): put(click(1 + i * .03), PLAN[1]['t'] + .2 + (i / 18) ** 1.7 * 2.4, .1)       # the year dial, one tick a year
+put(ding(), PLAN[1]['t'] + 2.7, .1); put(scratch(.35, 1), w('l05', 2) + .5, .5)
 # ---- cool-jazz trio, 112 bpm; it drops out for both written lines so the pen is alone
 B = 60 / 112; ev = []; CH = [(41, [57, 60, 64, 67]), (38, [57, 60, 65, 69]), (43, [58, 62, 65, 69]), (36, [58, 62, 64, 69])]
 gaps = [(b0 - .1, L['l06']['t0'] - .05), (L['l10']['t0'] - .1, L['l11']['t0'] - .1), (g0 - .1, L['l14']['t0'] - .05)]; quiet = lambda t: any(a <= t < b for a, b in gaps)
@@ -49,7 +48,7 @@ while bt * B < DUR - 2.6:
         ev.append((t, 'jazz_bass', [root, vo4[0] - 12 if vo4[0] - 12 > 40 else root + 7, root + 7, nx + 1][bt % 4], B * .95, .72, 0, 1.0))
         if bt % 4 in (0, 2): ev += [(t + (B * .66 if bt % 4 == 2 else 0), 'vibraphone', n, 1.1, .4, -.25 + i * .15, .5) for i, n in enumerate(vo4)]
         if bt % 2: ev.append(dict(t=t, inst='snare2', pitch='taps', dur=.2, vel=.34, pan=.25, gain=.32))
-        for q in (0, .66): ev.append(dict(t=t + q * B, inst='drum_kit', pitch='ride_right', dur=.4, vel=.22 if q else .3, pan=.3, gain=.22)) if h or 21 < t < 40 else None
+        for q in (0, .66): ev.append(dict(t=t + q * B, inst='drum_kit', pitch='ride_right', dur=.4, vel=.22 if q else .3, pan=.3, gain=.22)) if h or L['l06']['t0'] < t < L['l10']['t0'] else None
         if bt % 8 == 6 or (h and bt % 4 == 2): ev += [(t + i * B * .33, 'flute_stac' if i < 2 else 'flute', [81, 84, 77][i] if (bt // 8) % 2 else [77, 81, 84][i], .3 if i < 2 else B, .42, .15, .34) for i in range(3)]
     bt += 1
 ev += [(L['l10']['t0'] + i * .27, 'jazz_bass', 41 + i, .25, .7, 0, .9) for i in range(8)]

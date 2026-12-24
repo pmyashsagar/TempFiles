@@ -1,6 +1,10 @@
-# Voice candidates (2026-12-24, NOT in the daily run yet: the owner is choosing)
-Made with Qwen3-TTS 1.7B VoiceDesign (Apache-2.0, free, commercial use allowed; one of the engines inside the Voicebox app). Fully synthetic: described in words, no real person was copied.
-- `narrator-woman`, `narrator-man`, `quote-old-parson` (.flac): the reference takes. The model invents a new voice on every call, so a fixed narrator must be cloned from its reference file with `Qwen/Qwen3-TTS-12Hz-1.7B-Base` (not tested yet).
-- `design_recipe.json` + `qwen_say.py`: the descriptions and the script (`pip install qwen-tts torch torchaudio soundfile`; run in a folder that has `m/<model>` and `o/`).
-- Download with `HF_HUB_DISABLE_XET=1` (hosts huggingface.co and us.aws.cdn.hf.co). On 4 CPUs: about 4-5 s of work per second of speech.
-- Check every take with Whisper: Chatterbox Turbo dropped a word ("Ouch") in the test; the Qwen takes were word-perfect.
+# Voices
+Realistic narration with Qwen3-TTS 1.7B (Apache-2.0: free, commercial use allowed), the model family inside the Voicebox app (code reviewed 2026-12-24, app itself not used).
+| File | What |
+|---|---|
+| `voices.json` | the voices to rank: who, energy, world, fits, avoid. `ready` = fixed voice that follows a mood; `design` = made from a description, for quote characters (small differences from take to take); `clone` = one of our own invented narrators, kept the same by its reference file |
+| `setup.sh` | installs everything into `/root/voices` |
+| `say.py` | lines.json (id, v, gap, text, mood) + cast.json -> voice/*.wav, timeline.json (time of every word), voice/report.txt |
+| `align.py` | finds when each script word is spoken; a swallowed word gets a score near 0 |
+| `check_sync.py` | measures caption times against the sound of the FINISHED video |
+`narrator-woman` and `narrator-man` are invented voices; no real person was copied. Never add a recording of a real person.
