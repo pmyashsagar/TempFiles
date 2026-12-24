@@ -45,7 +45,10 @@ Every staged branch has its own `meta.carousel` (null only if it failed QA twice
 Try in this order. Move to the next ONLY after the verify step in 3a shows the previous one did not publish, or it failed definitively.
 - Instagram: 1) Zernio  2) Windsor.
 - YouTube:   1) Zernio  2) Zapier `upload_video`  3) Metricool (LAST: its monthly credits are exhausted; it returned "account limit" errors on 2026-11-28).
-- Facebook:  Zapier `page_video` ONLY. Do NOT use Zernio for Facebook (owner decision 2026-11-30: the free Zernio plan covers just the Instagram and YouTube accounts). Windsor has only Instagram connected (no facebook_organic, so no `create_reel`), and Zapier's Facebook Pages app has no Reel action; so Facebook gets the normal page video. Keep videos <= 90 s and 9:16 so Facebook can treat them as short vertical video.
+- Facebook (changed 2026-12-24):  1) our own Zapier step `code_action_facebookv2cliapi__post_reel` (execute_zapier_write_action, selected_api FacebookV2CLIAPI), params {page_id:"1526608943860835", video_url:<raw URL>, title: meta.facebook_title, description: meta.facebook_description, is_ai_generated:true, first_comment: meta.facebook_first_comment, dry_run:false}: a real Reel with the AI label and the link comment. Dry run passed 2026-12-24; its FIRST real post is still to be proven, so check it.  2) Zapier `page_video`, with the article link line added back to the description.
+  BEFORE using 2), run `code_action_facebookv2cliapi__page_video_stats` {page_id, limit:5} (wait 2 minutes, twice) and make sure the title or text is not there already: never two copies. Record `"via"` and the video id.
+  COVER: the cover is frame 0, and Facebook picked it on 14 of 15 videos. After posting, call `code_action_facebookv2cliapi__set_video_cover` {page_id, video_id}, download the thumbnail marked `is_preferred` and LOOK at it. If it is not our cover, view the others (often the one whose id is far from the rest) and call it again with `thumbnail_id`. If the picture host is blocked, skip and say so.
+  Older note, still true for step 2: Zapier `page_video` has no cover field. Do NOT use Zernio for Facebook (owner decision 2026-11-30: the free Zernio plan covers just the Instagram and YouTube accounts). Windsor has only Instagram connected (no facebook_organic, so no `create_reel`), and Zapier's Facebook Pages app has no Reel action; so Facebook gets the normal page video. Keep videos <= 90 s and 9:16 so Facebook can treat them as short vertical video.
 Zernio connector (tools `mcp__Zernio__*`; load schemas with ToolSearch `select:mcp__Zernio__posts_create,mcp__Zernio__posts_list,mcp__Zernio__posts_get,mcp__Zernio__accounts_list`):
 - Instagram account id `6b0980a733e982d064533e8b` (@itsmynotebookdotcom; this is the SAME Instagram account Windsor posts to: the media ids match), YouTube account id `6b098156cc1f25f7624e53b8` (channel "itsmynotebook"; same channel the earlier Metricool uploads went to).
 - Instagram: `posts_create` platform=instagram, account_id as above, `publish_now=true`, `media_urls`=the public raw.githubusercontent.com video URL, `content`=meta.instagram_caption.
@@ -71,6 +74,8 @@ Instagram `6b0980a733e982d064533e8b`, YouTube `6b098156cc1f25f7624e53b8`. Tested
   madeForKids:false, containsSyntheticMedia:true, categoryId:"27"}}], publishNow:true}`, `idempotencyKey:"yt-<date>-<slug>"`. The AI label is
   `containsSyntheticMedia:true` and stays mandatory.
 - SUBTITLES on YouTube (search reads them): add `subtitles:[{url:<captions.srt raw URL>, language:"en"}]` to the YouTube `mediaItems[0]` and `defaultLanguage:"en"` to its platformOptions. If validatePost rejects either, post without it. Missing after upload (or "quota exhausted", which resets at midnight Pacific; never repost the video for it): `call_operation` `createYouTubeVideoEdit` {accountId, videoId, body:{platformOptions:{subtitles:[...]}}}.
+- AI LABEL ON INSTAGRAM IS MANDATORY (2026-12-24): `isAiGenerated:true` in the platformOptions of every reel (realistic AI voice). Since 2026-12-02 Instagram does not recommend unlabelled realistic AI video or audio. Validated with no issues.
+- FIRST COMMENT: `firstComment: meta.instagram_first_comment` (Instagram reel) and `firstComment: meta.youtube.first_comment` (YouTube) in platformOptions. A failed comment never fails the post.
 - ALT TEXT: every carousel image gets `altText` = the matching `meta.carousel.alt`.
 - Story: `create_post` body `{content:"", mediaItems:[{type:"image", url:<cover>}], platforms:[{platform:"instagram", accountId:...,
   platformOptions:{contentType:"story"}}], publishNow:true}`, `idempotencyKey:"story-<date>-<slug>"`.
@@ -80,6 +85,7 @@ Instagram `6b0980a733e982d064533e8b`, YouTube `6b098156cc1f25f7624e53b8`. Tested
   `status`, `platformPostId` and `platformPostUrl`: record those in state. After a timeout, send the SAME idempotencyKey again: it returns the
   first result instead of a second post (never a new key for the same post).
 - Thumbnail missing after a YouTube upload: `call_operation` `createYouTubeVideoEdit` (accountId, videoId = platformPostId) with the cover.
+- Facebook numbers: once per run `code_action_facebookv2cliapi__page_video_stats` {page_id:"1526608943860835", limit:14}: write followers and views per video into LEARNINGS.md.
 - Insights (RUNBOOK_CREATE 0b): `get_post_metrics` with accountId and fromDate/toDate (YYYY-MM-DD); page with `cursor` = `pagination.nextCursor`
   while `hasMore`. Metrics include reach, views, saves, shares, averageWatchTime, skipRate.
 - Best time to post has NO v2 operation yet: keep the v1 `analytics_get_best_time_to_post` call while the v1 connector exists; after
@@ -89,7 +95,7 @@ Instagram `6b0980a733e982d064533e8b`, YouTube `6b098156cc1f25f7624e53b8`. Tested
 ## 2c. METADATA RULES (effective 2026-12-01; use them when writing the post from meta.json, do not pad with extra hashtags)
 - Instagram: caption = meta.instagram_caption. Keyword-first line 1, one ask (save/share), link line, then 3-5 specific hashtags only (never 12-15). Cover as before.
 - YouTube: title starts with the search phrase and ends with #Shorts; description line 1 = one sentence with the keywords, line 2 = the blog link, then at most 3 hashtags (YouTube shows the first 3); 4-6 tags; AI label still mandatory; thumbnail = cover.jpg (channel is phone-verified since 2026-11-30, so thumbnails now apply; if a thumbnail is missing after upload, call Zernio `posts_update_post_metadata` platform=youtube thumbnail_url=<cover url>).
-- Facebook: title = meta.facebook_title (plain hook), description = hook + 2-3 short lines + link + 3 hashtags max.
+- Facebook: title, description and first comment exactly as in meta.json (rules: pipeline/seo/PLATFORMS.md).
 - Record `"experiment": "duration=short|standard"` and the video length in state/posted.json per slug so insights can be joined to it.
 - Best time: once per run call Zernio `analytics_get_best_time_to_post` (instagram and youtube) and write the answer into LEARNINGS.md under Watching. Do not delay posting because of it yet.
 
