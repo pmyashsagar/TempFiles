@@ -165,6 +165,10 @@ class Doc:
                 break
         if idx < 0:
             raise ValueError(f"{word!r} (occurrence {nth}) is not in the spoken text of line {i}: {vo!r}")
+        vt = self.seg[i].get("vo_t")                     # real times from pipeline/voice/word_times.py
+        if vt:
+            k = len(vo[:idx].split()) - (1 if idx and not vo[idx - 1].isspace() else 0)
+            return vt[k]
         before = len(re.sub(r"[^a-z]", "", vo[:idx].lower()))
         return self.L(i) + (self.E(i) - self.L(i)) * before / max(1, len(letters)) + 0.04
 

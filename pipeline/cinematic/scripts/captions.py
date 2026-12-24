@@ -26,6 +26,8 @@ MAX_CHARS = {"notebook": 30}
 def words_with_times(seg):
     """[(word as displayed, start time)] for one line: display text, spoken-text timing."""
     disp = seg["caption"].replace('"', "").split()
+    if len(seg.get("cap_t", [])) == len(disp):       # real times from pipeline/voice/word_times.py
+        return list(zip(disp, seg["cap_t"]))
     lens = []
     for w in disp:
         letters = len(re.sub(r"[^A-Za-z]", "", w))
