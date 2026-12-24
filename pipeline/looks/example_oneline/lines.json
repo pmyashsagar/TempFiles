@@ -3,33 +3,37 @@
   "id": "l01",
   "v": "n",
   "gap": 0.3,
-  "text": "Never know what to write in a journal? Copy one of these five lines.",
+  "text": "Copy one of these five lines, and wait till you see what they turn into.",
   "mood": "A warm, relaxed friend talking to one person across the kitchen table in the evening. Natural conversational tone, steady and even from start to finish, lightly smiling, unhurried.",
   "caption": false,
-  "seed": 3
+  "seed": 5
  },
  {
   "id": "l02",
   "v": "n",
-  "gap": 0.35,
-  "text": "Each one takes about ninety seconds, even when you're tired.",
-  "mood": "A warm, relaxed friend talking to one person across the kitchen table in the evening. Natural conversational tone, steady and even from start to finish, lightly smiling, unhurried."
+  "gap": 0.75,
+  "text": "They're for the nights you don't know what to write in a journal.",
+  "mood": "A warm, relaxed friend talking to one person across the kitchen table in the evening. Natural conversational tone, steady and even from start to finish, lightly smiling, unhurried.",
+  "take": 1,
+  "seed": 5
  },
  {
   "id": "l03",
   "v": "n",
   "gap": 0.35,
-  "text": "And wait till you see what they turn into.",
+  "text": "Each one takes about ninety seconds.",
   "mood": "A warm, relaxed friend talking to one person across the kitchen table in the evening. Natural conversational tone, steady and even from start to finish, lightly smiling, unhurried."
  },
  {
   "id": "l04",
   "v": "n",
-  "gap": 0.6,
-  "text": "One. The moment.",
+  "gap": 0.8,
+  "text": "Let's start with number one. The moment.",
   "mood": "A warm, relaxed friend talking to one person across the kitchen table in the evening. Natural conversational tone, steady and even from start to finish, lightly smiling, unhurried.",
-  "caption": false,
-  "take": 1
+  "phrases": [
+   "Let's start with number one.",
+   "The moment."
+  ]
  },
  {
   "id": "q04",
@@ -43,9 +47,10 @@
   "id": "l05",
   "v": "n",
   "gap": 0.6,
-  "text": "Two. The small win.",
+  "text": "Number two. The small win.",
   "mood": "A warm, relaxed friend talking to one person across the kitchen table in the evening. Natural conversational tone, steady and even from start to finish, lightly smiling, unhurried.",
-  "caption": false
+  "caption": false,
+  "take": 1
  },
  {
   "id": "q05",
@@ -59,10 +64,9 @@
   "id": "l06",
   "v": "n",
   "gap": 0.6,
-  "text": "Three. Something you heard.",
+  "text": "Number three. Something you heard.",
   "mood": "A warm, relaxed friend talking to one person across the kitchen table in the evening. Natural conversational tone, steady and even from start to finish, lightly smiling, unhurried.",
-  "caption": false,
-  "take": 1
+  "caption": false
  },
  {
   "id": "q06",
@@ -76,9 +80,10 @@
   "id": "l07",
   "v": "n",
   "gap": 0.6,
-  "text": "Four. A tiny thank you.",
+  "text": "Number four. A tiny thank you.",
   "mood": "A warm, relaxed friend talking to one person across the kitchen table in the evening. Natural conversational tone, steady and even from start to finish, lightly smiling, unhurried.",
-  "caption": false
+  "caption": false,
+  "take": 1
  },
  {
   "id": "q07",
@@ -92,7 +97,7 @@
   "id": "l08",
   "v": "n",
   "gap": 0.6,
-  "text": "Five. The look ahead.",
+  "text": "And number five. The look ahead.",
   "mood": "A warm, relaxed friend talking to one person across the kitchen table in the evening. Natural conversational tone, steady and even from start to finish, lightly smiling, unhurried.",
   "caption": false
  },
@@ -147,18 +152,18 @@
   "id": "l14",
   "v": "n",
   "gap": 0.5,
-  "text": "Read them in a row, and it's a tiny film of your life.",
+  "text": "Read them in a row, and they turn into a tiny film of your life.",
   "mood": "A warm, relaxed friend talking to one person across the kitchen table in the evening. Natural conversational tone, steady and even from start to finish, lightly smiling, unhurried."
  },
  {
   "id": "l15",
   "v": "n",
   "gap": 1.5,
-  "text": "The seven-day starter is at It's My Notebook dot com. Start tonight, before you forget today.",
+  "text": "The seven-day starter is at It's My Notebook dot com. Copy your first line tonight.",
   "mood": "A warm, relaxed friend talking to one person across the kitchen table in the evening. Natural conversational tone, steady and even from start to finish, lightly smiling, unhurried.",
   "phrases": [
    "The seven-day starter|is at It's My Notebook dot com.",
-   "Start tonight,|before you forget today."
+   "Copy your first line tonight."
   ]
  }
 ]
