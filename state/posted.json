@@ -2343,7 +2343,7 @@
   "pick": "VIDEO PICK 3/10: moment 0, tonight 1, bridge 1, hook 1, send 0 (comparison)"
  },
  "universal-letter-writing-week": {
-  "status": "staged",
+  "status": "posted",
   "date": "2026-12-24",
   "order": 1,
   "style": "cut-paper night + sketchnote",
@@ -2356,20 +2356,30 @@
   "branch": "v-20261224-universal-letter-writing-week",
   "cover": true,
   "instagram": {
-   "status": "attempted",
    "via": "zernio-v2",
    "post_id": "6b2c7912f3aaa06303756176",
-   "at": "2026-12-24T01:44:51Z"
+   "media_id": "18123563516077892",
+   "permalink": "https://www.instagram.com/reel/DhUDdqspZa0/",
+   "cover": true,
+   "at": "2026-12-24T01:46:49Z"
   },
   "youtube": {
-   "status": "attempted",
    "via": "zernio-v2",
    "post_id": "6b2c791551dbdf7f9e1c886f",
-   "at": "2026-12-24T01:44:53Z"
+   "video_id": "FBaU1i_lLgE",
+   "url": "https://www.youtube.com/watch?v=FBaU1i_lLgE",
+   "status": "PUBLISHED",
+   "ai_label": "containsSyntheticMedia",
+   "thumbnail": true
   },
   "facebook": {
    "via": "zapier page_video",
    "id": "2281979286068415"
+  },
+  "ig_story": {
+   "status": "attempted",
+   "via": "zernio-v2",
+   "post_id": "6b2c79ab993cfd8d540fb9bc"
   }
  },
  "digital-gratitude-journal-setup": {
