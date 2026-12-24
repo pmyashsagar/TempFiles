@@ -8,16 +8,12 @@
 # Usage: pipeline/finish_hq.sh <source.mp4> <video.mp4>
 #   If the source is already the final CRF<=16 caption burn, pass --copy to
 #   only remux it (no second generation loss) when it is under 95 MB.
-# --cover cover.jpg (MANDATORY when the video has a cover; owner report 2026-12-16 "I am not seeing cover images on the
-#   instagram videos"): the cover is shown full-frame for the first 0.3 s, then fades out by 0.5 s (inside the 0.3 s
-#   silent lead of the narration, so nothing is hidden or shifted). Instagram's own cover falls back to frame 0, so the
-#   grid shows the cover even when Instagram drops the API cover (Zernio's thumbnail is best-effort and fails silently).
-#   It forces one re-encode (CRF 15 from the CRF 14 master: no visible loss).
-# Usage: pipeline/finish_hq.sh [--copy] [--cover cover.jpg] <source.mp4> <video.mp4>
+# The cover is a separate image, never a frame of the video (owner, 2026-12-24). --cover is ignored.
+# Usage: pipeline/finish_hq.sh [--copy] <source.mp4> <video.mp4>
 set -euo pipefail
 COPY=0; COVER=""
 while [ $# -gt 2 ]; do
-  case "$1" in --copy) COPY=1; shift;; --cover) COVER="$2"; shift 2;; *) echo "unknown option $1" >&2; exit 2;; esac
+  case "$1" in --copy) COPY=1; shift;; --cover) echo "note: --cover ignored, the cover is never part of the video (owner, 2026-12-24)" >&2; shift 2;; *) echo "unknown option $1" >&2; exit 2;; esac
 done
 IN="$1"; OUT="$2"; LIMIT=95000000
 FC=()

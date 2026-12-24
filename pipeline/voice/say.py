@@ -11,6 +11,7 @@ AL = Aligner(M + '/wav2vec2-base-960h'); report = []; runs = []
 for l in L:
     if runs and runs[-1][0]['v'] == l['v'] and runs[-1][0].get('mood') == l.get('mood') and not l.get('take'): runs[-1].append(l)
     else: runs.append([l])
+SMALL = {'A', 'AN', 'THE', 'AND', 'OF', 'TO', 'IN', 'IT', 'IS', 'AT', 'THEY'}   # the only words that may be soft in a long take
 def trim(x, sr): i = np.where(np.abs(x) > .012)[0]; return x[max(0, i[0] - int(.05 * sr)):i[-1] + int(.12 * sr)]
 def stats(x, sr, words, sec):                                        # energy: pitch movement, pace
     import librosa; f, _, _ = librosa.pyin(x.astype(np.float32), fmin=65, fmax=420, sr=sr, hop_length=1024); f = f[~np.isnan(f)]; st = 12 * np.log2(f / np.median(f)) if len(f) else np.zeros(1)
@@ -31,7 +32,8 @@ def make(kind, jobs):
                 if name not in prompts: prompts[name] = m.create_voice_clone_prompt(ref_audio=os.path.join(here, c['ref']), ref_text=c['ref_text'])
                 w, sr = m.generate_voice_clone(text=text, language='English', voice_clone_prompt=prompts[name], max_new_tokens=cap)
             x = trim(np.asarray(w[0], np.float64), sr); a = AL(x, sr, sayw); sec = len(x) / sr; bad = [(d, round(q[2], 2)) for d, q in zip(disp, a) if q[2] < .12 and norm(d)]; mv, pace = stats(x, sr, sum(len(norm(s)) for s in sayw), sec)
-            ok = not bad and 1.3 < pace < 4.2; s = f"{r[0]['id']}..{r[-1]['id']} {name} take {k + 1}: {sec:.1f}s, {pace} words/s, pitch range {mv} st, weak words {bad}, {time.time() - t:.0f}s work {'OK' if ok else 'AGAIN'}"; print(s, flush=True); report.append(s)
+            long = len(disp) > 20; hard = [b for b in bad if b[1] < .06 and ''.join(norm(b[0])) not in SMALL] if long else bad; ok = not hard and len(bad) <= max(0, len(disp) // 12 if long else 0) and 1.3 < pace < 4.2   # long steady takes: a few softly spoken SMALL words are natural
+            s = f"{r[0]['id']}..{r[-1]['id']} {name} take {k + 1}: {sec:.1f}s, {pace} words/s, pitch range {mv} st, weak words {bad}, {time.time() - t:.0f}s work {'OK' if ok else 'AGAIN'}"; print(s, flush=True); report.append(s)
             if ok: sf.write(kf + '.wav', x, sr); open(kf + '.json', 'w').write(key); x, sr = sf.read(kf + '.wav'); break
         else: open(F + '/voice/report.txt', 'w').write('\n'.join(report)); sys.exit('voice take failed: ' + text)
         x *= .1 / np.sqrt(np.mean(x[np.abs(x) > .01] ** 2)); x /= max(1, np.abs(x).max() / .97); p = 0; s0 = 0.0

@@ -3,38 +3,40 @@
   "id": "l01",
   "v": "n",
   "gap": 0.3,
-  "text": "You'll forget today. One line can save it.",
-  "mood": "Quick, close and a little urgent, like telling a friend a secret. Natural.",
-  "caption": false
+  "text": "Never know what to write in a journal? Copy one of these five lines.",
+  "mood": "A warm, relaxed friend talking to one person across the kitchen table in the evening. Natural conversational tone, steady and even from start to finish, lightly smiling, unhurried.",
+  "caption": false,
+  "seed": 3
  },
  {
   "id": "l02",
   "v": "n",
   "gap": 0.35,
-  "text": "Here's what to write in a journal when you're tired and your mind is blank.",
-  "mood": "Quick, close and a little urgent, like telling a friend a secret. Natural."
+  "text": "Each one takes about ninety seconds, even when you're tired.",
+  "mood": "A warm, relaxed friend talking to one person across the kitchen table in the evening. Natural conversational tone, steady and even from start to finish, lightly smiling, unhurried."
  },
  {
   "id": "l03",
   "v": "n",
   "gap": 0.35,
-  "text": "Pick one of these five. Then wait till you see what they turn into.",
-  "mood": "Playful and inviting, a hint of mystery on the second sentence."
+  "text": "And wait till you see what they turn into.",
+  "mood": "A warm, relaxed friend talking to one person across the kitchen table in the evening. Natural conversational tone, steady and even from start to finish, lightly smiling, unhurried."
  },
  {
   "id": "l04",
   "v": "n",
   "gap": 0.6,
   "text": "One. The moment.",
-  "mood": "Bright, warm and light, enjoying each one, clear and easy.",
-  "caption": false
+  "mood": "A warm, relaxed friend talking to one person across the kitchen table in the evening. Natural conversational tone, steady and even from start to finish, lightly smiling, unhurried.",
+  "caption": false,
+  "take": 1
  },
  {
   "id": "q04",
-  "v": "q",
+  "v": "n",
   "gap": 0.35,
   "text": "Soup on the stove, snow starting, radio low.",
-  "mood": "Softer and slower, reading a line from her own diary aloud with a small smile.",
+  "mood": "A warm, relaxed friend talking to one person across the kitchen table in the evening. Natural conversational tone, steady and even from start to finish, lightly smiling, unhurried.",
   "caption": false
  },
  {
@@ -42,15 +44,15 @@
   "v": "n",
   "gap": 0.6,
   "text": "Two. The small win.",
-  "mood": "Bright, warm and light, enjoying each one, clear and easy.",
+  "mood": "A warm, relaxed friend talking to one person across the kitchen table in the evening. Natural conversational tone, steady and even from start to finish, lightly smiling, unhurried.",
   "caption": false
  },
  {
   "id": "q05",
-  "v": "q",
+  "v": "n",
   "gap": 0.35,
   "text": "Finally cleared the inbox before lunch.",
-  "mood": "Quietly proud, relieved, a little laugh in the voice.",
+  "mood": "A warm, relaxed friend talking to one person across the kitchen table in the evening. Natural conversational tone, steady and even from start to finish, lightly smiling, unhurried.",
   "caption": false
  },
  {
@@ -58,15 +60,16 @@
   "v": "n",
   "gap": 0.6,
   "text": "Three. Something you heard.",
-  "mood": "Bright, warm and light, enjoying each one, clear and easy.",
-  "caption": false
+  "mood": "A warm, relaxed friend talking to one person across the kitchen table in the evening. Natural conversational tone, steady and even from start to finish, lightly smiling, unhurried.",
+  "caption": false,
+  "take": 1
  },
  {
   "id": "q06",
-  "v": "q",
+  "v": "n",
   "gap": 0.35,
   "text": "Dad called the first snow the quiet delivery.",
-  "mood": "Tender and amused, remembering her father's words.",
+  "mood": "A warm, relaxed friend talking to one person across the kitchen table in the evening. Natural conversational tone, steady and even from start to finish, lightly smiling, unhurried.",
   "caption": false
  },
  {
@@ -74,15 +77,15 @@
   "v": "n",
   "gap": 0.6,
   "text": "Four. A tiny thank you.",
-  "mood": "Bright, warm and light, enjoying each one, clear and easy.",
+  "mood": "A warm, relaxed friend talking to one person across the kitchen table in the evening. Natural conversational tone, steady and even from start to finish, lightly smiling, unhurried.",
   "caption": false
  },
  {
   "id": "q07",
-  "v": "q",
+  "v": "n",
   "gap": 0.35,
   "text": "Grateful for the neighbor who shoveled our step.",
-  "mood": "Warm, sincere and simple.",
+  "mood": "A warm, relaxed friend talking to one person across the kitchen table in the evening. Natural conversational tone, steady and even from start to finish, lightly smiling, unhurried.",
   "caption": false
  },
  {
@@ -90,15 +93,15 @@
   "v": "n",
   "gap": 0.6,
   "text": "Five. The look ahead.",
-  "mood": "Bright, warm and light, enjoying each one, clear and easy.",
+  "mood": "A warm, relaxed friend talking to one person across the kitchen table in the evening. Natural conversational tone, steady and even from start to finish, lightly smiling, unhurried.",
   "caption": false
  },
  {
   "id": "q08",
-  "v": "q",
+  "v": "n",
   "gap": 0.35,
   "text": "Tomorrow: long walk, no phone, a thermos of tea.",
-  "mood": "Relaxed, content, looking forward to it.",
+  "mood": "A warm, relaxed friend talking to one person across the kitchen table in the evening. Natural conversational tone, steady and even from start to finish, lightly smiling, unhurried.",
   "caption": false
  },
  {
@@ -106,50 +109,53 @@
   "v": "n",
   "gap": 0.6,
   "text": "Choose one tonight. Write it. Close the book.",
-  "mood": "Calm, clear and encouraging, a short pause after each sentence.",
-  "caption": false
+  "mood": "A warm, relaxed friend talking to one person across the kitchen table in the evening. Natural conversational tone, steady and even from start to finish, lightly smiling, unhurried.",
+  "caption": false,
+  "take": 1
  },
  {
   "id": "l10",
   "v": "n",
   "gap": 0.9,
   "text": "Still blank? There's a seven-day starter. I'll tell you where.",
-  "mood": "Light, reassuring, as if handing over something useful."
+  "mood": "A warm, relaxed friend talking to one person across the kitchen table in the evening. Natural conversational tone, steady and even from start to finish, lightly smiling, unhurried."
  },
  {
   "id": "l11",
   "v": "n",
   "gap": 0.45,
   "text": "And if you miss a night?",
-  "mood": "Curious, softer."
+  "mood": "A warm, relaxed friend talking to one person across the kitchen table in the evening. Natural conversational tone, steady and even from start to finish, lightly smiling, unhurried."
  },
  {
   "id": "l12",
   "v": "n",
   "gap": 0.4,
   "text": "Write two lines tomorrow, and carry on.",
-  "mood": "Kind and relaxed, no pressure at all."
+  "mood": "A warm, relaxed friend talking to one person across the kitchen table in the evening. Natural conversational tone, steady and even from start to finish, lightly smiling, unhurried."
  },
  {
   "id": "l13",
   "v": "n",
   "gap": 0.5,
   "text": "Because after a month, you have thirty-one lines.",
-  "mood": "Slowly building wonder, voice gently rising."
+  "mood": "A warm, relaxed friend talking to one person across the kitchen table in the evening. Natural conversational tone, steady and even from start to finish, lightly smiling, unhurried.",
+  "take": 1,
+  "seed": 3
  },
  {
   "id": "l14",
   "v": "n",
   "gap": 0.5,
   "text": "Read them in a row, and it's a tiny film of your life.",
-  "mood": "Hushed, moved, full of quiet wonder, unhurried."
+  "mood": "A warm, relaxed friend talking to one person across the kitchen table in the evening. Natural conversational tone, steady and even from start to finish, lightly smiling, unhurried."
  },
  {
   "id": "l15",
   "v": "n",
   "gap": 1.5,
   "text": "The seven-day starter is at It's My Notebook dot com. Start tonight, before you forget today.",
-  "mood": "Warm, personal and clear, talking straight to one friend.",
+  "mood": "A warm, relaxed friend talking to one person across the kitchen table in the evening. Natural conversational tone, steady and even from start to finish, lightly smiling, unhurried.",
   "phrases": [
    "The seven-day starter|is at It's My Notebook dot com.",
    "Start tonight,|before you forget today."

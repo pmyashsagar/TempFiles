@@ -24,30 +24,33 @@ function buildScenes() {
   const spoken = (id, rows, x, y, px0, lh, t, al = 'left') => rows.forEach(([a, b], r) => { ctx.font = `600 ${px0}px CV`; const px = Math.min(px0, ...rows.map(([p, q]) => px0 * 830 / ctx.measureText(LN[id].w.slice(p, q).map(w => w[0]).join(' ')).width)); const ws = LN[id].w.slice(a, b), full = ws.map(w => w[0]).join(' '); ctx.font = `600 ${px}px CV`; let cx = al === 'center' ? x - ctx.measureText(full).width / 2 : x; ws.forEach(w => { const wd = ctx.measureText(w[0]).width, k = clamp((t - w[1] + .05) / .22); if (k > 0) { ctx.save(); ctx.beginPath(); ctx.rect(cx - 8, y + r * lh - px, (wd + 16) * k, px * 1.45); ctx.clip(); txt(w[0], cx, y + r * lh, px); ctx.restore(); } cx += wd + px * .24; }); });
   const five = ['the moment', 'the small win', 'something heard', 'a tiny thank you', 'the look ahead'];
   // camera keys: [time it has arrived, x, y, zoom, travel seconds]
-  const cell = [[510, 2030], [560, 1400], [625, 800], [1600, 780], [1665, 1410]], K = [[0, 1080, 2620, .92, .1], [t0('l02') + .9, 1350, 2690, 1.62, .95], [t0('l03') + .25, 1080, 2620, .92, .7]];
+  const cell = [[510, 2030], [560, 1400], [625, 800], [1600, 780], [1665, 1410]], K = [[0, 1080, 2620, .92, .1], [t0('l03') + .5, 1350, 2690, 1.5, .8]];
   cell.forEach(([x, y], i) => K.push([go(i) + 1.0, x, y - 40 + 200, 1.04, 1.0]));
   K.push([t0('l09') + .1, 1080, 2620, .92, 1.0], [t0('l11') + .35, 1650, 2240, 1.04, .9], [t0('l13') + .6, 1330, 2560, 1.0, .9], [t0('l14') + 2.0, 1080, 1880, .5, 2.6], [t0('l15') + .9, 1080, 2360, .82, 1.3]);
   const cam = t => { let c = K[0]; for (let i = 1; i < K.length; i++) { const k = K[i], u = eio(seg(t, k[0] - k[4], k[0])); if (u <= 0) break; c = [0, 1, 2, 3].map(j => lerp(c[j], k[j], u)); } return c; };
   const wide = t => ss(seg(t, t0('l14') - .6, t0('l14') + .6)), home = t => ss(seg(t, t0('l15') - .6, t0('l15') - .3));
+  const tints = [[0, '#C2D4C5'], [go(0), '#F3CFC2'], [go(1), '#C6DDD5'], [go(2), '#F5E2B0'], [go(3), '#DCD2EA'], [go(4), '#F3CFC2'], [t0('l09') - .4, '#C2D4C5'], [t0('l11') - .4, '#C9C3DF'], [t0('l13') - .3, '#C2D4C5']];
   const world = t => {
     const [, x, y, z] = cam(t), wd = wide(t), hm = home(t);
-    ctx.drawImage(bg, 0, 0); ctx.save(); ctx.translate(W / 2, H / 2); ctx.rotate(Math.sin(t * .8) * .004); ctx.scale(z, z); ctx.translate(-x, -y);
+    ctx.drawImage(bg, 0, 0);
+    { const room = 1 - wd; if (room > .003) { let c = tints[0][1]; for (let i = 1; i < tints.length; i++) { const u = ss(seg(t, tints[i][0], tints[i][0] + .5)); if (u > 0) c = LK.base.mix(c, tints[i][1], u); } ctx.save(); ctx.globalAlpha = room; ctx.fillStyle = c; ctx.fillRect(0, 0, W, 1240); ctx.fillStyle = '#F6DDA0'; ctx.fillRect(0, 1240, W, H - 1240); const vg = ctx.createRadialGradient(W / 2, 760, 120, W / 2, 760, 900); vg.addColorStop(0, 'rgba(255,253,246,.75)'); vg.addColorStop(1, 'rgba(255,253,246,0)'); ctx.fillStyle = vg; ctx.fillRect(0, 0, W, 1240); ctx.strokeStyle = I; ctx.lineWidth = 9; ctx.beginPath(); ctx.moveTo(-10, 1240); ctx.lineTo(1090, 1240); ctx.stroke(); ctx.restore(); } }
+    ctx.save(); ctx.translate(W / 2, H / 2); ctx.rotate(Math.sin(t * .8) * .004); ctx.scale(z, z); ctx.translate(-x, -y);
     const nb = Math.max(1 - ss(seg(t, go(0) + .5, go(0) + .95)), ss(seg(t, t0('l09') - .42, t0('l09') - .05)) * (1 - ss(seg(t, t0('l11') - .5, t0('l11') - .1))), ss(seg(t, t0('l13') - .3, t0('l13') + .2)));
     if (nb > .003) {
       ctx.globalAlpha = nb; ctx.save(); ctx.shadowColor = 'rgba(80,60,30,.28)'; ctx.shadowBlur = 40 * z; ctx.shadowOffsetY = 18 * z; ctx.fillStyle = '#FFFDF6'; ctx.fill(pageL); ctx.fill(pageR); ctx.restore(); ctx.strokeStyle = 'rgba(75,143,126,.28)'; ctx.lineWidth = 3; for (let r = 0; r < 4; r++) { const yy = 2580 + r * 78; ctx.beginPath(); ctx.moveTo(575, yy - 14); ctx.quadraticCurveTo(820, yy - 34, 1055, yy + 14); ctx.moveTo(1105, yy + 14); ctx.quadraticCurveTo(1340, yy - 34, 1585, yy - 14); ctx.stroke(); }
       B.draw(ctx, t, z, I);
       // what is on the pages
-      const fade = Math.max(1 - .93 * ss(seg(t, wt('l01', 1), wt('l01', 2) + .45)), ss(seg(t, wt('l01', 5), wt('l01', 6)))) * (1 - ss(seg(t, t0('l02') + .1, t0('l02') + .5))), late = ss(seg(t, t0('l10') - .3, t0('l10') + .1));
-      { const hi = seg(t, wt('l01', 6) - .1, wt('l01', 6) + .4) * (1 - ss(seg(t, t0('l02') + .1, t0('l02') + .5))); if (hi > 0) { ctx.globalAlpha = nb * .75; ctx.fillStyle = MUS; [410, 330, 230].forEach((w, i) => ctx.fillRect(590, 2524 + i * 78, w * clamp(hi * 3 - i), 44)); } } ctx.globalAlpha = nb * Math.max(fade, late); ['Soup on the stove,', 'snow starting,', 'radio low.'].forEach((s, i) => txt(s, 600, 2562 + i * 78, 66));
-      const out = 1 - ss(seg(t, go(0) - .4, go(0))), q1 = ss(seg(t, wt('l02', 10), wt('l02', 10) + .3)) * (1 - ss(seg(t, t0('l03') - .3, t0('l03')))), q2 = ss(seg(t, wt('l03', 10) - .1, wt('l03', 10) + .2)) * out;
-      if (q1 > 0 || q2 > 0) { ctx.globalAlpha = nb * Math.max(q1, q2); ctx.save(); ctx.translate(1350, 2720); ctx.rotate(Math.sin(t * 2.4) * .06); txt('?', 0, 90, 270, TOM, '700 PXpx KB', 'center'); ctx.restore(); }
-      [0, 1, 2, 3, 4].forEach(i => { const k = seg(t, wt('l03', 1) + i * .16, wt('l03', 1) + i * .16 + .28) * out; if (k <= 0) return; const x = 650 + (i % 3) * 160 + (i > 2 ? 80 : 0), y = 2590 + (i > 2 ? 150 : 0); ctx.globalAlpha = nb * out; ctx.save(); ctx.translate(x, y); const z2 = LK.base.back(k); ctx.scale(z2, z2); ctx.fillStyle = [TOM, MUS, LIL, TEA, MUS][i]; ctx.beginPath(); ctx.arc(0, 0, 60, 0, TAU); ctx.fill(); txt(String(i + 1), 0, 32, 90, I, '700 PXpx KB', 'center'); ctx.restore(); });
+      const fade = 0, late = ss(seg(t, t0('l10') - .3, t0('l10') + .1)); ctx.globalAlpha = nb * Math.max(fade, late); ['Soup on the stove,', 'snow starting,', 'radio low.'].forEach((s, i) => txt(s, 600, 2562 + i * 78, 66));
+      const out = 1 - ss(seg(t, go(0) - .1, go(0) + .25)), q2 = ss(seg(t, wt('l03', 3) - .1, wt('l03', 3) + .2)) * out, q3 = ss(seg(t, wt('l02', 4) - .1, wt('l02', 4) + .2)) * (1 - ss(seg(t, t0('l03') - .2, t0('l03') + .1)));
+      if (q3 > 0) { ctx.globalAlpha = nb * q3; ctx.strokeStyle = TEA; ctx.lineWidth = 16; ctx.lineCap = 'round'; ctx.beginPath(); ctx.arc(1350, 2690, 145, -Math.PI / 2, -Math.PI / 2 + TAU * eio(seg(t, wt('l02', 4), wt('l02', 5) + .5))); ctx.stroke(); txt('90', 1350, 2712, 130, I, '700 PXpx KB', 'center'); txt('seconds', 1350, 2768, 58, TEA, '600 PXpx CV', 'center'); }
+      if (q2 > 0) { ctx.globalAlpha = nb * q2; ctx.save(); ctx.translate(1350, 2720); ctx.rotate(Math.sin(t * 2.4) * .06); txt('?', 0, 90, 270, TOM, '700 PXpx KB', 'center'); ctx.restore(); }
+      [0, 1, 2, 3, 4].forEach(i => { const tt = t0('l02') + .1 + i * .14, k = seg(t, tt, tt + .28) * out; if (k <= 0) return; const x = 650 + (i % 3) * 160 + (i > 2 ? 80 : 0), y = 2590 + (i > 2 ? 150 : 0); ctx.globalAlpha = nb * out; ctx.save(); ctx.translate(x, y); const z2 = LK.base.back(k); ctx.scale(z2, z2); ctx.fillStyle = [TOM, MUS, LIL, TEA, MUS][i]; ctx.beginPath(); ctx.arc(0, 0, 60, 0, TAU); ctx.fill(); txt(String(i + 1), 0, 32, 90, I, '700 PXpx KB', 'center'); ctx.restore(); });
       const wr = ss(seg(t, t0('l10') - .2, t0('l10') + .4)) * (1 - ss(seg(t, t0('l11') - .5, t0('l11') - .1)));   // a peek at the starter
       if (wr > 0) { ctx.globalAlpha = nb * wr; ['1  The best minute', '     of today was...', '2  Today smelled', '     like...'].forEach((s, i) => { if (t > t0('l10') + .3 + i * .45) txt(s, 1125, 2562 + i * 78, 58); }); }
       const mk = seg(t, t0('l09') + .2, t0('l09') + .9) * (1 - wide(t)) * (late > 0 ? 1 : 0); ctx.globalAlpha = 1;
     }
     const legs = [...V, Fm], show = legs.map((l, i) => { const nx = legs[i + 1]; return Math.max(wd, t < l.a ? 0 : 1 - ss(seg(t, i < 5 ? (i < 4 ? nx.a + .08 : t1('q08') + .1) : t0('l13') - .1, i < 5 ? (i < 4 ? nx.a + .42 : t1('q08') + .4) : t0('l13') + .4))); });
-    legs.forEach((l, i) => { if (t < l.a) return; const al = show[i]; if (al < .003) return; const k = ss(seg(t, lerp(l.a, l.b, .55), l.b)); C[i].forEach(([h, c, o]) => { ctx.globalAlpha = al * o * k; ctx.fillStyle = c; ctx.fill(h); }); });
+    legs.forEach((l, i) => { if (t < l.a) return; const al = show[i]; if (al < .003) return; const k = ss(seg(t, lerp(l.a, l.b, .55), l.b)); C[i].forEach(([h, c, o]) => { ctx.globalAlpha = al * k; ctx.fillStyle = '#FFFDF6'; ctx.fill(h); ctx.globalAlpha = al * o * k; ctx.fillStyle = c; ctx.fill(h); }); });
     legs.forEach((l, i) => { if (t < l.a || show[i] < .003) return; ctx.globalAlpha = 1; if (show[i] < 1) { octx.setTransform(1, 0, 0, 1, 0, 0); octx.clearRect(0, 0, W, H); octx.setTransform(ctx.getTransform()); l.draw(octx, t, z, I); ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = show[i]; ctx.drawImage(OC, 0, 0); ctx.restore(); } else l.draw(ctx, t, z, I); });
     if (t > G.a) { ctx.globalAlpha = 1; G.draw(ctx, t, z, I); }
     ctx.restore(); ctx.globalAlpha = 1;
@@ -63,5 +66,28 @@ function buildScenes() {
     // the reveal
     const rv = ss(seg(t, t0('l14') + 2.1, t0('l14') + 2.6)) * (1 - hm); if (rv > 0) { ctx.globalAlpha = rv; txt('It was one line all along.', 540, 205, 92, I, '700 PXpx KB', 'center'); ctx.globalAlpha = 1; }
   };
-  scene('film', 0, TLJ.dur, 'look', world); SCN[0].push = 0;
+  const INKL = (d, w = 9, col = I) => { ctx.strokeStyle = col; ctx.lineWidth = w; ctx.lineCap = ctx.lineJoin = 'round'; ctx.stroke(typeof d === 'string' ? new Path2D(d) : d); }, FILL = (d, c, o = 1) => { ctx.save(); ctx.globalAlpha *= o; ctx.fillStyle = c; ctx.fill(typeof d === 'string' ? new Path2D(d) : d); ctx.restore(); };
+  const hook = t => {
+    ctx.drawImage(bg, 0, 0); FILL('M 0 0 L 1080 0 L 1080 1240 L 0 1240 Z', TEA, .34); FILL('M 0 1240 L 1080 1240 L 1080 1920 L 0 1920 Z', MUS, .5); INKL('M -10 1240 L 1090 1240', 9);
+    // night window
+    FILL('M 668 700 L 1012 700 L 1012 1090 L 668 1090 Z', '#2F5F58'); [[720, 760, 5], [800, 835, 4], [745, 950, 5], [905, 1000, 4], [965, 905, 5], [860, 745, 4], [705, 1040, 4]].forEach(([x, y, q], i) => { ctx.globalAlpha = .55 + .45 * Math.sin(t * 2 + i * 2); FILL(disc(x, y + ((t * 26 + i * 40) % 50) - 25, q + 2), '#FFFDF6'); }); ctx.globalAlpha = 1;
+    FILL('M 948 742 C 852 758 852 872 948 888 C 902 860 902 770 948 742 Z', MUS); INKL('M 660 692 L 1020 692 L 1020 1098 L 660 1098 Z M 840 692 L 840 1098 M 630 1098 L 1050 1098', 10);
+    // lamp and its light
+    ctx.save(); const lg = ctx.createRadialGradient(215, 950, 20, 215, 950, 520); lg.addColorStop(0, 'rgba(255,232,160,.85)'); lg.addColorStop(1, 'rgba(255,232,160,0)'); ctx.fillStyle = lg; ctx.fillRect(0, 430, 760, 1050); ctx.restore();
+    FILL('M 150 720 L 285 720 L 345 900 L 90 900 Z', TOM); INKL('M 150 720 L 285 720 L 345 900 L 90 900 Z M 217 900 L 217 1225 M 130 1240 C 130 1205 305 1205 305 1240', 10);
+    // mug and pencil on the table
+    FILL('M 120 1700 L 300 1700 L 284 1850 L 136 1850 Z', TEA); INKL('M 120 1700 L 300 1700 L 284 1850 L 136 1850 Z M 298 1725 C 360 1720 352 1815 289 1808', 9); { const q = Math.sin(t * 1.6) * 8; ctx.save(); ctx.globalAlpha = .5; INKL(`M 180 1682 C ${160 + q} 1666 ${200 - q} 1658 180 1640 M 240 1682 C ${220 + q} 1666 ${260 - q} 1658 240 1640`, 7); ctx.restore(); }
+    ctx.save(); ctx.translate(690, 1775); ctx.rotate(-.13); FILL('M -200 -24 L 170 -24 L 170 24 L -200 24 Z', TOM); FILL('M 170 -24 L 236 0 L 170 24 Z', '#FFFDF6'); FILL('M 214 -8 L 236 0 L 214 8 Z', I); INKL('M -200 -24 L 170 -24 L 236 0 L 170 24 L -200 24 Z M 170 -24 L 170 24 M -160 -24 L -160 24', 8); ctx.restore();
+    // the page
+    ctx.save(); ctx.translate(540, 1330); ctx.rotate(-.018); ctx.translate(-540, -1330); ctx.save(); ctx.shadowColor = 'rgba(70,50,20,.38)'; ctx.shadowBlur = 40; ctx.shadowOffsetY = 18; ctx.fillStyle = '#FFFDF6'; const pg = pathOf(rrect(96, 990, 888, 660, 22)); ctx.fill(pg); ctx.restore(); INKL(pg, 10);
+    for (let i = 0; i < 9; i++) { const x = 170 + i * 93; FILL(disc(x, 1024, 11), I); INKL(`M ${x} 1024 C ${x - 26} 985 ${x - 20} 950 ${x} 955 C ${x + 16} 960 ${x + 10} 1000 ${x} 1024`, 7); }
+    ['The moment: soup, snow, radio low', 'The small win', 'Something you heard', 'A tiny thank you', 'The look ahead'].forEach((s, i) => { const y = 1112 + i * 112, tt = wt('l01', 9) + i * .13, k = seg(t, tt, tt + .4), z2 = 1 + .22 * Math.sin(Math.PI * k); ctx.strokeStyle = 'rgba(75,143,126,.3)'; ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(130, y + 52); ctx.lineTo(950, y + 52); ctx.stroke();
+      ctx.save(); ctx.translate(182, y); ctx.scale(z2, z2); FILL(disc(0, 0, 41), [TOM, MUS, LIL, TEA, MUS][i]); INKL(disc(0, 0, 41), 5); txt(String(i + 1), 0, 21, 60, I, '700 PXpx KB', 'center'); ctx.restore();
+      if (i === 0) txt(s, 250, y + 20, 57); else { ctx.save(); ctx.beginPath(); let x = 252, n = [0, 13, 15, 12, 14][i]; ctx.moveTo(x, y + 4); for (let j = 0; j < n; j++) { const gap = (j * 7 + i * 3) % 5 === 0; if (gap) { x += 26; ctx.moveTo(x, y + 4); } else { ctx.quadraticCurveTo(x + 11, y - 22, x + 22, y + 4); ctx.quadraticCurveTo(x + 33, y + 26, x + 44, y + 4); x += 44; } } ctx.strokeStyle = I; ctx.lineWidth = 8; ctx.lineCap = 'round'; ctx.stroke(); ctx.restore(); } });
+    ctx.restore();
+    // title: readable at once
+    const T2 = ['Never know what', 'to write in a journal?']; T2.forEach((s, i) => { ctx.font = `700 ${i ? 98 : 118}px KB`; ctx.lineJoin = 'round'; ctx.strokeStyle = '#FFFDF6'; ctx.lineWidth = 26; ctx.textAlign = 'center'; ctx.strokeText(s, 540, 312 + i * 128); txt(s, 540, 312 + i * 128, i ? 98 : 118, I, '700 PXpx KB', 'center'); });
+    ctx.save(); const pop = 1 + .07 * Math.sin(Math.PI * seg(t, wt('l01', 8), wt('l01', 8) + .5)); ctx.translate(540, 575); ctx.rotate(-.02); ctx.scale(pop, pop); ctx.save(); ctx.shadowColor = 'rgba(70,50,20,.3)'; ctx.shadowBlur = 18; ctx.shadowOffsetY = 8; ctx.fillStyle = MUS; ctx.fill(pathOf(rrect(-405, -62, 810, 124, 18))); ctx.restore(); INKL(pathOf(rrect(-405, -62, 810, 124, 18)), 7); txt('Copy one of these 5', 0, 28, 80, I, '700 PXpx KB', 'center'); ctx.restore();
+  };
+  const cut = t0('l02') - .25; scene('hook', 0, cut, 'look', hook); SCN[0].push = .05; scene('film', cut, TLJ.dur, 'look', world); SCN[1].push = 0; SCN[1].tr = 'push';
 }
