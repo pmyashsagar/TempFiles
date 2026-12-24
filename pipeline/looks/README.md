@@ -24,3 +24,5 @@ Ideas (grammar only) come from the Lemo-Opuscar styles Paper-cut Lightbox, Risog
 - watercolor: washes multiply, but dense leaves/petals must be drawn normally (multiplied they turn black); keep the canopy below the title.
 - oneline: one accent colour once; test the whole path at the final wide view first; keep the pen inside the frame (the camera averages +-0.2 s); connectors must follow natural lines.
 - Narration, captions, music, cover, end card and QA are exactly as in RUNBOOK_CREATE.
+- oneline, whole film: `example_oneline/` (one-line-a-day-journal, 77 s, rehearsal 2026-12-24; helpers to reuse: legs per spoken line, camera keys, words written on the spoken word, strip text that shrinks to fit). New story = new paths, never these drawings. Learned: paper strength .4 (full strength looks grubby); fade the old title before the camera moves; no page text behind a card; hold the final pull-back about 2 s.
+- Remotion cards: `hook` lines at most about 16 characters or the card runs off both edges; `number` unit at most 6 characters or it touches the ring.
