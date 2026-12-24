@@ -2353,7 +2353,7 @@
   "pick": "VIDEO PICK 10/10: moment 2, tonight 2, bridge 2, hook 2, send 2 (normal length)",
   "length_s": 77.8,
   "voice": "af_heart + am_michael (first lines)",
-  "branch": "v-20261224-universal-letter-writing-week",
+  "branch": "v-20261224-universal-letter-writing-week (not deleted)",
   "cover": true,
   "instagram": {
    "via": "zernio-v2",
@@ -2383,9 +2383,10 @@
    "media_id": "17984496677918299"
   },
   "ig_carousel": {
-   "status": "attempted",
    "via": "zernio-v2",
-   "post_id": "6b2c7f760186b9afb9f97cb1"
+   "post_id": "6b2c7f760186b9afb9f97cb1",
+   "media_id": "18138801022664277",
+   "permalink": "https://www.instagram.com/p/DhUGphIim8n/"
   }
  },
  "digital-gratitude-journal-setup": {
@@ -2399,7 +2400,7 @@
   "pick": "VIDEO PICK 8/10: moment 2, tonight 2, bridge 2, hook 2, send 0 (normal length)",
   "length_s": 70.0,
   "voice": "bf_emma + bm_george (example entries)",
-  "branch": "v-20261224-digital-gratitude-journal-setup",
+  "branch": "v-20261224-digital-gratitude-journal-setup (not deleted)",
   "cover": true,
   "instagram": {
    "via": "zernio-v2",
@@ -2427,6 +2428,12 @@
    "via": "zernio-v2",
    "post_id": "6b2c7c91b4e3f6617433e9bd",
    "media_id": "17950496343370166"
+  },
+  "ig_carousel": {
+   "via": "zernio-v2",
+   "post_id": "6b2c825782fe6463e2d851cc",
+   "media_id": "18197866576404105",
+   "permalink": "https://www.instagram.com/p/DhUIJxUgtv4/"
   }
  },
  "parson-woodforde-diary": {
