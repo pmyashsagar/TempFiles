@@ -92,6 +92,10 @@ Instagram `6b0980a733e982d064533e8b`, YouTube `6b098156cc1f25f7624e53b8`. Tested
   2027-03-07 skip it (posting time stays ~01:00-02:00 UTC, which LEARNINGS already confirms).
 - Errors: branch on `error.code`; retry only when `error.retryable` is true (wait `Retry-After` on 429). v2 ids are `id`, not `_id`.
 
+## 2b-3. RIGHT TEXT TO THE RIGHT PLATFORM (owner, 2026-12-24: "Make sure right metadata goes to the right platform")
+- Per video: `node pipeline/seo/build_posts.mjs <staging folder> <branch>` must say ROUTING OK. Send the bodies of its `posts.json` UNCHANGED: `instagram_reel`, `instagram_story`, `instagram_carousel` and `youtube` to validatePost, then create_post; `facebook` as the params of `post_reel`. Never retype or shorten a text. This replaces the hand-written bodies in 2b-2; its keys, order, waits and fallbacks stay. A fallback service gets the text of the SAME platform.
+- AFTER posting, read back (get_post for Instagram and YouTube, page_video_stats for Facebook) and compare title and text with posts.json. Wrong text on YouTube: fix it with `createYouTubeVideoEdit` or updatePostMetadata. Wrong on Instagram or Facebook: do not repost, tell the owner. Record `"metadata_checked": true|false` per platform in state/posted.json.
+
 ## 2c. METADATA RULES (effective 2026-12-01; use them when writing the post from meta.json, do not pad with extra hashtags)
 - Instagram: caption = meta.instagram_caption. Keyword-first line 1, one ask (save/share), link line, then 3-5 specific hashtags only (never 12-15). Cover as before.
 - YouTube: title starts with the search phrase and ends with #Shorts; description line 1 = one sentence with the keywords, line 2 = the blog link, then at most 3 hashtags (YouTube shows the first 3); 4-6 tags; AI label still mandatory; thumbnail = cover.jpg (channel is phone-verified since 2026-11-30, so thumbnails now apply; if a thumbnail is missing after upload, call Zernio `posts_update_post_metadata` platform=youtube thumbnail_url=<cover url>).
