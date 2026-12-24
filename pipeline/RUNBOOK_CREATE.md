@@ -16,9 +16,12 @@ Ten steps, in this order. Each has a GATE. Do not start a step before the gate o
 ## Start (every run is a new machine)
 1. `sh pipeline/voice/setup.sh design clone > /root/voices.log 2>&1 &` first of all; it takes 4-5 minutes and ends with VOICES READY.
 2. `sh pipeline/preflight.sh`: what is missing has a backup below.
-3. `cd lib && npm install && python3 -m venv .venv && .venv/bin/pip install -r requirements.txt -r requirements-voice.txt -r requirements-music.txt`; `export LIB=<repo>/lib`.
-4. ffmpeg 7: `uv venv /root/ffmpeg7/.venv && uv pip install --python /root/ffmpeg7/.venv/bin/python imageio-ffmpeg`, link its binary (imageio_ffmpeg/binaries/ffmpeg-linux-x86_64-*) to /root/ffbin/ffmpeg; `export PATH=/root/ffbin:$PATH`.
-5. `cd pipeline/motion && npm install`; `cd $LIB && .venv/bin/python core/audio/sampler.py --need <repo>/pipeline/engine/mix_gen.py` (instruments, 1.1 GB, once).
+3. `cd lib && npm install && python3 -m venv .venv && .venv/bin/pip install -r requirements.txt -r requirements-voice.txt -r requirements-music.txt`.
+4. `. pipeline/env.sh` at the start of EVERY command (it sets LIB and PATH; settings are lost between commands).
+5. ffmpeg 7: `uv venv /root/ffmpeg7/.venv && uv pip install --python /root/ffmpeg7/.venv/bin/python imageio-ffmpeg`, link its binary (imageio_ffmpeg/binaries/ffmpeg-linux-x86_64-*) to /root/ffbin/ffmpeg.
+6. `cd pipeline/motion && npm install`; `cd $LIB && .venv/bin/python core/audio/sampler.py --need <repo>/pipeline/engine/mix_gen.py` (instruments, 1.1 GB, once).
+
+Time: about 45 minutes a video, 80-90 for two. A gate stops the next step's RESULT, not useful waiting time: draw scenes while the voice records, write cover and texts while the film renders.
 
 Slow jobs: `setsid nohup ... > x.log 2>&1 < /dev/null &`, then poll the log. After a restart continue from the first missing file, never from zero.
 
@@ -37,13 +40,13 @@ GATE: scores of all new posts written in `meta.qa.pick`; the site extra for the 
 GATE: `node pipeline/check_run.mjs work/<slug> script` says SCRIPT OK, and the stranger test.
 
 ## 3. Choose the style
-- `sh pipeline/styles/get_library.sh`, then `pipeline/styles/STYLE_MENU.md`: rank at least FIVE styles for this article (its "How to choose"). Rank 1 is used. Not a candidate: a style of the last 5 videos, or of today's other video.
+- `sh pipeline/styles/get_library.sh`, then `pipeline/styles/STYLE_MENU.md`: rank at least FIVE styles for this article (its "How to choose"). Rank 1 is used. Not a candidate: a style of the last 5 POSTED videos (tests do not count), or of today's other video. A close cousin (cut-paper night and `lightbox`) gets FRESH 0.
 - One style for the whole film. READY styles: pipeline/looks/README.md, looks/midcentury/README.md.
 
 GATE: `meta.style_rank` = [{"style","score","why"}], five or more; `meta.style` = the highest.
 
 ## 4. Choose the voice
-- Score every narrator in `pipeline/voice/voices.json` 0-5 on feeling, world, topic, fresh (not yesterday's). Highest wins; Aiden wins a tie. Today's two films get two different narrators unless one wins both by 3 points.
+- Score every narrator in `pipeline/voice/voices.json` 0-5 on feeling, world, topic, fresh (5 = not in the last 5 posted videos, 3 = not in the last 2, 0 = the last one). Highest wins; Aiden wins a tie. Today's two films get two different narrators unless one wins both by 3 points.
 - ONE narrator carries the film. Lists, instructions and made-up sample lines ("Soup on the stove") are always the narrator.
 - FIRST PERSON = SECOND VOICE (owner, 2026-12-24: "there used to be 2 narrators sometimes, when it had something to do with 1st person, then the narrator changed and it made sense"). When a real person in the story speaks or writes as "I" (their diary, their letter), a second voice that fits them (age, sex, time, place) reads those words, and the narrator tells the rest. The same person always has the same voice. Few and long passages: at most 6 changes in the film. New character: `"kind": "design"` in voices.json; if they speak more than once, save the first good take as `pipeline/voice/quote-<name>.flac` and make the entry `"kind": "clone"` with `ref` and `ref_text`. Never copy a real recording.
 - Ask once: is there a SOUND inside this story that would make it more engaging? The choir that sang badly was right. Test: does the scene lose its point without it?
@@ -53,9 +56,9 @@ GATE: `meta.voice_rank` = [{"voice","score","why"}]; `meta.voice` = the highest;
 
 ## 5. Record the voice
 - `mood` in lines.json is the acting direction. How-to or list film: ONE mood text on every line, 3-5 long takes (`"take": 1` on the first line of each section). Story film: the mood may turn where the story turns (3-6 times, each for several lines), never line by line.
-- `/root/voices/venv/bin/python pipeline/voice/say.py work/<slug>` (about 4 s of work per second of speech). Too long? Cut words, never speed it up.
-- `pipeline/voice/hear.py work/<slug>` prints what is heard next to the script. The hook, the start line and the last line must be perfect. A slurred word: `"seed": 3` (another number) on the first line of that take, run say.py again.
-- `pipeline/voice/steady.py work/<slug>`: how-to films under 6 semitones of range.
+- `/root/voices/venv/bin/python pipeline/voice/say.py work/<slug>` (about 5-6 s of work per second of speech). Too long? Cut words, never speed it up.
+- `pipeline/voice/hear.py work/<slug>` prints what is heard next to the script. The hook, the start line and the last line must be perfect. A slurred word: `"seed": 3` (another number) on the first line of that take, run say.py again. So give the hook, the start line and the last lines their own short takes. Slurred twice: change that word in SCRIPT.md and lines.json (same meaning), pass the script gate again.
+- `pipeline/voice/steady.py work/<slug>`: how-to films under 6 semitones of range (this number counts, not the pitch range say.py prints).
 
 GATE: report has no failed take; hook, start and last line heard right; steady.
 
@@ -67,12 +70,15 @@ GATE: report has no failed take; hook, start and last line heard right; steady.
 - Captions are the only running text; hide them while the same words are big on screen. Titles short. Nothing overlaps; labels never on drawings; nothing of the last scene stays. Hero y 420-1430, captions y 1480-1670, no text above y 230.
 - All times come from `timeline.json` (the spoken word), never typed in.
 - Copy the parts, not the pictures: `pipeline/looks/example_oneline/` (hook scene, one wall colour per item, hand-over) and `pipeline/looks/midcentury/example_*` (the owner's "Best Best!" story film). New story = new drawings.
+- `bash pipeline/sheet.sh work/<slug> a 0 2.5 6 ...` builds the page from `film.js` (looks, fonts and captions are copied in) and makes a contact sheet at those seconds: `st_a/sheet.png`.
 - Draw 3 stills first (over 1200 ms a frame: simplify or next style), then a contact sheet of every scene BEFORE the full render, and LOOK at it.
 
 GATE: contact sheet looked at, frame 0 looked at small: would a stranger know what they get? Notes in `meta.qa.looked`.
 
 ## 7. Add the Remotion graphics and finish
-- `plan.json`: `end` always, plus 1-2 of `steps` / `number` where the words need a graphic (pipeline/motion/README.md), `"look": "ink"` for drawn styles. No Remotion `hook` card when the first scene has its own title (it should). No second end card in the film.
+- `plan.json`: `end` always, plus 1-2 of `steps` / `number` where the words need a graphic (pipeline/motion/README.md), `"look": "ink"` for drawn styles. No Remotion `hook` card when the first scene has its own title (it should). No second end card in the film. Write `retime.py` (example: looks/example_oneline/retime.py): it makes plan.json from timeline.json.
+- BEFORE the full render: `node pipeline/motion/try_cards.mjs work/<slug>` lays every card on its scene (30 s). Look: does a card cut a face, title or handwriting? A wrong card found later costs 8 minutes.
+- Words on a card or big on screen: `"caption": false` on that line in lines.json, also after recording. One word that is a title ("Lighter.") goes on its own line for this.
 - `bash pipeline/finish_film.sh work/<slug>` does the rest in order: card times, captions, subtitles, render, music and pen sounds, mix, Remotion, full-quality file, sync and loudness checks. It continues where it stopped.
 - Voice clear above everything; music about 10 dB under it; one soft whoosh per scene; no crackle. A story sound may lead for a moment; stop the music for the most important line.
 

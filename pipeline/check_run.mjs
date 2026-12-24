@@ -22,7 +22,7 @@ function script() {
   need(2, nw(L[0].text) <= 16 && (L[0].text.match(/[.!?](\s|$)/g) || []).length <= 1, `hook: one sentence, at most 16 words (now ${nw(L[0].text)})`);
   const si = L.findIndex(l => l.id === q.start_line); need(2, si >= 2, 'meta.qa.start_line: the id where the story starts, after the hook and at least one bridge line'); if (si > 0) need(2, L[si].gap >= .6 && L[1].gap >= .6, 'a breath (gap .6 or more) before the bridge and before the start');
   L.slice(1).forEach(l => need(2, !/^(one|two|three|four|five|six|seven)\.(\s|$)/i.test(l.text), `${l.id}: a bare number, say "Number two."`));
-  const words = L.reduce((a, l) => a + nw(l.text), 0); need(2, words <= 200, `${words} words is over 90 s`); if (words < 100) note.push(`${words} words: a short video (fine only for a thin article)`);
+  const words = L.reduce((a, l) => a + nw(l.text), 0); need(2, words <= 175, `${words} words is over 90 s with the pauses (at most 175)`); if (words < 100) note.push(`${words} words: a short video (fine only for a thin article)`);
   need(2, L.slice(-2).some(l => /my notebook dot com/i.test((l.say || '') + l.text)), 'the ending does not say the address'); const key = w => w.length > 3, hw = new Set(flat(L[0].text).split(' ').filter(key)); need(2, L.slice(-3).some(l => flat(l.text).split(' ').some(w => hw.has(w))), 'the ending does not use a word of the hook');
   const S2 = m.seo || {}; need(2, S2.main && flat(L.map(l => l.text).join(' ')).includes(flat(S2.main)), 'seo.main is never spoken');
 }

@@ -10,7 +10,7 @@
 Ideas (grammar only) come from the Lemo-Opuscar styles Paper-cut Lightbox, Risograph Print, Watercolor Brush and One-line Drawing.
 
 ## How to use one
-1. `cat engine/partA.js engine/partI.js engine/partS.js engine/partL.js <your scenes>.js engine/partE.js > <slug>/index.html`, copy `pipeline/looks/` to `<slug>/looks/`. `looks/example_scenes.js` is a tested example (all four looks, captions, transitions).
+1. Write your scenes in `work/<slug>/film.js`; `pipeline/sheet.sh` and `finish_film.sh` build the page and copy the looks in. `looks/example_scenes.js` is a tested example (all four looks, captions, transitions).
 2. In `buildScenes()`: build heavy things once (paper, sheets, sprites, one `press()`), then `scene(id, a, b, 'look', t => ...)` with the engine's `ctx`. `scene()` returns nothing: set `SCN[i].push = 0` and `SCN[i].tr` afterwards.
 3. The API of each module is in its first comment lines. Read its `demo()` to see how the pieces combine, then write NEW drawings for the article. Never ship a demo scene (the town window, the letter carrier, the year tree, the two houses).
 4. Everything is a pure function of `t` (no Math.random, no state between frames): frames render in parallel.
@@ -25,5 +25,5 @@ Ideas (grammar only) come from the Lemo-Opuscar styles Paper-cut Lightbox, Risog
 - oneline: one accent colour once; test the whole path at the final wide view first; keep the pen inside the frame (the camera averages +-0.2 s); connectors must follow natural lines.
 - Narration, captions, music, cover, end card and QA are exactly as in RUNBOOK_CREATE (the steps there win over this page).
 - oneline, whole film: `example_oneline/` (one-line-a-day-journal, 77 s, rehearsal 2026-12-24; helpers to reuse: legs per spoken line, camera keys, words written on the spoken word, strip text that shrinks to fit). New story = new paths, never these drawings. Learned: paper strength .4 (full strength looks grubby); fade the old title before the camera moves; no page text behind a card; hold the final pull-back about 2 s.
-- Remotion cards: `number` unit at most 6 characters or it touches the ring.
+- Remotion cards: `number` unit at most 7 characters ("minutes") or it touches the ring.
 - Every scene is a finished place (owner, 2026-12-24: "feels unconstructed/unfinished"): a coloured wall, a table line, light; never a drawing alone on empty paper. `example_oneline/film.js` shows it: `hook()` = the full opening scene with title, label and page; `tints` = one wall colour per item; plain paper only for the final pull-back. The Remotion `hook` card is not used on films whose opening scene has its own title.

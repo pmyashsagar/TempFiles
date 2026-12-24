@@ -3,7 +3,9 @@
 import fs from 'fs';
 const TL = JSON.parse(fs.readFileSync('timeline.json')), ROW = 30, cues = [];
 const rows = ws => { const s = ws.join(' '); if (s.length <= ROW) return s; let best = 1, d = 1e9; for (let i = 1; i < ws.length; i++) { const a = ws.slice(0, i).join(' ').length, b = s.length - a - 1; if (Math.max(a, b) < d) { d = Math.max(a, b); best = i; } } return ws.slice(0, best).join(' ') + '\n' + ws.slice(best).join(' '); };
+const NOW = fs.existsSync('lines.json') ? Object.fromEntries((x => x.lines || x)(JSON.parse(fs.readFileSync('lines.json'))).map(l => [l.id, l])) : {};   // caption / phrases may change after recording
 for (const L of TL.lines) {
+  const N = NOW[L.id]; if (N) { delete L.caption; delete L.phrases; if ('caption' in N) L.caption = N.caption; if (N.phrases) L.phrases = N.phrases; }
   if (L.caption === false) continue;
   if (!L.w) throw new Error(L.id + ': no word times; run say.py first (cues_gen.mjs is only for the Kokoro fallback)');
   let groups = [];

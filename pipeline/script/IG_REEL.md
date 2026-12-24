@@ -8,7 +8,7 @@ The article's text, the one angle you chose, `seo.main` (the search phrase), the
 ## Settings that replace the skill's own
 | Skill says | We do |
 |---|---|
-| 15-45 s | Usually 50-85 s, never over 90 s. As long as it gives value; a thin article may be shorter, never padded. About 2.2 words a second: 110-185 words |
+| 15-45 s | Usually 50-85 s, never over 90 s. As long as it gives value; a thin article may be shorter, never padded. About 2 words a second with the pauses: 110-170 words, 175 at most (177 words became 88.5 s) |
 | hook in 2 s | one sentence, done in 5-7 s, 16 words at most |
 | voice.md, swipe.md | our voice, below; evidence in `pipeline/seo/WHAT_WORKS.md` |
 | nothing below y 1440 | captions sit at y 1480-1670, all other text in y 230-1430 |
