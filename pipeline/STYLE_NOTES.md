@@ -4,3 +4,5 @@ Fixed: duplicate text boxes (captions only); fire crackle removed; pen noise fai
 Worked example: pipeline/engine/partD.js (scenes 'hook' .. 'lives' and 'habits', 'page', 'cta'); script in pipeline/example/lines.json.
 
 2026-12-05 retention review: viewers leave after 5-8 s whatever the length. Added RUNBOOK_CREATE section 3 (loop ending, rotating Kokoro voices with per-line speed, hook_type) and 3b (transition cycle burn/push/ink/zoom, slow push-in, alternating style).
+
+2026-12-24: the owner got bored of sketchnote + cut-paper. Six looks now rotate (RUNBOOK_CREATE section 2, pipeline/looks/README.md).

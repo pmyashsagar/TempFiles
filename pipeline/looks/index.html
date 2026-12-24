@@ -1,0 +1,8 @@
+<!doctype html><meta charset="utf-8"><title>Looks sampler</title><style>html,body{margin:0;background:#000}canvas{display:block}</style><canvas id="c" width="1080" height="1920"></canvas>
+<script type="module">
+// Sampler: 4 looks x 7 s. ?look=oneline|watercolor|lightbox|riso renders one alone. A film: import a look's API and write your own scenes.
+import {fonts} from './base.js'; import * as a from './oneline.js'; import * as b from './watercolor.js'; import * as c from './lightbox.js'; import * as d from './riso.js';
+const all={oneline:a,watercolor:b,lightbox:c,riso:d}, only=new URLSearchParams(location.search).get('look'), g=document.getElementById('c').getContext('2d'), D=7;
+await fonts('.'); const list=(only?[all[only]]:Object.values(all)).map(m=>m.demo());
+window.DURATION=list.length*D; window.render=t=>{const i=Math.min(list.length-1,Math.floor(t/D)); g.setTransform(1,0,0,1,0,0); g.globalAlpha=1; g.globalCompositeOperation='source-over'; g.save(); list[i](g,Math.min(D,t-i*D)); g.restore();}; window.render(0); window.READY=true;
+</script>

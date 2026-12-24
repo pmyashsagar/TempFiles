@@ -51,6 +51,7 @@ async function boot() {
   GLY = await (await fetch('glyphs.json')).json(); TLJ = await (await fetch('timeline.json')).json(); window.DUR = TLJ.dur; CUEL = await (await fetch('cues.json')).json();
   for (const c of CUEL) (PQ[c.id] = PQ[c.id] || [])[c.k] = c;
   await Promise.all([['KB', '40px KB'], ['PH', '40px PH'], ['CV', '600 40px CV']].map(([, f]) => document.fonts.load(f, 'Ag')));
+  if (window.LOOKS_READY) await window.LOOKS_READY;   // partL.js (extra looks), when assembled in
   makeGrain(); buildScenes();
   const ev = EL.filter(e => e.kind !== 'fill').map(e => ({ t: +e.t0.toFixed(4), type: e.kind, d: +e.d.toFixed(4), pan: 0 }));
   SCN.forEach((s, k) => { ev.push({ t: s.a, type: 'scene', id: s.id, b: s.b, kind: s.kind }); if (k > 0) ev.push({ t: s.a, type: 'burn', tr: (s.tr || TR_CYCLE[k % TR_CYCLE.length]) }); });   // 'burn' = audio cue name (soft whoosh) for every transition

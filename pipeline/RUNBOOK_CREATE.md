@@ -29,7 +29,7 @@ When both videos are staged, continue in the SAME session with RUNBOOK_PUBLISH.m
 Zernio exposes per-post analytics. Use them so every run improves on the last.
 1. Pull: `mcp__Zernio__analytics_get_analytics` (platform=instagram, then youtube; from_date = 60 days ago; limit 40, view summary; page through). Only use posts that are at least 36 hours old (data lags). Ignore Stories and posts without `videoDurationSeconds`.
 2. Per post record in `state/insights.json` (key = platformPostId): platform, publishedAt, slug (match by the blog URL inside the caption/description or via state/posted.json), style (from state), duration s, views, reach, likes, comments, shares, saves, `igReelsAvgWatchTime` (ms, Instagram), `reelsSkipRate` (Instagram, %), `completionRate`, follows, profileViews, websiteClicks. Derived: watch_ratio = igReelsAvgWatchTime/1000/duration; engagement = (likes+comments+shares+saves)/max(reach,1).
-3. Compare WITHIN a platform only, by one variable at a time: style (cut-paper / sketchnote / other), topic type (moment / utility / story / comparison; `meta.topic_type`, from VIDEO PICK line 1), duration bucket (<90 s, 90-105 s, >105 s), hook type (question / surprising fact / statement), caption length, number of hashtags, publish hour. A pattern counts only if each side has n >= 5 posts AND the gap is large (>= 30% relative on reach, watch_ratio or engagement). Below that, record it as "watching", NOT as a rule.
+3. Compare WITHIN a platform only, by one variable at a time: style (lightbox / riso / watercolor / oneline / sketchnote / cut-paper / cinematic), topic type (moment / utility / story / comparison; `meta.topic_type`, from VIDEO PICK line 1), duration bucket (<90 s, 90-105 s, >105 s), hook type (question / surprising fact / statement), caption length, number of hashtags, publish hour. A pattern counts only if each side has n >= 5 posts AND the gap is large (>= 30% relative on reach, watch_ratio or engagement). Below that, record it as "watching", NOT as a rule.
 4. Write the result to `pipeline/LEARNINGS.md` (keep it under 40 lines): "Confirmed (n, evidence)", "Watching", "Changes applied" with dates. Commit it with the state update.
 5. APPLY learnings only as soft preferences: which blog to pick when two have the same VIDEO PICK score, hook wording, length inside 90-120 s, scene pacing, caption format, hashtag count, CTA wording. NEVER let a learning override the HARD RULES (section 4), the facts-only rule, or the brand cues. Change at most TWO things per run, and log each change in LEARNINGS.md so its effect can be read next time.
 6. Length (owner rule 2026-12-09, replaces the SHORT/STANDARD experiment): length follows the content, never over 90 s, and every video must give the viewer something they can use. Still record the length bucket in meta.json (`"experiment": "duration=<35-50|50-70|70-90>"`) so insights can keep comparing lengths, but never pad or cut a video to hit a bucket.
@@ -42,7 +42,7 @@ Zernio exposes per-post analytics. Use them so every run improves on the last.
 3. Instruments (about 1.1 GB, once per run): `cd $LIB && .venv/bin/python core/audio/sampler.py --need <your mix.py>`.
 4. Fonts (GitHub raw is blocked; use the Google Fonts CSS API with &text=, woff2): Kalam 700 -> fonts/kalam700.woff2, Patrick Hand -> fonts/patrickhand.woff2, Caveat 600 -> fonts/caveat600.woff2. Request the CSS with `curl -s -G` and a generic browser User-Agent, `--data-urlencode "family=Kalam:wght@700"` and `--data-urlencode "text=<ASCII 32-126 plus ≈·×→’>"`, take the first https URL from the CSS and download it.
 5. Hugging Face is blocked: there is NO speech-to-text check. Caption times are estimated (cues.mjs).
-6. Engine files for this pipeline: `pipeline/engine/` in this repo (partA sketchnote engine, partI icon library, partD cut-paper scene blocks + the Pepys scenes as a worked example, partE renderer/transitions, mix.py, timeline.mjs, cues.mjs, glyphs.json). Copy to a project folder `<slug>/` and assemble: `cat partA.js partI.js partD.js partE.js > index.html` (replace partD's scenes with your own).
+6. Engine files for this pipeline: `pipeline/engine/` in this repo (partA sketchnote engine, partI icon library, partD cut-paper scene blocks + the Pepys scenes as a worked example, partE renderer/transitions, mix.py, timeline.mjs, cues.mjs, glyphs.json). Copy to a project folder `<slug>/` and assemble: `cat partA.js partI.js partD.js partE.js > index.html` (replace partD's scenes with your own). For the looks in `pipeline/looks/` assemble as in `pipeline/looks/README.md` (partL before partE).
 
 ## 2. Choose the STYLE from the content (this is part of the job)
 FIRST, the ROUTE (owner decision 2026-12-09). Two kinds of articles, two routes:
@@ -50,14 +50,26 @@ FIRST, the ROUTE (owner decision 2026-12-09). Two kinds of articles, two routes:
   follow `pipeline/cinematic/HISTORY_ROUTE.md` end to end (real Wikimedia photos, animated maps and cut-paper people when no right
   photo exists, script written with the ig-reel method, notebook subtitles, CC0 string score, It's My Notebook end card). It then
   rejoins this runbook at section 5 (finish at full quality, QA, cover, carousel, meta, stage). Length and value as in section 3 (length
-  follows the content, never over 90 s, always a takeaway the viewer can use). If the cinematic render fails twice, fall back to CUT-PAPER NIGHT below.
+  follows the content, never over 90 s, always a takeaway the viewer can use). If the cinematic render fails twice, fall back to `cut-paper` below.
 - JOURNALING (how-to, prompts, lists, comparisons, the practice itself) -> the existing lemo-opuscar route below (sections 2-3b).
 If both picked articles are history, both use the cinematic route (vary the look: `wall` / `slate` / `paper`, and the score mood).
-Read the article, then choose. Do not default to one style.
-- Story / history / biography (a person, an event, a diary): CUT-PAPER NIGHT (partD blocks: skyGrad, stars, moon, skyline, houses, flameDraw, embers, persSil, candleDraw, pepysBust, windows). Dramatic light, warm glow, each scene its own full frame, burn transition between scenes. Then finish with a short NOTEBOOK (sketchnote) section for "what you can do" + brand call to action.
-- How-to / prompts / lists / steps / checklists (journaling prompts, gratitude letter structure, end-of-year review): SKETCHNOTE on the brand's dotted cream paper (partA engine + partI icons: ribbon, rows with icons, checklists, sticker, big numbers). Warm mustard accent.
-- Comparison (X vs Y, myths vs research, privacy guide): two-column SKETCHNOTE or an engraving/diagram look; use icons and ticks/crosses, one idea per scene.
-- Other lemo-opuscar styles are available in $LIB/styles/*/STYLE.md; you may choose one if it fits the content better (read its STYLE.md first; write your own treatment before reading its demo).
+LOOK ROTATION (owner request 2026-12-24: "I want to see more lemo opus car animations, little bit got bored from the current animations"; 32 of the last 34 videos were sketchnote and/or cut-paper night). Six looks for this route. Read the article, list the looks that fit its mood, then apply the rotation:
+| `style` in meta | Fits |
+|---|---|
+| `lightbox` (pipeline/looks) | night, winter, home, letters, evening pages |
+| `riso` (pipeline/looks) | daily life, work, travel, energy, humour, lists with momentum |
+| `watercolor` (pipeline/looks) | seasons, nature, gratitude, looking back, calm rituals |
+| `oneline` (pipeline/looks) | people, letters, memory, then and now |
+| `sketchnote` (partA + partI) | step-by-step how-to, checklists, comparisons (two columns), layouts the viewer copies |
+| `cut-paper` (partD) | dramatic stories: fire, storm, danger, a night scene with candles |
+- RULE 1: a look is not used again until 3 other videos have been posted since (read `style` of the last videos in `state/posted.json`; an old "cut-paper ... + sketchnote" entry counts as both). The two videos of one day never share a look.
+- RULE 2: at least one of the two videos each day uses a `pipeline/looks` look (cinematic history films do not count against this).
+- RULE 3: one film = one look from hook to takeaway. Do not switch to a sketchnote page for the steps: show the steps in the film's own look (paper strips in lightbox, big printed numbers in riso, hand notes beside a painted object in watercolor, the line writing the number in oneline). Only the end card is the shared brand card.
+- If two looks fit equally, take the one used longest ago. If the rotation leaves only a look that fits badly, change the scenes to suit the look, not the rule.
+- HOW: read `pipeline/looks/README.md` and the module first; `pipeline/looks/example_scenes.js` is a tested example. New drawings for every article; never ship a demo scene.
+- FALLBACK (the daily rhythm comes first): if a film in a new look fails QA twice, rebuild it as `sketchnote` or `cut-paper` (rotation ignored), post it, and write what went wrong in LEARNINGS.md.
+- Record the exact name above in `meta.style` and in `state/posted.json`; insights compare looks with it (no conclusion before n >= 5 per look). Metrics may change which look is preferred when two fit; they never switch the rotation off without the owner's word.
+- Other Lemo-Opuscar styles are not in this repository (their guides may not be redistributed). Do not look for `$LIB/styles`.
 Brand cues (always): cream paper #FAF4E6, warm ink #302A24, mustard #F1BF4E, tomato #E57255, teal #4B8F7E, lilac; handwriting fonts Kalam / Patrick Hand / Caveat; dotted grid; end card with "It's My Notebook" and itsmynotebook.com. Colours beyond these are welcome when the story needs them (fire, night, etc.).
 
 ## 3. Script and scenes (rewritten 2026-11-30 for retention; Instagram data showed ~62% skip and ~5 s average watch on 98 s videos)
@@ -76,7 +88,7 @@ Brand cues (always): cream paper #FAF4E6, warm ink #302A24, mustard #F1BF4E, tom
 
 ## 3b. ANIMATION VARIETY (so no two videos or scenes feel the same)
 - Engine transitions (partE): `burn` (fire/night stories), `push` (old page slides up), `ink` (a circle opens in a mustard ring), `zoom` (old page flies past). By default they cycle per scene (TR_CYCLE); set `scene.tr` explicitly where the story needs it (burn only for fire/night/danger; ink for a reveal/answer; zoom for a time jump; push for the next step in a how-to). Do NOT use the same transition twice in a row. Every scene also gets a slow camera push-in (`scene.push`, default 0.04; 0 for scenes with a big drawn-out figure). If rendering fails with the new transitions set `window.VARIETY=false` and `window.PUSH_IN=false` at the top of the page script (burn only) and say so in the notification.
-- Alternate the STYLE (section 2) from the previous run's: read `state/posted.json`; do not use the same style for video 1 as the last video of the previous run. Vary scene composition too (hero picture, split, big number, checklist, quote slip, timeline strip) instead of one layout repeated.
+- STYLE: follow LOOK ROTATION in section 2. Vary scene composition too (hero picture, split, big number, checklist, quote slip, timeline strip) instead of one layout repeated.
 - At least one scene per video must have motion that is not just drawing-on (an object moving across the frame, a counter, a page turning, a pen underlining a key word). Let the word being spoken pop in the caption (mustard highlight, estimated from cues).
 
 ## 4. HARD RULES from the owner (feedback already given; violating these fails QA)
