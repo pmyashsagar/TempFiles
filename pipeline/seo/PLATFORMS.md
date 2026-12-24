@@ -26,9 +26,5 @@ What decides reach is how people react (watch, send, save, choose to view). Meta
 - `facebook_first_comment`: what they get + the tracked article link. Links in the caption are said to lower reach; in the comment the link costs nothing.
 - AI label on.
 
-## What our four 1,000+ reels share (letter to future self, letter to baby, missed a day, start an entry)
-Four videos are a pattern, not proof: other letter videos did not take off. Still, repeat what they have in common:
-1. A moment the viewer is in now or soon, not a topic ("you missed a week", "baby's first Christmas").
-2. Something ready to use tonight: a template, a first line, exact steps. That is what gets saved.
-3. An obvious person to send it to. Name that person in the ask. If you cannot name one, rethink the hook.
-4. The caption gives the usable part, then a reason to visit the site.
+## What makes videos travel
+See pipeline/seo/WHAT_WORKS.md: evidence from other creators and studies, not from our own few posts.
