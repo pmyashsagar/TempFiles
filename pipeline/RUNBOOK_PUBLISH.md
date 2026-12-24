@@ -1,5 +1,5 @@
 # Daily run, step 10: publish (rewritten clean 2026-12-24)
-Publish today's staged videos (at most 2), one after the other, at least 10 minutes apart. Only a video whose `meta.qa.passed` is true, set by `check_run.mjs`. Never a slug already `posted` in state.
+Publish today's staged videos (at most 2), one after the other, at least 10 minutes apart. Only a video whose `meta.qa.passed` is true, set by `check_run.mjs` (ALL GATES OK, or BEST OF THE DAY when nothing else passed). Never a slug already `posted` in state.
 
 ## The bodies
 `node pipeline/seo/build_posts.mjs <folder> <branch>` must say ROUTING OK. It writes `posts.json`: `instagram_reel`, `instagram_story`, `youtube`, `facebook`. Send them UNCHANGED; never retype a text. A backup service gets the text of the SAME platform.

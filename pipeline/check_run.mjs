@@ -30,7 +30,7 @@ function cast() {
   need(3, Array.isArray(m.style_rank) && m.style_rank.length >= 5 && m.style_rank.every(x => x.why), 'meta.style_rank: 5 styles or more, each {style, score, why}'); need(3, top(m.style_rank, 'style', m.style) || m.style_backup, 'meta.style is not rank 1 (or say why in meta.style_backup)');
   need(4, Array.isArray(m.voice_rank) && m.voice_rank.length >= 4 && m.voice_rank.every(x => x.why), 'meta.voice_rank: every narrator {voice, score, why}'); need(4, top(m.voice_rank, 'voice', m.voice) || m.voice_backup, 'meta.voice is not rank 1 (or say why in meta.voice_backup)');
   const C = J('cast.json') || {}, vs = [...new Set(L.map(l => l.v))], sw = L.filter((l, i) => i && l.v !== L[i - 1].v).length; need(4, C.n === m.voice || m.voice_backup, 'cast.json "n" is not meta.voice');
-  for (const v of vs) if (v !== 'n') need(4, ((m.extra_voices || {})[v] || '').length > 15, `extra voice "${v}": the story reason belongs in meta.extra_voices, or use the narrator`); need(4, sw <= 6, `the voice changes ${sw} times: too many for one video`);
+  for (const v of vs) if (v !== 'n') need(4, ((m.extra_voices || {})[v] || '').length > 15, `extra voice "${v}": who speaks as "I" (or which story sound) belongs in meta.extra_voices, or use the narrator`); need(4, sw <= 6, `the voice changes ${sw} times: too many for one video`);
   const N = L.filter(l => l.v === 'n'), md = new Set(N.map(l => l.mood)), turns = N.filter((l, i) => i && l.mood !== N[i - 1].mood).length; need(5, N.every(l => l.mood), 'every line needs a mood');
   if (story) need(5, turns <= 6, `the mood turns ${turns} times (story: 6 at most)`); else need(5, md.size === 1, `${md.size} moods: a how-to film has ONE`);
 }
@@ -49,5 +49,7 @@ function video() {
   const c = run('node', [path.join(P, 'seo/check_meta.mjs'), D]); need(8, /SEARCH CHECK OK/.test(c), 'texts: ' + c.trim().replace(/\n/g, ' '));
 }
 script(); if (STEP !== 'script') cast(); if (STEP === 'video') video();
-if (STEP === 'video' && m.qa) { m.qa.passed = !bad.length; m.qa.gates = bad.length ? bad : 'ALL GATES OK'; fs.writeFileSync(f('meta.json'), JSON.stringify(m, null, 1)); }
-note.forEach(n => console.log('note: ' + n)); console.log(bad.length ? `NOT YET (${bad.length})\n- ` + bad.join('\n- ') : { script: 'SCRIPT OK', cast: 'CAST OK', video: 'ALL GATES OK' }[STEP]); process.exit(bad.length ? 1 : 0);
+const hard = bad.filter(b => /^step [78]:|OPENS ON THE COVER|does not match lines|recorded text|site_reason|source_url|not in SCRIPT|"## Facts"/.test(b)), best = STEP === 'video' && process.argv.includes('--best') && bad.length && !hard.length;   // --best: only when nothing else passed that day
+if (STEP === 'video' && m.qa) { m.qa.passed = !bad.length || !!best; m.qa.gates = best ? 'BEST OF THE DAY, missed: ' + bad.join(' | ') : bad.length ? bad : 'ALL GATES OK'; fs.writeFileSync(f('meta.json'), JSON.stringify(m, null, 1)); }
+note.forEach(n => console.log('note: ' + n)); if (best) { console.log('BEST OF THE DAY, missed:\n- ' + bad.join('\n- ')); process.exit(0); }
+console.log(bad.length ? `NOT YET (${bad.length})\n- ` + bad.join('\n- ') : { script: 'SCRIPT OK', cast: 'CAST OK', video: 'ALL GATES OK' }[STEP]); process.exit(bad.length ? 1 : 0);

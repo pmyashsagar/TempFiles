@@ -1,6 +1,6 @@
 # Motion graphics with Remotion (brand cards over any style)
 
-Remotion 4.0.551, free licence (individuals and companies of up to 3 people; ask the owner before use if that changes). No account, no download of a browser: it uses the preinstalled Chromium.
+Remotion 4.0.551, free licence (individuals and companies of up to 3 people; the owner works alone, confirmed 2026-12-24). No account, no download of a browser: it uses the preinstalled Chromium.
 Setup once per run: `cd pipeline/motion && npm install` (about 15 s; not committed).
 Use: `node pipeline/motion/motion.mjs plan.json <in.mp4> <out.mp4>` (about 60 s for three cards). Example: `example_plan.json`.
 

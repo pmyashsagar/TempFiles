@@ -9,7 +9,8 @@ Ten steps, in this order. Each has a GATE. Do not start a step before the gate o
 - Facts only from the article. About the product, only what the site says (private, encrypted in the browser with your own passphrase, no AI).
 - No carousels. No copied real voice. No other creator's work.
 - Two videos on every day with new posts, one at the very least. Finish video 1 up to its last gate before drawing video 2.
-- A gate that fails: fix it, once more, then take the backup in the table at the end. Never post a video that failed a gate.
+- A gate that fails: fix it, once more, then take the backup in the table at the end.
+- NO MISSED DAY (owner, 2026-12-24: "i want great videos yes but I also want the posting consistency"): every day with new posts gets at least one video. If none passes all gates after the backups, take the best one, repair what a viewer would notice, and run `check_run.mjs work/<slug> video --best`: it lets matters of taste go, never a broken film, wrong texts, a voice that does not match, or a film that opens on the cover. Say in the report which gates it missed. A made-up fact is never let through.
 - One folder per film, OUTSIDE the repository's tracked files: `work/<slug>/` (ignored by git).
 
 ## Start (every run is a new machine)
@@ -43,8 +44,10 @@ GATE: `meta.style_rank` = [{"style","score","why"}], five or more; `meta.style` 
 
 ## 4. Choose the voice
 - Score every narrator in `pipeline/voice/voices.json` 0-5 on feeling, world, topic, fresh (not yesterday's). Highest wins; Aiden wins a tie. Today's two films get two different narrators unless one wins both by 3 points.
-- ONE narrator for the whole film. Lists, examples and sample diary lines are the narrator too.
-- Ask once: is there one voice or sound INSIDE this story that would make it more engaging? The parson speaking his own words and the choir that sang badly were right. Test: does the scene lose its point without it? Then add it, with the reason in `meta.extra_voices`. Otherwise the narrator alone.
+- ONE narrator carries the film. Lists, instructions and made-up sample lines ("Soup on the stove") are always the narrator.
+- FIRST PERSON = SECOND VOICE (owner, 2026-12-24: "there used to be 2 narrators sometimes, when it had something to do with 1st person, then the narrator changed and it made sense"). When a real person in the story speaks or writes as "I" (their diary, their letter), a second voice that fits them (age, sex, time, place) reads those words, and the narrator tells the rest. The same person always has the same voice. Few and long passages: at most 6 changes in the film. New character: `"kind": "design"` in voices.json; if they speak more than once, save the first good take as `pipeline/voice/quote-<name>.flac` and make the entry `"kind": "clone"` with `ref` and `ref_text`. Never copy a real recording.
+- Ask once: is there a SOUND inside this story that would make it more engaging? The choir that sang badly was right. Test: does the scene lose its point without it?
+- Each extra voice has its reason in `meta.extra_voices` {"q": "who speaks as I, and where"}.
 
 GATE: `meta.voice_rank` = [{"voice","score","why"}]; `meta.voice` = the highest; `cast.json` {"n": it}; moods written (step 5); `node pipeline/check_run.mjs work/<slug> cast` says CAST OK.
 
@@ -95,5 +98,5 @@ GATE: the raw links of all three files answer 200, the video with its full size.
 | Voice | say.py | looks/midcentury/tts.py | Kokoro `af_heart` |
 | Remotion card | motion.mjs | drawn in the film | end card only |
 | Cover | make_cover.mjs | another frame, shorter hook | none, say so |
-| Video fails a gate twice | next-best of today's posts | one video today | write why, notify |
+| Video fails a gate twice | next-best of today's posts | a simple READY style, shorter | best of the day with `--best` |
 Kokoro and tts.py give no word times: then set `meta.no_subtitles` to the reason and say so in the report.
