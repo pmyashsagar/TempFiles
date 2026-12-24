@@ -47,8 +47,8 @@ Too slow here: impasto (3300), memphis-diorama (2300), paper-lantern original (1
 
 ## How to choose (every video, before writing the script)
 1. Write the article's mood in one line and its main picture (a person, object or place).
-2. RANK at least FIVE styles from A (or B when the topic asks for it) that pass the rotation in RUNBOOK_CREATE section 2. Score each 0-2: MOOD fit, PICTURE (can this style draw the main picture beautifully?), FRESH (2 = never used, 1 = not in the last 14 days, 0 = recent), SAFE (2 = READY, 1 = measured, 0 = not measured). Rank 1 (the highest) is used, always; a tie goes to the better PICTURE, then the one used longest ago.
-3. Put the ranking, scores and one-line reason in `meta.style_pick`, the winner in `meta.style` (the READY name or the folder name).
+2. RANK at least FIVE styles from A (or B when the topic asks for it) not used in the last 5 videos or by today's other video. Score each 0-2: MOOD fit, PICTURE (can this style draw the main picture beautifully?), FRESH (2 = never used, 1 = not in the last 14 days, 0 = recent), SAFE (2 = READY, 1 = measured, 0 = not measured). Rank 1 (the highest) is used, always; a tie goes to the better PICTURE, then the one used longest ago.
+3. Put the ranking, scores and one-line reason in `meta.style_rank` (a list of {style, score, why}), the winner in `meta.style` (the READY name or the folder name).
 
 ## How to adapt a style to It's My Notebook (the style gives the technique, the brand gives the skin)
 1. Read `$STYLES/<folder>/STYLE.md` (materials, motion, camera, pitfalls). Write your own treatment. Only then open its `demo/` for the drawing code you need.

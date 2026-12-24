@@ -1,174 +1,98 @@
-# Daily creator runbook (part 1 of the single daily routine, unattended)
+# Daily run, steps 1-9: make the videos (rewritten clean 2026-12-24)
+Ten steps, in this order. Each has a GATE. Do not start a step before the gate of the step before it is passed. Step 10 is RUNBOOK_PUBLISH.md, in the same session. This page and the pages it names are the only rules. LEARNINGS.md and STYLE_NOTES.md are logs: never take rules from them. Never ask questions; nobody is there.
 
-> DEFAULT = FULL RUN, END TO END: build and stage the videos, then CONTINUE IN THE SAME SESSION with RUNBOOK_PUBLISH.md and post them. Staging is only an intermediate step, never the end of a normal run. Stop after staging ONLY if the routine prompt literally says `MODE=create-only`; that flag exists solely for one-off debugging and must never appear in the daily routine prompt.
+**What it is for (owner):** "I want to create great great quality videos which adds value to the viewers so that they engage with it and at the same time it brings users to the platform itsmynotebook.com." In doubt: quality first, then value, then visits.
 
+**Always**
+- Free tools only. Firecrawl is off. Films are made only with Lemo Opuscar and Remotion.
+- Facts only from the article. About the product, only what the site says (private, encrypted in the browser with your own passphrase, no AI).
+- No carousels. No copied real voice. No other creator's work.
+- Two videos on every day with new posts, one at the very least. Finish video 1 up to its last gate before drawing video 2.
+- A gate that fails: fix it, once more, then take the backup in the table at the end. Never post a video that failed a gate.
+- One folder per film, OUTSIDE the repository's tracked files: `work/<slug>/` (ignored by git).
 
-NORTH STAR (owner, 2026-12-10, in their words: "I want to create great great quality videos which adds value to the viewers so that they engage with it and at the same time it brings users to the platform itsmynotebook.com. I want to enable you to create the best possible video you can with the limited resources we have."). Every choice in this runbook serves three things, in this order: (1) QUALITY: a video you would be proud to show (full-quality finish, clean frames, a hook that is not the story, checked every 3 s); (2) VALUE: the viewer can do one thing differently tonight; (3) VISITS: give the viewer a reason to go to itsmynotebook.com (the full article, the remaining steps, a private place to write it). When a rule here would make a video worse for these three, follow the north star and note why in meta.qa.notes. Free tools only.
+## Start (every run is a new machine)
+1. `sh pipeline/voice/setup.sh design clone > /root/voices.log 2>&1 &` first of all; it takes 4-5 minutes and ends with VOICES READY.
+2. `sh pipeline/preflight.sh`: what is missing has a backup below.
+3. `cd lib && npm install && python3 -m venv .venv && .venv/bin/pip install -r requirements.txt -r requirements-voice.txt -r requirements-music.txt`; `export LIB=<repo>/lib`.
+4. ffmpeg 7: `uv venv /root/ffmpeg7/.venv && uv pip install --python /root/ffmpeg7/.venv/bin/python imageio-ffmpeg`, link its binary (imageio_ffmpeg/binaries/ffmpeg-linux-x86_64-*) to /root/ffbin/ffmpeg; `export PATH=/root/ffbin:$PATH`.
+5. `cd pipeline/motion && npm install`; `cd $LIB && .venv/bin/python core/audio/sampler.py --need <repo>/pipeline/engine/mix_gen.py` (instruments, 1.1 GB, once).
 
-Goal: from the It's My Notebook blog RSS, pick 2 NEW posts, make one 9:16 video for each (length set by the content, never over 90 s, every video useful to the viewer; see section 3), stage them for publishing.
-When both videos are staged, continue in the SAME session with RUNBOOK_PUBLISH.md, which posts them and deletes them. You never post anything in this runbook.
+Slow jobs: `setsid nohup ... > x.log 2>&1 < /dev/null &`, then poll the log. After a restart continue from the first missing file, never from zero.
 
-## 0. Inputs and state
-- RSS: https://itsmynotebook.com/blog/rss.xml  (items: title, link, description, pubDate)
-- State: `state/posted.json` on the `main` branch of pmyashsagar/TempFiles = list of source slugs already staged or posted. Never reuse a slug.
-- NEW means: `pubDate` is AFTER `state/posted.json` -> `_last_run` (ISO timestamp), and the slug is not already a key in state. Never treat the whole feed as candidates (it holds ~25 old items). If `_last_run` is missing, use the `pubDate` of the newest slug already in state.
-- Record EVERY blog you considered, not only the ones you build: add each non-chosen new slug as `{"status": "considered", "date": "<today>"}` so it is never picked again. Chosen ones become `staged`, then `posted`. At the end of the run set `_last_run` to the newest `pubDate` seen in the feed (not the wall-clock time), so a post published during the run is caught next time.
-- If there are no new posts, stop quietly (no videos, no notification). Owner, 2026-12-16: "if there is no blog posts then obviously there wont be any new video to make for that day".
-- VIDEO PICK (owner, 2026-12-16, replaces "pick the 2 best NEW posts"): "topics are good for blogs because we are attracting the people following particular keywords but for videos, it is more inclined towards marketing of itsmynotebook.com along with providing value to the viewers so that they are hooked till end." Blog posts are written for search; videos are for people scrolling. Score EVERY candidate 0-2 on each line and write the scores in meta.qa.pick:
-  1. MOMENT: it is about a feeling, a person or a scene the viewer recognises (a letter to a baby, questions for a grandparent, a reading night), not a keyword or a tool (backup, passphrase, pens, organising folders, app comparison, settings).
-  2. TONIGHT: the viewer can do it tonight in under 10 minutes with only a notebook or itsmynotebook.com.
-  3. BRIDGE: the natural next step is to write something on itsmynotebook.com (a letter, a list, a prompt, a template), so the end ask "write it on itsmynotebook.com" is honest and useful, not an ad.
-  4. HOOK: the promise fits in 6 plain words with no jargon, and the payoff is clear in the first 2 seconds.
-  5. SEND: someone would send it to a person (a parent, partner, friend), which is what earns shares.
-  RHYTHM (owner, 2026-12-16: "post at least 1 video at any cost otherwise the rhythm will break ... take top 2 scored videos and create a short video, so that 2 videos rhythm keeps on flowing"): Every run that has new RSS items makes TWO videos from the 2 highest scores (from that day's new items only). A pick scoring 7+ gets the normal video (length follows the content). A pick scoring under 7 still gets made, as a SHORT video (30-45 s): one angle only, the most human or most useful one in the article, hook + 2-3 steps + one ask, no padding. Gear, maintenance, security, organising and app-comparison posts are picked only when nothing scores higher, and then as a SHORT video reframed around a moment where honest (e.g. "back up your journal" -> no; "the one page you'd want to save if you lost your phone" -> maybe). Story/history posts follow the same score (their TRY THIS step is the bridge).
-  POOL (owner, 2026-12-16: "I only want to see posts among the 4 blogs for that day, no older posts. I want to see 2 videos created from the 4 blogs"): ONLY that day's NEW RSS items (normally 4). Never use older or `considered` posts. Pick the 2 highest scores, the two different in feeling (not two Christmas letters). On a day with new RSS items, never post fewer than one video: if one video fails QA twice, make a SHORT video from the next-best of that day's new items so at least one, normally two, go out. Say in the notification which picks were SHORT and their scores. Every fact still comes from the chosen article.
-- EVIDENCE for this rule (Instagram, mature reels 11-30..12-15): moment/ritual topics n=18 mean reach 202 (146 without the 1139 breakout), 0.9 shares and 2.5 saves per reel, every share-earning reel except three history films; keyword/utility topics n=3 (back-up 89, passphrase 284, pens 107) 0 shares, 1.3 saves per reel, back-up the worst hold of the month (6.7 s, 62% skip). n=3 is below the 0b bar: the rule is the owner's, the data does not contradict it; keep reading it.
-- Read the full article (curl the page, strip tags). EVERY fact in the video must come from the article. No invented numbers, dates or quotes.
+## 1. Choose the blog
+- Feed: https://itsmynotebook.com/blog/rss.xml. State: `state/posted.json` on main. NEW = `pubDate` after `_last_run` and slug not in state. ONLY these (normally 4), never older posts. None new: stop quietly.
+- Read every new article in full. Score each 0-2 on: MOMENT (a feeling, person or scene, not a keyword or tool), TONIGHT (doable tonight in 10 minutes), BRIDGE (the next step is naturally to write on itsmynotebook.com), HOOK (promise in 6 plain words), SEND (someone would send it to a person).
+- Take the two highest, different in feeling. Under 7 is still made, with its single most human or useful angle, and may be shorter. Gear, security, backup and app-comparison posts only when nothing scores higher.
+- Every article looked at goes into state: `considered`, or `staged` and later `posted`. At the end `_last_run` = the newest `pubDate` seen.
 
-## 0b. LEARN FROM INSIGHTS (do this BEFORE picking posts; ~5 minutes; never blocks the run)
-Zernio exposes per-post analytics. Use them so every run improves on the last.
-1. Pull: `mcp__Zernio__analytics_get_analytics` (platform=instagram, then youtube; from_date = 60 days ago; limit 40, view summary; page through). Only use posts that are at least 36 hours old (data lags). Ignore Stories and posts without `videoDurationSeconds`.
-2. Per post record in `state/insights.json` (key = platformPostId): platform, publishedAt, slug (match by the blog URL inside the caption/description or via state/posted.json), style (from state), duration s, views, reach, likes, comments, shares, saves, `igReelsAvgWatchTime` (ms, Instagram), `reelsSkipRate` (Instagram, %), `completionRate`, follows, profileViews, websiteClicks. Derived: watch_ratio = igReelsAvgWatchTime/1000/duration; engagement = (likes+comments+shares+saves)/max(reach,1).
-3. Compare WITHIN a platform only, by one variable at a time: style (`meta.style`, see styles/STYLE_MENU.md), topic type (moment / utility / story / comparison; `meta.topic_type`, from VIDEO PICK line 1), duration bucket (<90 s, 90-105 s, >105 s), hook type (question / surprising fact / statement), caption length, number of hashtags, publish hour. A pattern counts only if each side has n >= 5 posts AND the gap is large (>= 30% relative on reach, watch_ratio or engagement). Below that, record it as "watching", NOT as a rule.
-4. Write the result to `pipeline/LEARNINGS.md` (keep it under 40 lines): "Confirmed (n, evidence)", "Watching", "Changes applied" with dates. Commit it with the state update.
-5. OUTSIDE EVIDENCE LEADS (owner, 2026-12-24: "dont check my viral posts, there is little data"): hooks, openings and formats follow `pipeline/seo/WHAT_WORKS.md`. Our own numbers are logged, but they do not steer topics or formats until the owner says there is enough data. When that happens: APPLY learnings only as soft preferences: which blog to pick when two have the same VIDEO PICK score, hook wording, length (never over 90 s), scene pacing, caption format, hashtag count, CTA wording. NEVER let a learning override the HARD RULES (section 4), the facts-only rule, or the brand cues. Change at most TWO things per run, and log each change in LEARNINGS.md so its effect can be read next time.
-6. Length (owner rule 2026-12-09, replaces the SHORT/STANDARD experiment): length follows the content, never over 90 s, and every video must give the viewer something they can use. Still record the length bucket in meta.json (`"experiment": "duration=<35-50|50-70|70-90>"`) so insights can keep comparing lengths, but never pad or cut a video to hit a bucket.
-7. If Zernio analytics are unavailable or the numbers are all ~0 (early days: very few views), skip applying anything, still record the data, and continue.
-8. Also fold in the quality signals you can see. Most important: `reelsSkipRate` (lower is better) and `igReelsAvgWatchTime`, then shares per reach. Baseline 2026-12-05: avg watch 5-8 s, skip ~60%. Goal: skip < 45%, avg watch >= 12 s, shares >= 2 per 100 reach. Compare `hook_type` once n >= 5 per type.
+GATE: scores of all new posts written in `meta.qa.pick`; the site extra for the ending found in the article.
 
-## 1. Environment (fresh container every run)
-0. FIRST TWO COMMANDS: `sh pipeline/preflight.sh` (what is there, what is missing) and item 5 (voices, in the background). Then the rest.
-IF SOMETHING BREAKS (owner: "I do not want to see any failure of any sort. I want to see the videos posted"). Try once more, then take the next step to the right, and name it in the report. Never stop the run while a step is left:
+## 2. Write the script with ig-reel
+- Search phrase first: `pipeline/seo/KEYWORDS.md` and `node pipeline/seo/suggest.mjs "phrase one" "phrase two"` give `meta.seo` {main, topic, also, spoken}. Read `pipeline/seo/WHAT_WORKS.md`.
+- Then `pipeline/script/IG_REEL.md`, from top to bottom. ig-reel writes the entire script.
+
+GATE: `node pipeline/check_run.mjs work/<slug> script` says SCRIPT OK, and the stranger test.
+
+## 3. Choose the style
+- `sh pipeline/styles/get_library.sh`, then `pipeline/styles/STYLE_MENU.md`: rank at least FIVE styles for this article (its "How to choose"). Rank 1 is used. Not a candidate: a style of the last 5 videos, or of today's other video.
+- One style for the whole film. READY styles: pipeline/looks/README.md, looks/midcentury/README.md.
+
+GATE: `meta.style_rank` = [{"style","score","why"}], five or more; `meta.style` = the highest.
+
+## 4. Choose the voice
+- Score every narrator in `pipeline/voice/voices.json` 0-5 on feeling, world, topic, fresh (not yesterday's). Highest wins; Aiden wins a tie. Today's two films get two different narrators unless one wins both by 3 points.
+- ONE narrator for the whole film. Lists, examples and sample diary lines are the narrator too.
+- Ask once: is there one voice or sound INSIDE this story that would make it more engaging? The parson speaking his own words and the choir that sang badly were right. Test: does the scene lose its point without it? Then add it, with the reason in `meta.extra_voices`. Otherwise the narrator alone.
+
+GATE: `meta.voice_rank` = [{"voice","score","why"}]; `meta.voice` = the highest; `cast.json` {"n": it}; moods written (step 5); `node pipeline/check_run.mjs work/<slug> cast` says CAST OK.
+
+## 5. Record the voice
+- `mood` in lines.json is the acting direction. How-to or list film: ONE mood text on every line, 3-5 long takes (`"take": 1` on the first line of each section). Story film: the mood may turn where the story turns (3-6 times, each for several lines), never line by line.
+- `/root/voices/venv/bin/python pipeline/voice/say.py work/<slug>` (about 4 s of work per second of speech). Too long? Cut words, never speed it up.
+- `pipeline/voice/hear.py work/<slug>` prints what is heard next to the script. The hook, the start line and the last line must be perfect. A slurred word: `"seed": 3` (another number) on the first line of that take, run say.py again.
+- `pipeline/voice/steady.py work/<slug>`: how-to films under 6 semitones of range.
+
+GATE: report has no failed take; hook, start and last line heard right; steady.
+
+## 6. Make the film in Lemo Opuscar
+- Colours: cream #FAF4E6, ink #302A24, mustard #F1BF4E, tomato #E57255, teal #4B8F7E, lilac #B9A5D6. Fonts Kalam, Caveat, Patrick Hand (`pipeline/engine/fonts/`). A notebook, page, pen or letter in at least one scene.
+- FRAME 0 IS THE HOOK SCENE, FINISHED: place, objects, light, background and the title are all there and fill the screen; only small things move. The title uses the hook's words. Never the cover, a bare card or an empty page.
+- EVERY SCENE IS A FINISHED PLACE: wall, ground, light. Never a lone drawing on empty paper. Something new every 3-4 s; one scene moves in a way that is not drawing-on.
+- Show the START: a visible hand-over (the 1 lifts off the list and becomes the heading; the camera walks into the first place).
+- Captions are the only running text; hide them while the same words are big on screen. Titles short. Nothing overlaps; labels never on drawings; nothing of the last scene stays. Hero y 420-1430, captions y 1480-1670, no text above y 230.
+- All times come from `timeline.json` (the spoken word), never typed in.
+- Copy the parts, not the pictures: `pipeline/looks/example_oneline/` (hook scene, one wall colour per item, hand-over) and `pipeline/looks/midcentury/example_*` (the owner's "Best Best!" story film). New story = new drawings.
+- Draw 3 stills first (over 1200 ms a frame: simplify or next style), then a contact sheet of every scene BEFORE the full render, and LOOK at it.
+
+GATE: contact sheet looked at, frame 0 looked at small: would a stranger know what they get? Notes in `meta.qa.looked`.
+
+## 7. Add the Remotion graphics and finish
+- `plan.json`: `end` always, plus 1-2 of `steps` / `number` where the words need a graphic (pipeline/motion/README.md), `"look": "ink"` for drawn styles. No Remotion `hook` card when the first scene has its own title (it should). No second end card in the film.
+- `bash pipeline/finish_film.sh work/<slug>` does the rest in order: card times, captions, subtitles, render, music and pen sounds, mix, Remotion, full-quality file, sync and loudness checks. It continues where it stopped.
+- Voice clear above everything; music about 10 dB under it; one soft whoosh per scene; no crackle. A story sound may lead for a moment; stop the music for the most important line.
+
+GATE: it ends with FILM OK; one frame of every card looked at.
+
+## 8. Cover and texts
+- COVER: a SEPARATE image, never a frame of the video. It goes to Instagram, YouTube and the Story with the post. `node pipeline/cover/make_cover.mjs --frame frame.png --hook "..|..|.." --highlight ".." --tag ".." --crop 400,1290 --out cover.jpg`, from the most recognisable finished picture of the film (not frame 0, not the end). Hook of at most 3 lines of 18 characters. Look at it full size and at 216x384.
+- TEXTS: three different posts, `pipeline/seo/PLATFORMS.md` open: Instagram to be sent, YouTube to be found, Facebook to be shared. Every text has https://itsmynotebook.com and says what waits there.
+- meta.json: copy the shape of `pipeline/example/meta.json`.
+
+GATE: `node pipeline/check_run.mjs work/<slug> video` says ALL GATES OK (it runs the search check too and only then writes `qa.passed`).
+
+## 9. Store on GitHub
+- Branch `v-YYYYMMDD-<slug>` (no slash) with only video.mp4, cover.jpg, captions.srt, meta.json. Push. State on main: `staged`, with style, voice, `seo.main`, length, scores. No videos on main.
+
+GATE: the raw links of all three files answer 200, the video with its full size. Then step 10: RUNBOOK_PUBLISH.md.
+
+## When something breaks (the videos still go out)
 | Part | 1st | 2nd | 3rd |
 |---|---|---|---|
-| Style | rank 1 | the best-ranked READY style | `sketchnote` |
-| Voice | say.py (pipeline/voice) | Microsoft (looks/midcentury/tts.py) | Kokoro |
-| Remotion card | motion.mjs | drawn in the engine | end card only |
-| Cover | make_cover.mjs | another frame, shorter hook | `null` (say so) |
-| Instagram | Zernio v2, then v1 | Windsor | keep the branch, notify |
-| YouTube | Zernio v2, then v1 | Zapier | Metricool |
-| Facebook | Zapier | smaller copy, Zapier | keep the branch, notify |
-ORDER THAT PROTECTS THE DAY: finish, check and stage video 1 completely before drawing video 2.
-1. Library: it is VENDORED in this repository under `lib/` (no other repository needs to be attached). `cd lib && npm install && python3 -m venv .venv && .venv/bin/pip install -r requirements.txt -r requirements-voice.txt -r requirements-music.txt`. Then download the big files: `sh tools/fetch.sh voice` (Kokoro TTS model) and, for the score, `.venv/bin/python core/audio/sampler.py --need <your mix.py>` (it fetches the sample libraries it needs). If a download is blocked by the network policy, name the host in the notification and go on with the backup in the table above. Set `LIB=<repo>/lib`.
-2. ffmpeg 7+: the system has 6.x. `uv venv /root/ffmpeg7/.venv && uv pip install --python /root/ffmpeg7/.venv/bin/python imageio-ffmpeg`, symlink the binary (imageio_ffmpeg/binaries/ffmpeg-linux-x86_64-*) to /root/ffbin/ffmpeg and `export PATH=/root/ffbin:$PATH`.
-3. Instruments (about 1.1 GB, once per run): `cd $LIB && .venv/bin/python core/audio/sampler.py --need <your mix.py>`.
-4. Fonts: copy `pipeline/engine/fonts/` (kalam700, caveat600, patrickhand) to `<slug>/fonts/`. Only for another font (GitHub raw is blocked; use the Google Fonts CSS API with &text=, woff2): Kalam 700 -> fonts/kalam700.woff2, Patrick Hand -> fonts/patrickhand.woff2, Caveat 600 -> fonts/caveat600.woff2. Request the CSS with `curl -s -G` and a generic browser User-Agent, `--data-urlencode "family=Kalam:wght@700"` and `--data-urlencode "text=<ASCII 32-126 plus ≈·×→’>"`, take the first https URL from the CSS and download it.
-5. Voices: `sh pipeline/voice/setup.sh design clone > /root/voices.log 2>&1 &` as the FIRST command of the run, so it is ready when the scripts are (section 3 VOICE). Hugging Face is open for this environment since 2026-12-24. Caption times come from `timeline.json` (real word times), never from estimates: `node cues_words.mjs` in the film folder writes cues.json (`cues_gen.mjs` is only for the Kokoro fallback).
-6. Engine files for this pipeline: `pipeline/engine/` in this repo (partA sketchnote engine, partI icon library, partD cut-paper scene blocks + the Pepys scenes as a worked example, partE renderer/transitions and captions, cues_words.mjs, mix_gen.py, glyphs.json; mix.py, timeline.mjs and cues.mjs belong to the old Pepys film: do not use). Copy to a project folder `<slug>/` and assemble: `cat partA.js partI.js partD.js partE.js > index.html` (replace partD's scenes with your own). For the looks in `pipeline/looks/` assemble as in `pipeline/looks/README.md` (partL before partE).
-
-## 2. Choose the STYLE from the content (this is part of the job)
-ONE ROUTE FOR EVERY ARTICLE, history included (owner, 2026-12-24: "I only want to use lemo opuscar and remotion"): a Lemo-Opuscar style for the film, Remotion for the motion graphics. The documentary library (`cinematic-film`, real photos and camera boards) was removed that day: never use it, reinstall it, or load a skill with that name.
-STYLE CHOICE (owner decision 2026-12-24: "I want to pick a style from the 99 styles that Lemo Opuscar has and adapt it to it's my notebooks design system. And I also want to add some motion graphics using remotion"; the sketch style is liked and stays in the mix).
-- RANK, THEN RANK 1 (owner, 2026-12-24: "I want you to rank styles everyday based on the content and then choose style which has the rank 1"): for EACH video, before the script, run `sh pipeline/styles/get_library.sh`, open `pipeline/styles/STYLE_MENU.md`, and rank at least FIVE styles for this article with its "How to choose" scores. Rank 1 is the style. No other rule overrides rank 1; only the FALLBACK below does. Print the ranking with scores in the run report and keep it in `meta.style_pick`; the winner goes in `meta.style`. Then follow "How to adapt".
-- READY styles (tested here): `midcentury` (pipeline/looks/midcentury/README.md), `lightbox`, `riso`, `watercolor`, `oneline` (read pipeline/looks/README.md), `sketchnote` (partA + partI), `cut-paper` (partD).
-- RULE 1: variety is built into the ranking: a style used in the last 5 videos (read `style` in `state/posted.json`; an old "cut-paper ... + sketchnote" entry counts as both) or by the other video of the day is not a candidate.
-- RULE 2: if both rank-1 styles are new, build the safer one first, so one video is always finished.
-- RULE 3 (owner, 2026-12-24: "One style per video otherwise it will look messy"): one film = one style from hook to end card, Remotion cards included (use `"look": "ink"` for drawn styles); only captions, Remotion cards and the end card are shared by all films.
-- MOTION GRAPHICS: every film gets the Remotion cards from `pipeline/motion/README.md`.
-- KEEP WHAT WORKS: when a newly adapted style passes QA, save its reusable drawing code as `pipeline/looks/<style>.js` with a line in pipeline/looks/README.md, and mark it READY in the menu. No demo stories, no library guide text, keep the MIT notice for adapted code.
-- FALLBACK (the daily rhythm comes first): if a style fails the speed check or QA twice, rebuild the film in a READY style (rotation ignored), post it, and write what went wrong in the menu and in LEARNINGS.md.
-- Insights compare styles by `meta.style` (no conclusion before n >= 5 per style). Metrics may decide between styles that fit equally; they never switch the variety off without the owner's word.
-Brand cues (always): cream paper #FAF4E6, warm ink #302A24, mustard #F1BF4E, tomato #E57255, teal #4B8F7E, lilac; handwriting fonts Kalam / Patrick Hand / Caveat; dotted grid; end card with "It's My Notebook" and itsmynotebook.com. Colours beyond these are welcome when the story needs them (fire, night, etc.).
-
-QUALITY BAR (owner, 2026-12-24, on the Woodforde film with Aiden: "Best Best! I love the way you have modulated the voice based on the context ... The voice is so realistic. So from tomorrow, I am expecting similar quality of videos"). That film (`pipeline/looks/midcentury/example_*`) is the standard. Before staging EACH video, all four must be yes, written in `state` meta: (1) style = rank 1 of at least five library styles, for this content; (2) it looks like itsmynotebook.com: our colours, fonts, captions and end card in every scene; (3) voices = ranked and cast for this content; (4) the voice is steady: one base mood, changed only where the story turns, and `check_sync.py` says PASS on the final file. A "no" means fix it, not post it.
-
-## 3. Script and scenes (rewritten 2026-11-30 for retention; Instagram data showed ~62% skip and ~5 s average watch on 98 s videos)
-OWNER RULES 2026-12-24 ("clear hook, clear engagements throughout the video ... The storytelling should be addictive. The script should be clear to the viewers"), checked on the script BEFORE any drawing:
-- HOOK: the viewer's own problem and the promise, in the first 5 s, spoken AND on the hook card ("This Christmas will be a blur by New Year. Five lines can stop that.").
-- OPEN LOOP by 0:10 (a named thing they have not seen yet: "one very rude sentence"), a second question near the middle ("But what about that terrible choir?"), both paid off before the takeaway.
-- A new picture or event every 3-4 s, and one surprise, laugh or reveal about every 10 s. Sound counts: stop the music for the most important line.
-- CLEAR: one idea per sentence, everyday words, no sentence over 16 words, the year said as a date. Read it once as a stranger: who, what, why must be plain without the article.
-- TAKEAWAY the viewer can do tonight, as a Remotion `steps` card with a real example under each step; ONE ask; last line leads back to the first (end on the opening picture).
-- 72 s was the right cut for a story film (the first draft was 92 s): cut every line that is not hook, story, reveal, takeaway or ask.
-VOICE IS MANDATORY (owner: "I also dont hear any voice"): no film, sample or preview goes out silent. QA: `ffprobe` shows an audio stream as long as the picture, loudness is -14 LUFS +-1, and every line of lines.json has a voice file that was mixed in; else it fails QA.
-- LENGTH AND VALUE (owner rule 2026-12-09): length follows the content, usually 50-85 s, NEVER above 90 s (keeps Facebook video/Reel eligibility). "The content should be well written and it should help users to get some value out of it": every video ends with something the viewer can do tonight (steps, prompts or a habit from the article), and every line must either move the story or give value. Warm but brisk voice (VOICE below), gaps between lines 0.4-0.6 s (`gap` in lines.json). End card <= 4 s.
-- GOAL OF EVERY VIDEO (owner, 2026-12-24): "long enough so that it can deliver value, keep viewers hooked and engaged and ultimately go to the website itsmynotebook.com which is my ultimate goal". So:
-  1. Length follows the value: usually 50-85 s, never above 90 s. No forced 12-18 s videos. Cut any line that neither gives value nor makes the viewer want the next one.
-  2. Give a complete, usable answer in the video, then name ONE specific extra that is really on the site and was not in the video (the full template, more examples, a place to write it privately). Check in the article that it exists. Never hold back the promised answer as bait.
-  3. Plant that extra once in the middle, in half a sentence, and pay it off in the last spoken line with the address said aloud: "The full template is at its my notebook dot com." On screen: `itsmynotebook.com`, large, at least 2.5 s. Links are not clickable on YouTube Shorts or in Instagram captions, so people must be able to remember and type it.
-  4. One ask only at the end: the site visit. The "send this" or "save this" ask goes in the caption, and the comment question in the first comment. This replaces the older rule that the last spoken line asks for a save or a share.
-  5. QA: write in `meta.qa.site_reason` the extra and where it stands on the site. Empty = rewrite the ending.
-- HOOK SCORING (owner, 2026-12-24: "Dont you use the ig skill now /ig-reel:ig-reel ??"): for EVERY video, load the skill `ig-reel:ig-reel` before writing the script (if it is not in the skill list, use these lines, they are its method):
-  1. Write THREE hooks from three different formulas (the steal: "Copy one of these..."; the loss; time collapse; nobody tells you; do not...). Each has a spoken line and an on-screen line.
-  2. Score each 0-2 on length, specifics (numbers, names), stakes, useful words first, and "is it clear who this is for". Best under 7 of 10 = write new ones. On a tie take the one with something to do AND an open question.
-  3. PAYOFF uses the hook's own words ("...what they turn into" -> "they turn into a tiny film of your life"). LOOP: the last sentence repeats a word of the hook ("Copy your first line tonight").
-  4. Title, label and all text you must read stay below y 230.
-  5. Write the three hooks and scores in `meta.qa.hooks`. Not taken from the skill: its 15-45 s length (owner wants 50-85 s) and its 2 s hook (ours is one sentence, 5-7 s). It never overrides the owner's own words for a hook.
-- HOOK, THEN A CLEAR START (owner, 2026-12-24: "The hook what i know only last for the first 5-7 seconds. for this story it should be like - copy one of these 5 lines and wait till you see what they turn into"; "I couldnt grasp that the story has already started. the number 1 was too sudden for me"). This overrides any other hook wording rule here:
-  1. 0-6 s, HOOK: ONE sentence that holds both the use and the open question ("Copy one of these five lines, and wait till you see what they turn into"). At most 16 words. The same words are the title on frame 0.
-  2. BRIDGE, 5-8 s: a breath (gap .7 s or more), a new scene, one or two short lines: who it is for, what it costs ("They're for the nights you don't know what to write in a journal. Each one takes about ninety seconds").
-  3. START, said out loud and shown: "Let's start with number one." / "It begins in 1775, with..." with a visible hand-over (the 1 lifts off the list and becomes the heading; the camera walks into the first place). Caption it.
-  4. Items are named in full: "Number two. The small win.", "And number five...", never a bare "Two."
-  QA: play the first 20 s without looking at the script: can you say the promise, and the exact moment the story starts?
-- WHAT WORKS FOR OTHERS (owner, 2026-12-24): read `pipeline/seo/WHAT_WORKS.md` before writing and follow its seven rules; note in `meta.qa.what_works` which ones this video uses. QA: the first frame shows the useful thing itself, and one frame is worth a screenshot.
-- HOOK IS NOT THE STORY (owner feedback 2026-12-10): the first spoken line is a promise to the viewer in search words ("Here's a diary method from 1939 that you can start tonight."), never the first event of a story; the on-screen hook text is up from frame 1 and leaves before the story starts; the story then opens with a visible marker (date/place card + scene change). QA: the first 2 s muted must tell the topic and the payoff.
-- HOOK (the whole game): the FIRST spoken sentence is the payoff or the most surprising fact, <= 12 words, starting at t <= 0.4 s (no 1 s leading silence: set the l01 gap to 0.3). The first frame must already show the most interesting picture of the story or a finished big title; never an empty page. The big on-screen hook text must be fully visible by 1.2 s (write it fast, <= 0.8 s, or pop it in).
-- PACE: a new visual beat (scene change, new object drawn, zoom push, highlight) at least every 3-4 s; scenes of 6-10 s must contain at least two beats. Cut scene count up, scene length down.
-- CAPTIONS: bigger and faster. Subtitle slip font 66 px (partE), <= 34 characters per line, 2 lines max, phrase length <= 3 s. Keep it in the existing safe area (bottom slip, above the Instagram UI zone).
-- STRUCTURE: hook -> context in one line -> 2-3 concrete beats (story beats or steps) -> one takeaway -> brand line + site. Cut anything that is not a beat. Facts only from the article.
-- CTA (changed 2026-12-24, see GOAL OF EVERY VIDEO: the spoken ask is the site visit; the asks below now go in the caption). Before: the last spoken line before the brand line asks for ONE action: "Save this for tonight" (how-to) or "Send this to a friend who journals" (story). Wording may vary but always one ask.
-- LOOP ENDING: the last line echoes the opening words so the video replays seamlessly; the second-to-last line is the payoff/twist (put a 0.5 s gap before it). Plant an open loop in the first 10 s ("...and the reason is in the last line") and pay it off at the end. Do not recap.
-- VOICE (owner, 2026-12-24: "choose the voice based on the content. Like you are choosing the style, ranking and choosing it", "Make sure that the voices align with the subtitles", "Voice energy should match the content"). For every film, after the script is final:
-  1. RANK: score every narrator in `pipeline/voice/voices.json` from 0 to 5 on feeling (energy), world (time, place, people), topic (`fits` minus `avoid`) and fresh (not yesterday's narrator). Use the highest total; the owner likes Aiden's realism, so Aiden wins a tie. Write the table and one reason in `state` (meta.voice_ranking) next to the style ranking. The two films of a day get two different narrators unless one voice wins both by 3 points or more.
-  2. CAST: ONE voice for the whole film (owner, 2026-12-24, on a film that swapped between two voices ten times: "There are too many voice in a single video, does it look natural for a video?"). Lists, sample diary lines, examples and prompts are always the narrator, never a second voice and never a new mood per item. EXTRA VOICES AND STORY SOUNDS are welcome when they are part of the story (owner, 2026-12-24: "if you remember the Woodforde video, the voice and choir made perfectly sense to add to make it more engaging"): a person in the story who speaks their own words, a choir that sings because the scene is about that choir, a storm, a bell. Test: would the scene lose its point or its joke without it? Yes = add it, and cast it well. No = the narrator alone. Never swap voices back and forth for a list or for examples. For every story, ask once: which one voice or sound inside this story would make it more engaging? Describe a new quote character in `voices.json` as `"kind": "design"`; if that person speaks more than once in the film, save the first good take as `pipeline/voice/quote-<name>.flac` and switch the entry to `"kind": "clone"` with `ref` and `ref_text`, or the lines sound like different people (setup.sh then needs `clone` too). Never copy a real person's voice.
-  3. ENERGY: one BASE mood text, the same words on every narrator line of a how-to or list film, recorded in 3-5 long takes (`"take": 1` on the first line of each section), so it sounds like one person in one sitting (owner, 2026-12-24: "Tone keeps changing" on a film with a new mood per line). A story film may turn its mood where the story turns (the Woodforde film: 3-6 turns, each lasting several lines), never line by line. Check: `pipeline/voice/steady.py <film>`; how-to films aim for a pitch range under 6 semitones between lines. Then `pipeline/voice/hear.py <film>` prints what a listener hears next to the script: read the first and last lines first; a slurred word there = `"seed": 3` (or another number) on the first line of that take and run say.py again (only that take is redone).
-  4. RECORD: `sh pipeline/voice/setup.sh design` (start it first thing in the run, in the background; add `clone` if any chosen voice has kind `clone`), wait until its log says `VOICES READY` (4-5 min; over 15 min = failed), then `/root/voices/venv/bin/python pipeline/voice/say.py <film>` (its env `MODELS` defaults to /root/voices). About 5 s of work per second of speech. It listens to every word and records a take again when a word is missing.
-  5. SUBTITLES: captions, drawings and Remotion cards take every time from `timeline.json` (`w(line, word)`), never from typed-in seconds; run the style's `retime.py` for plan.json. Every style except midcentury (which has its own captions): `node cues_words.mjs`, which marks the spoken word in mustard; `"caption": false` on a line whose words are on a card, `"phrases"` to choose the splits. After the mix, `/root/voices/venv/bin/python pipeline/voice/check_sync.py <film> <final video>` must say PASS.
-  6. FALLBACK, so a video always goes out: if setup or say.py fails twice, use `pipeline/looks/midcentury/tts.py` (Microsoft voices, Ava and Brian; natural speed), then Kokoro `af_heart`. Say in the report which one was used.
-  Write for the ear: contractions, short sentences, a question every ~15 s. Too long? Cut words, never speed the voice up.
-- Record `"hook_type": "surprise"|"question"|"stakes"|"contrast"` in meta.json (for the insights loop).
-- (Kokoro fallback only) timeline_gen.mjs -> timeline.json; cues_gen.mjs -> cues.json (needs `phrases` on every line).
-- Plan each scene as: title strip (y 130-400), picture (y 420-1320), caption slip below (y ~1500-1670).
-
-## 3b. ANIMATION VARIETY (so no two videos or scenes feel the same)
-- Engine transitions (partE): `burn` (fire/night stories), `push` (old page slides up), `ink` (a circle opens in a mustard ring), `zoom` (old page flies past). By default they cycle per scene (TR_CYCLE); set `scene.tr` explicitly where the story needs it (burn only for fire/night/danger; ink for a reveal/answer; zoom for a time jump; push for the next step in a how-to). Do NOT use the same transition twice in a row. Every scene also gets a slow camera push-in (`scene.push`, default 0.04; 0 for scenes with a big drawn-out figure). If rendering fails with the new transitions set `window.VARIETY=false` and `window.PUSH_IN=false` at the top of the page script (burn only) and say so in the notification.
-- STYLE: follow STYLE CHOICE in section 2. Vary scene composition too (hero picture, split, big number, checklist, quote slip, timeline strip) instead of one layout repeated.
-- At least one scene per video must have motion that is not just drawing-on (an object moving across the frame, a counter, a page turning, a pen underlining a key word). Let the word being spoken pop in the caption (mustard highlight, estimated from cues).
-
-## 4. HARD RULES from the owner (feedback already given; violating these fails QA)
-1. Text: captions are the ONLY running text. No label plates/boxes that repeat what the caption says. Titles are 1 short line that does not repeat the caption. On-screen text is limited to graphics (big numbers, checklists, a year on a book, brand name/URL). Hide the caption when the same words are already big on screen (the opening question).
-2. Layout: nothing overlaps. Labels never sit on drawings. Nothing from the previous scene shows in the next scene (each scene is a clean frame; transitions are the burn/page effect).
-3. Sound: the VOICE must be clear. No fire crackle or loud effects. Pen/paper sounds only as a very faint texture (<= 0.2x), one soft whoosh per scene change. Music about 10 dB under the voice. Master -14 LUFS.
-4. Quality: professional, tidy alignment, every element placed deliberately.
-5. Facts only from the article; no claims about the product beyond what the site says (private, encrypted in the browser with your own passphrase, no AI).
-
-## 5. Build and QA
-- Render: `node cues_words.mjs`, `node $LIB/core/render/events.mjs <slug>`, `python mix_gen.py` (midcentury: its own mix.py; write a new cue list or score when the story asks for it), `node $LIB/core/render/video.mjs <slug> --fps 30 --workers 3 --size 1080x1920 --out <slug>/out/video.mp4`, `sed -i 's/-crf 19 /-crf 15 /' $LIB/core/render/mux.sh` (once per run: higher-quality master, owner decision 2026-12-10), then `LEMO_COLOR=bt709 sh $LIB/core/render/mux.sh out/video.mp4 out/mix.wav master.mp4 30 0` (bt709 limited range: standard colours on Instagram/YouTube).
-- MOTION GRAPHICS: after the mux and before the COVER, `node pipeline/motion/motion.mjs plan.json master.mp4 master_mg.mp4` (pipeline/motion/README.md); from here on `master_mg.mp4` is the master. Look at one frame of every card.
-- ORDER: make the COVER (below) BEFORE FINISH, because FINISH puts the cover into the first frames.
-- FINISH (mandatory, after the master passes QA; owner decision 2026-12-10: "I do not want to degrade the quality"): `pipeline/finish_hq.sh master.mp4 video.mp4` makes the file to stage. THE COVER IS NEVER A FRAME OF THE VIDEO (owner, 2026-12-24: "why do you have cover image as 1st frame, on opening it transitions to next frame which looks very awkward"): cover.jpg is a separate image that goes to each platform with the post. FRAME 0 IS THE HOOK, FINISHED (owner: "The hook frame feels unconstructed/unfinished", "the hook is very unclear to me"): on frame 0 the whole scene is already drawn and fills the screen (place, objects, light, background, title), the title says in plain words the viewer's problem and what they get ("Never know what to write in a journal? Copy one of these 5"), and nothing important fades in later; movement is only small (light, steam, a pulse on the spoken word). No bare card on empty paper, no riddle. Because the title is in it, frame 0 also works when a platform drops our cover. QA: look at frame 0 at phone size; if a stranger could not say what the video gives them, redo it. No size squeezing any more (compress.sh is retired: the 9.5 MB files looked visibly soft). It remuxes the master for fast start when it is <= 95 MB (GitHub refuses files over 100 MB; Instagram via Zernio accepts reels up to 300 MB), else re-encodes at CRF 15/17/19/21 (max 20 Mbit/s) until it fits. If it exits non-zero, do not stage (notify). Keep the master out of main. Then re-check the staged file: duration within 0.5 s of the master, 1080x1920, loudness -14.5..-13.5 LUFS. If a master is below CRF-18 quality (e.g. a renderer's default), render it again at CRF <= 16 rather than staging a soft file.
-- COVER (mandatory, one per video): `pipeline/cover/make_cover.mjs` builds a 1080x1920 JPEG on the brand's cream dotted paper: small tag line, a big Kalam hook (max 3 lines of 18 characters, one key phrase highlighted in mustard), a taped "photo" of the video's own artwork, and the brand line. Example: `pipeline/cover/example_vindolanda.jpg`.
-  1. Pick the frame: from the QA contact sheet choose a time when the scene's PICTURE is finished and is the most recognisable image of the story (a person, object or place, not an empty scene, not a closing/CTA scene). `ffmpeg -ss <t> -i master.mp4 -frames:v 1 frame.png` (full 1080x1920 frame).
-  2. Choose the crop: the picture area is y 420..1320 by default; tighten with `--crop y0,y1` so no title strip, caption slip or half-cut object enters the picture (look at the result).
-  3. Hook text: not a copy of the caption or the video's first line; a curiosity or promise in plain words that reads at 110 px wide (e.g. "A birthday invite|that lasted|2,000 years"); `--highlight` = the 1-3 words that carry the hook; `--tag` = topic label in capitals.
-  4. Run: `node pipeline/cover/make_cover.mjs --frame frame.png --hook "..|..|.." --highlight ".." --tag ".." --crop 400,1290 --out cover.jpg` (needs `require('playwright')`, preinstalled; fetches Kalam/Patrick Hand from Google Fonts). The script checks the safe band (all content inside y 240..1680, the Instagram 3:4 grid crop), overlaps and line width, and exits non-zero with PROBLEMS if any fail: fix and re-run.
-  5. LOOK at cover.jpg (Read the image): no overlaps, no cropped objects, text readable, art relevant. Also view it at 216x384 to confirm it reads small. If it fails twice, stage without a cover (`"cover": null`) and say so in the notification; never block the video on the cover.
-- QA (all must pass, else do not stage): contact sheet of stills every ~8 s and at every scene start/mid: no overlapping text/drawings, no cropped text, no label-in-drawing; readcheck OK; `blackdetect` only at transitions; loudness within -14.5..-13.5 LUFS; duration never over 90 s and fitting the content (no padding); voice clearly audible over everything else.
-- Fix and re-render once if QA fails; if it still fails, do not stage.
-
-## 6. Stage for publishing
-For each video: branch `v-YYYYMMDD-<slug>` (no slash) in pmyashsagar/TempFiles containing ONLY `video.mp4` (the high-quality 1080x1920 file from finish_hq.sh: under 95 MB), `cover.jpg` (see COVER), `captions.srt`, `slides/` and `meta.json`:
-```
-{ "slug": "...", "source_url": "https://itsmynotebook.com/blog/...", "order": 1 | 2, "cover": "cover.jpg",
-  "instagram_caption": "<=900 chars. Line 1 = hook with the topic search keywords. 2-4 short lines of value. One ask (Save this / Send this to a friend). Link line: https://itsmynotebook.com. Blank line, then 3-5 specific hashtags (no more)",
-  "instagram_first_comment": "...?", "facebook_title": "...", "facebook_description": "2-4 warm sentences + https://itsmynotebook.com + hashtags", "facebook_first_comment": "what they get + tracked article link",
-  "youtube": { "title": "starts with the search phrase people type (e.g. How to start a journal), <=70 chars, then #Shorts", "description": "...article link, then https://itsmynotebook.com...hashtags", "tags": ["..."], "first_comment": "...?", "category": "EDUCATION", "ai_generated": true },
-  "experiment": "duration=<35-50|50-70|70-90>", "hook_type": "...", "qa": { "passed": true, "notes": "..." } }
-```
-SEARCH (owner, 2026-12-24: "people should get our reel while searching for journaling, writing, gratitude journal etc. So we should carefully add metadata for each social medias"). Before the script, read `pipeline/seo/KEYWORDS.md`, run `node pipeline/seo/suggest.mjs "phrase one" "phrase two"` (each phrase in its own quotes; real YouTube searches) and choose `"seo": {"main": "...", "topic": "...", "also": ["...", "..."], "spoken": "<the script sentence that says main>"}` for meta.json; the voice says `main` once, naturally, in the first 10 s or the takeaway. Then write THREE different posts with `pipeline/seo/PLATFORMS.md` open (Instagram to be sent, YouTube to be found, Facebook to be shared):
-- Instagram: line 1 opens with `main`; `topic` and one `also` phrase inside normal sentences; 3-5 hashtags in the caption.
-- YouTube: title opens with `main`; description = `main` in line 1, 2-3 useful sentences with `topic` and an `also` phrase, the plain article link, the site link, 2-3 hashtags; 4-8 tags from `main` + `also` + `topic`; `captions.srt` made with `node pipeline/seo/srt.mjs <film>/timeline.json captions.srt` goes in the branch too.
-- Facebook: `main` in the title or line 1, `topic` in the text, plain site link, 2-3 hashtags; the tracked article link goes in `facebook_first_comment`.
-- GATE: `node pipeline/seo/check_meta.mjs <staging folder>` must say SEARCH CHECK OK before the push. With the Kokoro fallback there are no word times: leave captions.srt out and say so.
-LINK RULE (owner, 2026-12-09): every caption and description (Instagram reel caption, Facebook description, YouTube description) contains the full link `https://itsmynotebook.com` on its own line, e.g. "More at https://itsmynotebook.com". Keep the article link too where the format already has one. A meta.json without it fails QA. REASON TO VISIT: the caption says what the viewer gets on the site that the video did not give (e.g. "The full method and 10 prompts: https://itsmynotebook.com/blog/<slug>"), not just the bare link. WHERE LINKS WORK (checked 2026-12-24): YouTube does not make links in Shorts descriptions or comments clickable, and neither does Instagram in captions; no code or format changes that. So on YouTube use the plain, short article link without utm (people read or type it), and only in the Facebook first comment add `?utm_source=facebook&utm_medium=short&utm_campaign=<slug>`. Clickable places are the Instagram bio, the YouTube channel links and a Facebook link post. Instagram captions are not clickable: write the link line as "Link in bio: https://itsmynotebook.com" there (keeps the LINK RULE). ENGAGEMENT: end the Instagram caption with one easy question tied to the takeaway that people can answer in a few words (e.g. "What would your first line be? 'Teacher, 34'..."); the video itself keeps its single ask.
-order 1 = first video, order 2 = second video. Push the branches (this needs the TempFiles repository attached to the routine with push access; if git push is refused, stop, email/notify the owner and do not post). Update `state/posted.json` on main with both slugs (status "staged"). Do NOT keep videos on main.
-If you only manage to make one good video, stage and post one; never post a video that failed QA.
-
-## 6b. NO CAROUSELS (owner, 2026-12-24: "Stop the instagram carousels, post only reels and stories"). Instagram gets one reel and one Story per video, nothing else. Never make slides, never post a carousel through any service.
-
-## 7. If anything fails
-Do not stage a video that failed QA. If the Gmail connector is available in this session, email the account owner (use the Gmail profile address) a short note saying what failed; otherwise write the failure to `state/last_error.txt` on main. Never post anything from this runbook.
-
-## LONG JOBS (rehearsal 2026-12-24)
-Start every render, voice or encode job with `setsid nohup ... > x.log 2>&1 < /dev/null &` and poll its log. If the session restarts, do NOT start over: look which files exist (voice/*.wav, out/video.mp4, master.mp4, master_mg.mp4, video.mp4) and continue from the first missing step. Before reading master_mg.mp4, wait for "wrote" in the Remotion log: a half-written file has a small size and no duration.
-YouTube `validatePost` answers valid:false with a subtitle 404 until captions.srt is on the staging branch: stage first, then validate.
+| Script | ig-reel skill | IG_REEL.md by hand | - |
+| Style | rank 1 | best-ranked READY style | `sketchnote` |
+| Voice | say.py | looks/midcentury/tts.py | Kokoro `af_heart` |
+| Remotion card | motion.mjs | drawn in the film | end card only |
+| Cover | make_cover.mjs | another frame, shorter hook | none, say so |
+| Video fails a gate twice | next-best of today's posts | one video today | write why, notify |
+Kokoro and tts.py give no word times: then set `meta.no_subtitles` to the reason and say so in the report.

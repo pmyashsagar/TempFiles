@@ -1,3 +1,5 @@
+> LOG ONLY (2026-12-24). The rules are in RUNBOOK_CREATE.md, RUNBOOK_PUBLISH.md and the pages they name. Older entries here may contradict them (covers in the video, carousels, two voices, steering by our own numbers): do not follow those.
+
 # Learnings from Zernio insights (maintained by the daily agent; read at the start of every run)
 Last updated: 2026-12-24. Status: YouTube order gap (video 2 ahead) is weaker than it was: since 12-17 video 2 won 4 of 6 mature days, losing 12-17 and 12-22; topic choice by the owner's VIDEO PICK score. Length follows the content (owner rule 2026-12-09).
 

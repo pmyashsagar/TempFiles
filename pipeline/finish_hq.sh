@@ -8,22 +8,14 @@
 # Usage: pipeline/finish_hq.sh <source.mp4> <video.mp4>
 #   If the source is already the final CRF<=16 caption burn, pass --copy to
 #   only remux it (no second generation loss) when it is under 95 MB.
-# The cover is a separate image, never a frame of the video (owner, 2026-12-24). --cover is ignored.
+# The cover is a separate image, never a frame of the video (owner, 2026-12-24). --cover is refused.
 # Usage: pipeline/finish_hq.sh [--copy] <source.mp4> <video.mp4>
 set -euo pipefail
-COPY=0; COVER=""
+COPY=0
 while [ $# -gt 2 ]; do
-  case "$1" in --copy) COPY=1; shift;; --cover) echo "note: --cover ignored, the cover is never part of the video (owner, 2026-12-24)" >&2; shift 2;; *) echo "unknown option $1" >&2; exit 2;; esac
+  case "$1" in --copy) COPY=1; shift;; --cover) echo "REFUSED: the cover is never part of the video (owner, 2026-12-24)" >&2; exit 2;; *) echo "unknown option $1" >&2; exit 2;; esac
 done
 IN="$1"; OUT="$2"; LIMIT=95000000
-FC=()
-if [ -n "$COVER" ]; then
-  [ -f "$COVER" ] || { echo "cover not found: $COVER" >&2; exit 2; }
-  COPY=0
-  FC=(-loop 1 -t 0.6 -framerate 30 -i "$COVER" -filter_complex
-      "[1:v]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,setsar=1,format=yuva420p,fade=t=out:st=0.3:d=0.2:alpha=1[c];[0:v][c]overlay=0:0:eof_action=pass:enable='lt(t,0.5)'[v]"
-      -map "[v]" -map 0:a?)
-fi
 if [ "$COPY" = 1 ]; then
   ffmpeg -v error -y -i "$IN" -c copy -movflags +faststart "$OUT"
   size=$(stat -c %s "$OUT")
@@ -31,7 +23,7 @@ if [ "$COPY" = 1 ]; then
   echo "remux is $size bytes, over 95 MB: re-encoding" >&2
 fi
 for CRF in 15 17 19 21; do
-  ffmpeg -v error -y -i "$IN" "${FC[@]}" -c:v libx264 -preset slow -crf "$CRF" -maxrate 20M -bufsize 40M \
+  ffmpeg -v error -y -i "$IN" -c:v libx264 -preset slow -crf "$CRF" -maxrate 20M -bufsize 40M \
     -profile:v high -level 4.2 -pix_fmt yuv420p -r 30 -movflags +faststart -c:a aac -b:a 192k -ar 48000 "$OUT"
   size=$(stat -c %s "$OUT")
   echo "crf=$CRF size=$size"

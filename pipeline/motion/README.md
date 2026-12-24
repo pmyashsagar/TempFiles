@@ -12,8 +12,8 @@ Use: `node pipeline/motion/motion.mjs plan.json <in.mp4> <out.mp4>` (about 60 s 
 | `end` | shared end card: notebook, It's My Notebook, itsmynotebook.com | line, sec (3-4) |
 
 Rules
-- Every film: `end`, plus 1-2 of `hook` / `steps` / `number` where the words need a graphic. No more: the drawn style is the star.
-- ORDER: render film + sound -> mux master -> QA -> `motion.mjs` on the master -> cover -> finish_hq.sh. Audio is copied untouched.
+- Every film: `end`, plus 1-2 of `steps` / `number` where the words need a graphic. The `hook` card only if the first scene has no title of its own (normally it has). No more: the drawn style is the star.
+- ORDER: `pipeline/finish_film.sh` runs it at the right moment. Audio is copied untouched. The cover is never part of the video.
 - `at` and `t` come from timeline.json (the spoken word). While a card is up, the engine's captions must not repeat its words: leave those phrases out of cues.json.
 - A card covers y ~440-1150. Put it over a calm moment: no title, face or key drawing behind it (plan that scene as background only).
 - With a `hook` card the film itself draws no title in y 200-700 for those seconds.

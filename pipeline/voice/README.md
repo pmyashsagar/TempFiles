@@ -6,5 +6,7 @@ Realistic narration with Qwen3-TTS 1.7B (Apache-2.0: free, commercial use allowe
 | `setup.sh` | installs everything into `/root/voices` |
 | `say.py` | lines.json (id, v, gap, text, mood) + cast.json -> voice/*.wav, timeline.json (time of every word), voice/report.txt |
 | `align.py` | finds when each script word is spoken; a swallowed word gets a score near 0 |
+| `hear.py` | prints what a listener hears next to the script |
+| `steady.py` | how much the narrator's pitch moves from line to line |
 | `check_sync.py` | measures caption times against the sound of the FINISHED video |
 `narrator-woman` and `narrator-man` are invented voices; no real person was copied. Never add a recording of a real person.

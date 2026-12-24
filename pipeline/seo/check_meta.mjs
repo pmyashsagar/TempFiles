@@ -16,5 +16,5 @@ need(/\b(send|share|tag|save)\b/i.test(m.instagram_caption || ''), 'Instagram: n
 for (const [k, c] of [['instagram_first_comment', m.instagram_first_comment], ['youtube.first_comment', y.first_comment]]) need(/\?/.test(c || '') && c.length <= 200, k + ': one easy question, under 200 characters');
 const same = (a, b) => first(a) && n(first(a)) === n(first(b)); need(!same(m.instagram_caption, m.facebook_description) && !same(m.instagram_caption, y.description) && !same(y.description, m.facebook_description), 'two platforms share the same first line: write each one for its platform (pipeline/seo/PLATFORMS.md)');
 need((y.title || '').length <= 70, 'YouTube title over 70'); need((m.instagram_caption || '').length <= 900, 'Instagram caption over 900'); need((y.tags || []).length >= 4 && (y.tags || []).length <= 8, 'YouTube: 4-8 tags');
-need(!m.carousel, 'no carousels (owner, 2026-12-24): remove meta.carousel'); need(fs.existsSync(D + '/captions.srt'), 'captions.srt missing (pipeline/seo/srt.mjs)');
+need(!m.carousel, 'no carousels (owner, 2026-12-24): remove meta.carousel'); need(m.no_subtitles || fs.existsSync(D + '/captions.srt'), 'captions.srt missing (pipeline/seo/srt.mjs)');
 console.log(bad.length ? 'FIX\n- ' + bad.join('\n- ') : 'SEARCH CHECK OK'); process.exit(bad.length ? 1 : 0);

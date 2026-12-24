@@ -18,5 +18,6 @@ need(!/link in bio|#shorts|utm_/.test(low([y.description, y.first_comment])), 'Y
 need(!/#shorts|utm_|subscribe/.test(low([m.instagram_caption, m.instagram_first_comment])), 'Instagram text has YouTube or Facebook wording'); need(/link in bio/i.test(m.instagram_caption), 'Instagram caption lacks "Link in bio"');
 need(!/link in bio|#shorts|subscribe/.test(low([m.facebook_title, m.facebook_description, m.facebook_first_comment])), 'Facebook text has Instagram or YouTube wording');
 need(B && B.includes(m.slug), 'branch and meta.slug are different videos'); const s = (m.source_url || '').split('/blog/')[1]; need(s && [y.description, m.facebook_first_comment].every(t => (t || '').includes('/blog/' + s)), 'an article link points to another article');
+need((m.qa || {}).passed === true && m.qa.gates === 'ALL GATES OK', 'check_run.mjs has not passed this video');
 if (bad.length) { console.log('MIXED UP, do not post\n- ' + bad.join('\n- ')); process.exit(1); }
 fs.writeFileSync(D + '/posts.json', JSON.stringify(P, null, 1)); console.log('ROUTING OK -> ' + D + '/posts.json (' + Object.entries(P).filter(([, v]) => v).map(([k]) => k).join(', ') + ')' + (srt ? '' : ' WITHOUT subtitles'));
