@@ -45,7 +45,7 @@ Too slow here: impasto (3300), memphis-diorama (2300), paper-lantern original (1
 - Need real footage of the subject: caption-news, newsreel, countdown, city-symphony, visual-investigation, kino-montage, telestrator, news-package
 - Wrong mood or someone else's mark for a private, warm journal: living-screencast, backrooms, dark-keynote, hologram-hud, glass-product, circuit-board, oscilloscope-math, satellite-briefing, lidar-survey, microscope, security-xray, dark-documentary, thermal-camera, scifi-toon
 
-## How to choose (every video, before writing the script)
+## How to choose (every video, step 3: after the script passed its gate, before any drawing)
 1. Write the article's mood in one line and its main picture (a person, object or place).
 2. RANK at least FIVE styles from A (or B when the topic asks for it) not used in the last 5 videos or by today's other video. Score each 0-2: MOOD fit, PICTURE (can this style draw the main picture beautifully?), FRESH (2 = never used, 1 = not in the last 14 days, 0 = recent), SAFE (2 = READY, 1 = measured, 0 = not measured). Rank 1 (the highest) is used, always; a tie goes to the better PICTURE, then the one used longest ago.
 3. Put the ranking, scores and one-line reason in `meta.style_rank` (a list of {style, score, why}), the winner in `meta.style` (the READY name or the folder name).

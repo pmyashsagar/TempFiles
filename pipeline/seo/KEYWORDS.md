@@ -1,7 +1,7 @@
 # Search phrases for the captions (owner, 2026-12-24: "people should get our reel while searching for journaling, writing, gratitude journal etc.")
 
 Taken from YouTube's own search suggestions on 2026-12-24: real searches, in YouTube's order, but no volumes. EVERY RUN: `node pipeline/seo/suggest.mjs "phrase one" "phrase two"` (2-4 phrases close to the article, each in its own quotes) and prefer a phrase that comes back. If it gives no answer, use the table. Read the article first, then choose:
-- `main`: ONE phrase a person would type, true for THIS video. An occasion may be added at the end ("what to write in a diary at Christmas"), so the searched words stay together. It goes in the spoken hook or takeaway, on the cover or hook card, Instagram line 1, YouTube title and line 1, Facebook title.
+- `main`: ONE phrase a person would type, true for THIS video. An occasion may be added at the end ("what to write in a diary at Christmas"), so the searched words stay together. It goes in the spoken hook or takeaway, on the cover or as a small label in the first scene, Instagram line 1, YouTube title and line 1, Facebook title.
 - `topic`: one broad word or phrase from the first column. It goes in the text of every platform, once, in a normal sentence.
 - `also`: 2-4 close phrases, in the text where they fit and in the YouTube tags.
 

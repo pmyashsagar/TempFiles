@@ -13,4 +13,4 @@ Best for: a story with a person in it, humour, then a "do this tonight" list. Fi
 
 Build: copy these files to `<slug>/` (example_film.js -> film.js as a start), the style engine `engine/toon.js` (kept here, MIT) to `<slug>/engine/`, fonts kalam700, caveat600, bricolage800 to `<slug>/fonts/`.
 Render 1080x1920 with `video.mjs` (2150 frames in 2 min on 4 workers), mux, then the Remotion plan with `"look": "ink"` on every card.
-Learned: captions end at the scene cut; nothing rises through the caption area (start at y >= 2300); keep y 215-700 calm under the hook card; end on the first picture so the video loops.
+Learned: captions end at the scene cut; nothing rises through the caption area (start at y >= 2300); the first film still used a Remotion `hook` card; since 2026-12-24 the title belongs in the first scene itself, finished on frame 0, so take `hook` out of the plan; end on the first picture so the video loops.
