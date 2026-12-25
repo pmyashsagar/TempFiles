@@ -1,5 +1,4 @@
 # The habit line (remake)
-**The pictures in sheet.jpg still say "A free habit tracker". Since 2026-12-25 the video no longer says free: the lines below are right.**
 ## Hooks
 - the steal: Copy this one line into your habit tracker, and your busiest day still counts. (9/10)
 - do not: Don't write read more in your habit tracker, write this instead. (8/10)
