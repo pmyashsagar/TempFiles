@@ -6,7 +6,7 @@ export function script(id, lines, endCard) {
   const f = F.find(x => x.id === id), bad = []; if (!f) return [`meta.qa.feature must be one feature of pipeline/site/features.json (${F.map(x => x.id).join(', ')})`];
   const S = lines.flatMap(l => (l.text || '').split(/(?<=[.!?])\s+/)), site = S.filter(s => /my notebook/i.test(s)), ok = f.say.map(n);
   if (!site.length) bad.push('no spoken line names the site'); for (const s of site) if (!ok.includes(n(s))) bad.push(`"${s}" is not a true site line. Say exactly: ${f.say.join(' / ')}`);
-  for (const s of S) if (!ok.includes(n(s)) && PROMISE.test(n(s))) bad.push(`"${s}" promises something that is not on the site`);
+  for (const s of S) if (!ok.includes(n(s)) && PROMISE.test(n(s))) bad.push(`"${s}" promises something that is not on the site`); else if (/\b(for free|a free|writer plan|free (template|tracker|page|notebook|journal|plan|account))\b/.test(n(s))) bad.push(`"${s}": the video never says free, a price or a plan`);
   if (endCard !== undefined && !f.card.map(n).includes(n(endCard))) bad.push(`end card "${endCard}": use exactly "${f.card.join('" / "')}"`);
   return bad;
 }

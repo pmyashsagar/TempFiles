@@ -1,5 +1,5 @@
 {
- "_about": "The ONLY things a video or a post may say are on itsmynotebook.com. From the owner's full feature list (2026-12-25) and the homepage. `proof` = words on the homepage, null = from the owner's list. `say` = the spoken site line, `card` = the end card line, `post` = the words before the plain site link; copied word for word. FREE first. A `writer` feature only when the story is about exactly that thing, and its line always says Writer plan.",
+ "_about": "The ONLY things a video or a post may say are on itsmynotebook.com. From the owner's full feature list (2026-12-25) and the homepage. `proof` = words on the homepage, null = from the owner's list. `say` = the spoken site line, `card` = the end card line, `post` = the words before the plain site link; copied word for word. The VIDEO (voice, end card, any words on screen) shows the feature and never marks it as free, and says no price or plan (owner, 2026-12-25). Only the post text may say free (free features) or Writer plan (writer features): `post` lines have it right.",
  "features": [
   {
    "id": "habit_tracker",
@@ -7,12 +7,10 @@
    "what": "Habit tracker",
    "proof": "Tap a circle. No streaks, no guilt",
    "say": [
-    "There's a free habit tracker at It's My Notebook dot com.",
-    "The free habit tracker is at It's My Notebook dot com."
+    "There's a habit tracker at It's My Notebook dot com."
    ],
    "card": [
-    "A free habit tracker, no streaks",
-    "Your free habit tracker is waiting"
+    "A habit tracker, no streaks"
    ],
    "post": [
     "Free habit tracker, no streaks and no guilt:"
@@ -24,11 +22,10 @@
    "what": "Gratitude template (one page; the 36-page Gratitude Journal is Writer)",
    "proof": "Three good things, however small",
    "say": [
-    "There's a free gratitude page at It's My Notebook dot com.",
-    "The gratitude template is free at It's My Notebook dot com."
+    "There's a gratitude page at It's My Notebook dot com."
    ],
    "card": [
-    "A free gratitude template"
+    "A gratitude page, ready to fill"
    ],
    "post": [
     "Free gratitude template:"
@@ -40,10 +37,10 @@
    "what": "Morning pages template",
    "proof": "Clear your head before the day begins",
    "say": [
-    "There's a free morning page at It's My Notebook dot com."
+    "There's a morning page at It's My Notebook dot com."
    ],
    "card": [
-    "A free morning pages template"
+    "A morning pages template"
    ],
    "post": [
     "Free morning pages template:"
@@ -55,10 +52,10 @@
    "what": "Evening reflection template",
    "proof": "Fifteen gentle templates for gratitude journaling, morning pages, reflection, habits and letters",
    "say": [
-    "There's a free reflection page at It's My Notebook dot com."
+    "There's a reflection page at It's My Notebook dot com."
    ],
    "card": [
-    "A free reflection template"
+    "An evening reflection template"
    ],
    "post": [
     "Free reflection template:"
@@ -70,10 +67,10 @@
    "what": "Writing ideas: cards by category, shuffle, \"Write about this\". General, never promise ideas about one topic",
    "proof": "Gentle prompts for when you don",
    "say": [
-    "There are free writing ideas at It's My Notebook dot com."
+    "There are writing ideas at It's My Notebook dot com."
    ],
    "card": [
-    "Free writing ideas for blank pages"
+    "Writing ideas for blank pages"
    ],
    "post": [
     "Free writing ideas for blank pages:"
@@ -132,11 +129,10 @@
    "what": "First 20,000 words free, no card",
    "proof": "Your first 20,000 words are free",
    "say": [
-    "You can start free at It's My Notebook dot com.",
-    "Your first page is free at It's My Notebook dot com."
+    "Start your first page at It's My Notebook dot com."
    ],
    "card": [
-    "Free for your first 20,000 words"
+    "Start your first page tonight"
    ],
    "post": [
     "Your first 20,000 words are free, no card needed:"
@@ -148,10 +144,10 @@
    "what": "One line a day template",
    "proof": null,
    "say": [
-    "There's a free one line a day page at It's My Notebook dot com."
+    "There's a one line a day page at It's My Notebook dot com."
    ],
    "card": [
-    "A free one line a day page"
+    "A one line a day page"
    ],
    "post": [
     "Free one line a day page:"
@@ -163,10 +159,10 @@
    "what": "Weekly review template",
    "proof": null,
    "say": [
-    "There's a free weekly review page at It's My Notebook dot com."
+    "There's a weekly review page at It's My Notebook dot com."
    ],
    "card": [
-    "A free weekly review page"
+    "A weekly review page"
    ],
    "post": [
     "Free weekly review page:"
@@ -178,10 +174,10 @@
    "what": "Dream log template",
    "proof": null,
    "say": [
-    "There's a free dream log at It's My Notebook dot com."
+    "There's a dream log at It's My Notebook dot com."
    ],
    "card": [
-    "A free dream log"
+    "A dream log for the morning"
    ],
    "post": [
     "Free dream log:"
@@ -193,10 +189,10 @@
    "what": "Unload template, for a full head",
    "proof": null,
    "say": [
-    "There's a free page to unload your head at It's My Notebook dot com."
+    "There's a page to unload your head at It's My Notebook dot com."
    ],
    "card": [
-    "A free page to unload your head"
+    "A page to unload your head"
    ],
    "post": [
     "Free page to unload your head:"
@@ -208,10 +204,10 @@
    "what": "A day out template, for trips and outings",
    "proof": null,
    "say": [
-    "There's a free page for a day out at It's My Notebook dot com."
+    "There's a page for a day out at It's My Notebook dot com."
    ],
    "card": [
-    "A free page for a day out"
+    "A page for a day out"
    ],
    "post": [
     "Free page for a day out:"
@@ -223,10 +219,10 @@
    "what": "Writing sprint timer: 5, 10, 15 or 20 minutes",
    "proof": null,
    "say": [
-    "There's a free writing timer at It's My Notebook dot com."
+    "There's a writing timer at It's My Notebook dot com."
    ],
    "card": [
-    "A free 5 to 20 minute writing timer"
+    "A 5 to 20 minute writing timer"
    ],
    "post": [
     "Free writing timer, 5 to 20 minutes:"
@@ -238,7 +234,7 @@
    "what": "Voice dictation, 24 languages, in Chrome, Edge and Safari only",
    "proof": null,
    "say": [
-    "You can speak your page for free at It's My Notebook dot com."
+    "You can speak your page at It's My Notebook dot com."
    ],
    "card": [
     "Say it out loud, it types for you"
@@ -298,10 +294,10 @@
    "what": "Letter to future me, sealed until a date you pick. WRITER, not free",
    "proof": "Seal a letter today and open it on the day you choose",
    "say": [
-    "Seal a letter to future you, on the Writer plan, at It's My Notebook dot com."
+    "You can seal a letter to future you at It's My Notebook dot com."
    ],
    "card": [
-    "Seal a letter to future you (Writer plan)"
+    "Seal a letter to future you"
    ],
    "post": [
     "Seal a letter to your future self until the day you choose (Writer plan):"
@@ -313,10 +309,10 @@
    "what": "Letters to someone by email, up to 5 a day. WRITER; free to receive",
    "proof": "Send a heartfelt letter by email",
    "say": [
-    "You can send it as a sealed letter, on the Writer plan, at It's My Notebook dot com."
+    "You can send it as a sealed letter at It's My Notebook dot com."
    ],
    "card": [
-    "Send a sealed letter (Writer plan)"
+    "Send a sealed letter"
    ],
    "post": [
     "Send someone a sealed letter by email (Writer plan):"
@@ -328,10 +324,10 @@
    "what": "36-page Gratitude Journal: writing, drawing, coloring, maze, word search. WRITER",
    "proof": "A 36-page journal with prompts and small activities",
    "say": [
-    "There's a guided gratitude journal, on the Writer plan, at It's My Notebook dot com."
+    "There's a guided gratitude journal at It's My Notebook dot com."
    ],
    "card": [
-    "A 36-page gratitude journal (Writer plan)"
+    "A 36-page gratitude journal"
    ],
    "post": [
     "Guided 36-page gratitude journal (Writer plan):"
@@ -343,10 +339,10 @@
    "what": "Happiness Tree. WRITER",
    "proof": "Plant a leaf for every good moment",
    "say": [
-    "You can grow a Happiness Tree, on the Writer plan, at It's My Notebook dot com."
+    "You can grow a Happiness Tree at It's My Notebook dot com."
    ],
    "card": [
-    "Grow a Happiness Tree (Writer plan)"
+    "Grow a Happiness Tree"
    ],
    "post": [
     "Grow a Happiness Tree from good moments (Writer plan):"
