@@ -37,4 +37,4 @@ hook room > read more tower > lunch > shrinking book > Wednesday night > the wee
 - Wednesday: "Wed 6: Small. Late finish. Glad the small version exists."
 - small counts: ""Small" counts. Mark it with pride, or give it its own symbol"
 - empty box: "if a box stays empty? Leave it, and mark the next one."
-- free habit tracker: on the homepage, features.json habit_tracker
+- habit tracker: on the homepage, features.json habit_tracker
