@@ -2492,5 +2492,43 @@
   "status": "considered",
   "date": "2026-12-24",
   "pick": "VIDEO PICK 3/10: moment 0, tonight 2, bridge 0, hook 1, send 0 (utility)"
+ },
+ "thank-you-notes-for-kids": {
+  "status": "staged",
+  "date": "2026-12-25",
+  "order": 1,
+  "style": "crayon-book",
+  "voice": "Serena",
+  "topic_type": "utility",
+  "hook_type": "steal",
+  "seo": {
+   "main": "how to write a thank you note",
+   "topic": "writing"
+  },
+  "length_s": 76.0,
+  "pick": "VIDEO PICK 10/10: moment 2, tonight 2, bridge 2, hook 2, send 2",
+  "branch": "v-20261225-thank-you-notes-for-kids",
+  "instagram": {
+   "status": "attempted",
+   "at": "2026-12-25T01:56:00Z"
+  },
+  "youtube": {
+   "status": "attempted",
+   "at": "2026-12-25T01:56:00Z"
+  },
+  "facebook": {
+   "status": "attempted",
+   "at": "2026-12-25T01:56:00Z"
+  }
+ },
+ "robert-burns-commonplace-book": {
+  "status": "considered",
+  "date": "2026-12-25",
+  "pick": "VIDEO PICK 6/10: moment 1, tonight 1, bridge 2, hook 1, send 1"
+ },
+ "day-one-vs-journey": {
+  "status": "considered",
+  "date": "2026-12-25",
+  "pick": "VIDEO PICK 3/10: app comparison"
  }
 }
