@@ -9,7 +9,7 @@ Ten steps, in this order. Each has a GATE. Do not start a step before the gate o
 **Always**
 - Free tools only. Firecrawl is off. Films are made only with Lemo Opuscar and Remotion.
 - Facts only from the article.
-- ATTENTION IS THE MOST PRECIOUS THING (owner, 2026-12-25): "Even if we get 10 viewers it should be worth their time." Every line, scene and pause earns its place or goes. There is no length to reach.
+- ATTENTION IS THE MOST PRECIOUS THING (owner, 2026-12-25): "Even if we get 10 viewers it should be worth their time." Every line, scene and pause earns its place or goes. NO time limit, neither shortest nor longest: "if the script can be completed in 20 seconds also its okay and worth", and long enough that the viewer really understands it. The four questions for every script: is it STRAIGHT to the point, does it ENGAGE, does it give VALUE they can use, does it lead them to itsmynotebook.com?
 - NOTHING FALSE ABOUT THE SITE (owner, 2026-12-25: "these are fake claims ... Nothing of this sort is there on itsmynotebook.com"; videos had promised a 7-day starter and first lines for kids). What is on the site = the free features in `pipeline/site/features.json`, nothing else. A list, plan, template or example that stands in a blog article is NOT on the site: use it in the video, never promise it there. The site line, end card line and post line are copied word for word from that file; the checker refuses anything else, also with `--best`.
 - No carousels. No copied real voice. No other creator's work.
 - Two videos on every day with new posts, one at the very least. Finish video 1 up to its last gate before drawing video 2.
@@ -81,7 +81,7 @@ GATE: report has no failed take; hook, start and last line heard right; steady.
 GATE: contact sheet looked at, frame 0 looked at small: would a stranger know what they get? Notes in `meta.qa.looked`.
 
 ## 7. Add the Remotion graphics and finish
-- `plan.json`: `end` always, plus 1-2 of `steps` / `number` where the words need a graphic (pipeline/motion/README.md), `"look": "ink"` for drawn styles. No Remotion `hook` card when the first scene has its own title (it should). No second end card in the film. Write `retime.py` (example: looks/example_oneline/retime.py): it makes plan.json from timeline.json.
+- `plan.json`: `end` always, plus `steps` / `number` only where the words need a graphic (0-2) (pipeline/motion/README.md), `"look": "ink"` for drawn styles. No Remotion `hook` card when the first scene has its own title (it should). No second end card in the film. Write `retime.py` (example: looks/example_oneline/retime.py): it makes plan.json from timeline.json.
 - BEFORE the full render: `node pipeline/motion/try_cards.mjs work/<slug>` lays every card on its scene (30 s). Look: does a card cut a face, title or handwriting? A wrong card found later costs 8 minutes.
 - Words on a card or big on screen: `"caption": false` on that line in lines.json, also after recording. One word that is a title ("Lighter.") goes on its own line for this.
 - `bash pipeline/finish_film.sh work/<slug>` does the rest in order: card times, captions, subtitles, render, music and pen sounds, mix, Remotion, full-quality file, sync and loudness checks. It continues where it stopped.

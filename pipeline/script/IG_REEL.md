@@ -8,7 +8,7 @@ The article's text, the one angle you chose, `seo.main` (the search phrase), the
 ## Settings that replace the skill's own
 | Skill says | We do |
 |---|---|
-| 15-45 s | NO target length: it ends when the value ends. Often 35-60 s. Ceiling: how-to 120 words, story 150 (about 2 words a second with the pauses) |
+| 15-45 s | NO time limit, short or long. 20 s is fine if that says it all; longer is fine if every line earns it. Too short = the viewer does not understand it or cannot do it. Too long = a line could go. (About 2 words a second with the pauses) |
 | hook in 2 s | one sentence, done in 5-7 s, 16 words at most |
 | voice.md, swipe.md | our voice, below; evidence in `pipeline/seo/WHAT_WORKS.md` |
 | nothing below y 1440 | captions sit at y 1480-1670, all other text in y 230-1430 |
