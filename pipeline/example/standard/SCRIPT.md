@@ -18,7 +18,7 @@ But one paragraph, you can do.
 Mark it down. Small counts.
 And an empty box? Leave it, and mark the next one.
 So here's your line. Read two pages after lunch. Busy day, one paragraph.
-There's a habit tracker at It's My Notebook dot com.
+Try the habit tracker at It's My Notebook dot com.
 Write your line tonight, and your busiest day still counts.
 
 ## On-screen text
