@@ -2494,7 +2494,7 @@
   "pick": "VIDEO PICK 3/10: moment 0, tonight 2, bridge 0, hook 1, send 0 (utility)"
  },
  "thank-you-notes-for-kids": {
-  "status": "staged",
+  "status": "posted",
   "date": "2026-12-25",
   "order": 1,
   "style": "crayon-book",
@@ -2509,16 +2509,40 @@
   "pick": "VIDEO PICK 10/10: moment 2, tonight 2, bridge 2, hook 2, send 2",
   "branch": "v-20261225-thank-you-notes-for-kids",
   "instagram": {
-   "status": "attempted",
-   "at": "2026-12-25T01:56:00Z"
+   "status": "PUBLISHED",
+   "at": "2026-12-25T01:56:07Z",
+   "via": "zernio-v2",
+   "post_id": "6b2dccf76ba44b6776b7aa3d",
+   "media_id": "18023332757977157",
+   "permalink": "https://www.instagram.com/reel/DhWpWbOOc_L/",
+   "cover": "sent as thumbnailUrl, not seen (image host blocked)",
+   "metadata_checked": true
   },
   "youtube": {
-   "status": "attempted",
-   "at": "2026-12-25T01:56:00Z"
+   "status": "PUBLISHED",
+   "at": "2026-12-25T01:55:20Z",
+   "via": "zernio-v2",
+   "post_id": "6b2dccfcab7155624ed182d2",
+   "video_id": "GfRibD0CaPU",
+   "url": "https://www.youtube.com/watch?v=GfRibD0CaPU",
+   "ai_label": "containsSyntheticMedia",
+   "thumbnail": "custom thumbnail set (API), not seen",
+   "metadata_checked": true
   },
   "facebook": {
-   "status": "attempted",
-   "at": "2026-12-25T01:56:00Z"
+   "status": "PUBLISHED",
+   "at": "2026-12-25T01:58:11Z",
+   "via": "zapier page_video (post_reel blocked)",
+   "id": "1206425145060723",
+   "url": "https://www.facebook.com/reel/1206425145060723/",
+   "ai_label": "MISSING",
+   "metadata_checked": true
+  },
+  "ig_story": {
+   "status": "posted",
+   "via": "zernio-v2",
+   "post_id": "6b2dcdbbce385a0e7a84c9cc",
+   "media_id": "18138340042675138"
   }
  },
  "robert-burns-commonplace-book": {
