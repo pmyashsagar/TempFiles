@@ -1,135 +1,159 @@
 {
- "slug": "end-of-year-reflection-questions",
- "source_url": "https://itsmynotebook.com/blog/end-of-year-reflection-questions",
- "article_title": "End of Year Reflection Questions: 12 by Feeling",
+ "slug": "new-year-habit-tracker",
+ "source_url": "https://itsmynotebook.com/blog/new-year-habit-tracker",
+ "article_title": "New Year Habit Tracker: Plan Your First Week",
  "cover": "cover.jpg",
  "topic_type": "utility",
  "hook_type": "steal",
  "seo": {
-  "main": "end of year reflection",
-  "topic": "journal",
+  "main": "habit tracker",
+  "topic": "habit",
   "also": [
-   "end of year reflection questions",
-   "new year journal ideas",
-   "journal prompts"
+   "new year habits",
+   "habit tracker journal",
+   "habit tracker ideas"
   ],
-  "spoken": "It's an end of year reflection for tired people."
+  "spoken": "Copy this one line into your habit tracker, and your busiest day still counts."
  },
- "qa": {
-  "pick": "REHEARSAL, one named article. VIDEO PICK 8/10: moment 1 (the feeling you want to walk into January with), tonight 2 (fifteen minutes), bridge 2 (you write the answer), hook 2 (pick a feeling, answer its question), send 1",
-  "start_line": "l05",
-  "hooks": [
-   {
-    "formula": "the steal",
-    "spoken": "Pick a feeling for January, and answer only the question behind its window.",
-    "screen": "Pick a feeling for January",
-    "score": 7,
-    "chosen": true
-   },
-   {
-    "formula": "do not",
-    "spoken": "Do not review your whole year, answer two questions and go to bed.",
-    "screen": "Do not review your year",
-    "score": 6
-   },
-   {
-    "formula": "time collapse",
-    "spoken": "Fifteen minutes from now, this whole year could fit on one page.",
-    "screen": "Your year in 15 minutes",
-    "score": 6
-   }
+ "instagram_caption": "One line for your habit tracker, so your busiest day still counts.\n\nRead two pages\nafter lunch\nbusy day: one paragraph\n\nThe habit, when it happens, and a tiny version. Works for anything: five minutes outside after work, busy day: standing on the step.\n\nMissed a box? Leave it and mark the next one.\n\nSend this to the friend who starts strong every January.\n\nFree habit tracker, no streaks and no guilt: https://itsmynotebook.com (Link in bio)\n\n#habittracker #newyearhabits #journaling #smallhabits",
+ "instagram_first_comment": "What is your habit, and its tiny version? Ours: two pages after lunch, or one paragraph.",
+ "youtube": {
+  "title": "Habit Tracker: The One Line That Survives a Busy Day #Shorts",
+  "description": "A habit tracker works better when each habit is written as one line with three parts: the habit, when it happens, and a tiny version for a packed day.\n\nExample: read two pages after lunch, busy day one paragraph. Lunch happens anyway, so it reminds you. On a late Wednesday you read one paragraph, mark it, and small counts. An empty box? Leave it and mark the next one.\n\nIn the blog article, a whole first week as an example: https://itsmynotebook.com/blog/new-year-habit-tracker\nFree habit tracker, no streaks and no guilt: https://itsmynotebook.com\n\n#habittracker #journaling",
+  "tags": [
+   "habit tracker",
+   "habit tracker journal",
+   "habit tracker ideas",
+   "new year habits",
+   "how to build a habit",
+   "journaling for beginners"
   ],
-  "what_works": "useful thing first (choose, then one question), six copyable questions, a whole page worth a screenshot, planted extra, only ask = the site",
-  "looked": {
-   "frame0": "the whole paper house at night, six lit windows with people, title \"Pick a feeling for January / answer only its question\"; readable at 300 px wide",
-   "scenes": "52 stills over the whole film looked at; fixed: blinking people in frame 0, label on roof snow, trees in close-ups, pencil over the writing, muddy dawn; nothing overlaps now",
-   "voice": "read by the hear.py recogniser (no ears here): hook, start line and last line word for word; the start line was reworded because \"knock on window\" slurred twice; range 4.5 semitones",
-   "cards": "number 15, steps with three ticks, end card: all complete; moved the page down because the steps card first cut the handwriting",
-   "cover": "full size and 216x384: hook, tag, house and brand line readable, nothing cropped or overlapping; not a frame of the opening"
-  },
-  "passed": true,
-  "gates": "ALL GATES OK",
-  "feature": "reflection"
+  "first_comment": "What habit are you starting, and what is its tiny version for a busy day?"
  },
- "style": "lightbox",
+ "facebook_title": "One small line for your January habits",
+ "facebook_description": "A kind way to keep a habit tracker going, even in a busy week.\n\nWrite the habit, when you'll do it, and a tiny version. Read two pages after lunch. Busy day, one paragraph. Both count.\n\nWho would you like to start one small habit with this January?\n\nhttps://itsmynotebook.com\n\n#newyear #habits",
+ "facebook_first_comment": "In the blog article: a whole first week as an example. https://itsmynotebook.com/blog/new-year-habit-tracker?utm_source=facebook&utm_medium=social&utm_campaign=new-year-habit-tracker",
+ "order": 1,
+ "style": "cut-paper",
+ "voice": "Aiden",
+ "extra_voices": {},
  "style_rank": [
   {
-   "style": "lightbox",
+   "style": "cut-paper",
+   "score": 8,
+   "why": "same finished-room paper look as the approved standard; a person, objects that shrink, light that changes; one step behind on fresh"
+  },
+  {
+   "style": "stick-explainer",
    "score": 7,
-   "why": "mood 2 (last quiet evenings of December), picture 2 (a house whose six windows light up, the camera walks into one), fresh 1 (never used itself, but cut-paper night ran on 12-23 and 12-24), safe 2"
+   "why": "quick humour, but thinner rooms"
+  },
+  {
+   "style": "instruction-manual",
+   "score": 6,
+   "why": "numbered parts fit, no feeling"
+  },
+  {
+   "style": "rubber-hose",
+   "score": 6,
+   "why": "playful objects, less calm"
   },
   {
    "style": "oneline",
    "score": 6,
-   "why": "mood 1, picture 1 (no light, weaker windows), fresh 2, safe 2"
-  },
-  {
-   "style": "isometric-picture-book",
-   "score": 6,
-   "why": "mood 1, picture 2 (rooms cut open), fresh 2, safe 1; tie rule: below lightbox anyway"
-  },
-  {
-   "style": "watercolor",
-   "score": 6,
-   "why": "mood 1 (looking back), picture 1 (washes, not rooms), fresh 2, safe 2"
-  },
-  {
-   "style": "silkscreen-poster",
-   "score": 6,
-   "why": "mood 2 (new year), picture 1 (big views, no people), fresh 2, safe 1"
-  },
-  {
-   "style": "riso",
-   "score": 5,
-   "why": "mood 0 (too loud for a tired evening), picture 1, fresh 2, safe 2"
+   "why": "calm, but the shrinking book reads less clearly"
   }
  ],
- "voice": "Serena",
  "voice_rank": [
   {
-   "voice": "Serena",
-   "score": 18,
-   "why": "feeling 5 (gentle, evening), world 5 (home), topic 4 (self-care; the two jokes are soft), fresh 4 (never posted, used in the one-line test film)"
-  },
-  {
-   "voice": "narrator-woman",
-   "score": 16,
-   "why": "feeling 4, world 3 (British, neighbors is American here), topic 4, fresh 5"
-  },
-  {
    "voice": "Aiden",
-   "score": 14,
-   "why": "feeling 4, world 5, topic 5, fresh 0 (narrated the last video, 12-24)"
-  },
-  {
-   "voice": "narrator-man",
-   "score": 12,
-   "why": "feeling 2, world 3, topic 2 (avoid: self-care), fresh 5"
+   "score": 16,
+   "why": "feeling 5 (friendly how-to with humour), world 5, topic 5 (habits); same story as before, so the same storyteller; wins the tie"
   },
   {
    "voice": "Ryan",
+   "score": 16,
+   "why": "feeling 3, world 4, topic 4 (lists with drive), fresh 5"
+  },
+  {
+   "voice": "Serena",
+   "score": 12,
+   "why": "feeling 3, world 5, topic 4, fresh 0 (narrates the other film today)"
+  },
+  {
+   "voice": "narrator-woman",
    "score": 11,
-   "why": "feeling 1 (too driving for tired people), world 3, topic 2, fresh 5"
+   "why": "feeling 2, world 2, topic 2, fresh 5"
+  },
+  {
+   "voice": "narrator-man",
+   "score": 11,
+   "why": "feeling 2, world 2, topic 2, fresh 5"
   }
  ],
- "extra_voices": {},
- "instagram_caption": "End of year reflection when you're too tired to look back on a whole year: pick one feeling, answer one question.\n\nLighter: what can I stop carrying?\nGrateful: who made an ordinary day better?\nProud: what did I finish?\nCurious: what would I learn, even badly?\nConnected: who will I write to?\nRested: what is an easy Tuesday in March?\n\nWrite the answer in your journal and underline one line.\n\nSend this to the friend who says they had \"no time for this year at all\".\n\nFree reflection template: https://itsmynotebook.com (Link in bio)\n\n#journaling #endofyearreflection #journalprompts #newyearjournal",
- "instagram_first_comment": "Which window is yours? Ours: number six. An easy Tuesday, feet up, tea still hot.",
- "youtube": {
-  "title": "End of Year Reflection: 6 Questions, Pick Only One #Shorts",
-  "description": "An end of year reflection does not have to cover the whole year: choose how you want to feel in January, then answer the question that belongs to it.\n\nLighter, grateful, proud, curious, connected or rested. Write the answer in your journal without stopping, read it back and underline one line. Fifteen minutes is enough.\n\nIn the blog article, all 12 questions, two for each feeling: https://itsmynotebook.com/blog/end-of-year-reflection-questions\nFree reflection template: https://itsmynotebook.com\n\n#journaling #endofyearreflection",
-  "tags": [
-   "end of year reflection",
-   "end of year reflection questions",
-   "new year journal ideas",
-   "journal prompts",
-   "year end journal",
-   "journaling for beginners"
+ "qa": {
+  "pick": "Remake asked for by the owner: same article, one idea only (the line with a tiny version)",
+  "start_line": "l03",
+  "hooks": [
+   {
+    "formula": "the steal",
+    "spoken": "Copy this one line into your habit tracker, and your busiest day still counts.",
+    "screen": "Copy this one line",
+    "score": 9,
+    "chosen": true,
+    "why": "length 1, specifics 2, stakes 2, useful first 2, who 2"
+   },
+   {
+    "formula": "do not",
+    "spoken": "Don't write read more in your habit tracker, write this instead.",
+    "screen": "Not \"read more\"",
+    "score": 8,
+    "why": "length 2, specifics 2, stakes 0, useful first 2, who 2"
+   },
+   {
+    "formula": "nobody tells you",
+    "spoken": "Every habit needs a second version, for the day you have no time.",
+    "screen": "Your habit needs a small twin",
+    "score": 7,
+    "why": "length 2, specifics 1, stakes 2, useful first 1, who 1"
+   }
   ],
-  "first_comment": "Lighter, grateful, proud, curious, connected or rested: which one do you want for January?"
- },
- "facebook_title": "Who made an ordinary day better this year?",
- "facebook_description": "A small end of year reflection for the dinner table: one person, one question.\n\nWho made an ordinary day better? What did you finish that you once thought you wouldn't? Who would you still like to write to? Read the answers aloud, and let somebody keep them in a journal for next December.\n\nWho comes to mind first for you?\n\nhttps://itsmynotebook.com\n\n#journaling #familytime",
- "facebook_first_comment": "In the blog article: all 12 questions, two for each feeling. https://itsmynotebook.com/blog/end-of-year-reflection-questions?utm_source=facebook&utm_medium=social&utm_campaign=end-of-year-reflection-questions",
- "order": 1
+  "what_works": "one line to copy tonight, one page worth a screenshot, the busy day pays off the hook",
+  "feature": "habit_tracker",
+  "jobs": {
+   "l01": "hook",
+   "l02": "bridge",
+   "l03": "start",
+   "l04": "step",
+   "l05": "fact",
+   "l06": "step",
+   "l07": "turn",
+   "l08": "example",
+   "l09": "fact",
+   "l10": "fact",
+   "l11": "payoff",
+   "l12": "site",
+   "l13": "ask"
+  },
+  "cut": {
+   "before": 173,
+   "after": 129,
+   "out": [
+    "the ten-minute setup",
+    "two more example habits",
+    "the walk through all seven days",
+    "the day-seven review questions",
+    "the January opening"
+   ]
+  },
+  "looked": {
+   "frame0": "finished room, reader holding the page with three blank strips, title readable small, eyes open",
+   "scenes": "27 frames over the whole film plus stills of every scene; fixed arms over text, bodies over tables, pencil over a label",
+   "cards": "end card sits above the reader, page and seven ticks visible under it",
+   "cover": "separate image, hook and brand readable at full size and small",
+   "voice": "recogniser heard hook, start and last line right; steady, range 4.2 semitones"
+  },
+  "passed": true,
+  "gates": "ALL GATES OK"
+ }
 }

@@ -1,0 +1,103 @@
+[
+ {
+  "id": "l01",
+  "v": "n",
+  "gap": 0.4,
+  "text": "Copy this one line into your habit tracker, and your busiest day still counts.",
+  "mood": "A warm, relaxed friend talking to one person across the kitchen table. Natural conversational tone, steady and even from start to finish, lightly smiling, unhurried.",
+  "take": 1,
+  "caption": false,
+  "seed": 4
+ },
+ {
+  "id": "l02",
+  "v": "n",
+  "gap": 0.75,
+  "text": "The line has three parts.",
+  "mood": "A warm, relaxed friend talking to one person across the kitchen table. Natural conversational tone, steady and even from start to finish, lightly smiling, unhurried.",
+  "take": 1
+ },
+ {
+  "id": "l03",
+  "v": "n",
+  "gap": 0.7,
+  "text": "Part one is the habit. Not read more. Read two pages.",
+  "mood": "A warm, relaxed friend talking to one person across the kitchen table. Natural conversational tone, steady and even from start to finish, lightly smiling, unhurried."
+ },
+ {
+  "id": "l04",
+  "v": "n",
+  "gap": 0.5,
+  "text": "Part two is when. After lunch.",
+  "mood": "A warm, relaxed friend talking to one person across the kitchen table. Natural conversational tone, steady and even from start to finish, lightly smiling, unhurried."
+ },
+ {
+  "id": "l05",
+  "v": "n",
+  "gap": 0.35,
+  "text": "Lunch happens anyway, so lunch reminds you.",
+  "mood": "A warm, relaxed friend talking to one person across the kitchen table. Natural conversational tone, steady and even from start to finish, lightly smiling, unhurried."
+ },
+ {
+  "id": "l06",
+  "v": "n",
+  "gap": 0.5,
+  "text": "Part three is the tiny version. For a packed day, one paragraph.",
+  "mood": "A warm, relaxed friend talking to one person across the kitchen table. Natural conversational tone, steady and even from start to finish, lightly smiling, unhurried.",
+  "take": 1
+ },
+ {
+  "id": "l07",
+  "v": "n",
+  "gap": 0.8,
+  "text": "Let's try your line on a busy day. It's Wednesday, and you finish late. Two pages? Not tonight.",
+  "mood": "A warm, relaxed friend talking to one person across the kitchen table. Natural conversational tone, steady and even from start to finish, lightly smiling, unhurried.",
+  "take": 1,
+  "seed": 5
+ },
+ {
+  "id": "l08",
+  "v": "n",
+  "gap": 0.5,
+  "text": "But one paragraph, you can do.",
+  "mood": "A warm, relaxed friend talking to one person across the kitchen table. Natural conversational tone, steady and even from start to finish, lightly smiling, unhurried."
+ },
+ {
+  "id": "l09",
+  "v": "n",
+  "gap": 0.5,
+  "text": "Mark it down. Small counts.",
+  "mood": "A warm, relaxed friend talking to one person across the kitchen table. Natural conversational tone, steady and even from start to finish, lightly smiling, unhurried."
+ },
+ {
+  "id": "l10",
+  "v": "n",
+  "gap": 0.6,
+  "text": "And an empty box? Leave it, and mark the next one.",
+  "mood": "A warm, relaxed friend talking to one person across the kitchen table. Natural conversational tone, steady and even from start to finish, lightly smiling, unhurried."
+ },
+ {
+  "id": "l11",
+  "v": "n",
+  "gap": 0.7,
+  "text": "So here's your line. Read two pages after lunch. Busy day, one paragraph.",
+  "mood": "A warm, relaxed friend talking to one person across the kitchen table. Natural conversational tone, steady and even from start to finish, lightly smiling, unhurried.",
+  "take": 1,
+  "caption": false
+ },
+ {
+  "id": "l12",
+  "v": "n",
+  "gap": 0.6,
+  "text": "There's a free habit tracker at It's My Notebook dot com.",
+  "mood": "A warm, relaxed friend talking to one person across the kitchen table. Natural conversational tone, steady and even from start to finish, lightly smiling, unhurried.",
+  "take": 1
+ },
+ {
+  "id": "l13",
+  "v": "n",
+  "gap": 0.45,
+  "text": "Write your line tonight, and your busiest day still counts.",
+  "mood": "A warm, relaxed friend talking to one person across the kitchen table. Natural conversational tone, steady and even from start to finish, lightly smiling, unhurried."
+ }
+]

@@ -1,82 +1,39 @@
-# End of year reflection: six windows
-**Corrected 2026-12-25: the film itself still says "The other six questions are at It's My Notebook dot com, with a page to copy". That was FALSE and may never be copied. The lines below are the right version.**
-Written with ig-reel (skill loaded) on the settings of pipeline/script/IG_REEL.md. Angle: choose the feeling first, then answer one question. seo.main: "end of year reflection". Site feature: `reflection` (pipeline/site/features.json).
-
+# The habit line (remake)
 ## Hooks
-1. The steal (choose one, take it): "Pick a feeling for January, and answer only the question behind its window." On screen: "Pick a feeling for January". Length 2, specifics 1, stakes 1, useful words first 2, who it is for 1 = 7. WINNER (something to do and an open question)
-2. Do not: "Do not review your whole year, answer two questions and go to bed." On screen: "Do not review your year". Length 2, specifics 1, stakes 1, useful first 1, who 1 = 6
-3. Time collapse: "Fifteen minutes from now, this whole year could fit on one page." On screen: "Your year in 15 minutes". Length 2, specifics 2, stakes 0, useful first 1, who 1 = 6
+- the steal: Copy this one line into your habit tracker, and your busiest day still counts. (9/10)
+- do not: Don't write read more in your habit tracker, write this instead. (8/10)
+- nobody tells you: Every habit needs a second version, for the day you have no time. (7/10)
+Winner: the steal.
 
 ## Script
-Pick a feeling for January, and answer only the question behind its window.
-
-It's an end of year reflection for tired people.
-You don't need a perfect year.
-You need fifteen minutes.
-
-So let's open window number one. Lighter.
-What are you ready to stop carrying?
-Number two. Grateful.
-Who made an ordinary day better, and how?
-Number three. Proud.
-What did you finish that you once thought you wouldn't?
-Flat-pack wardrobes count.
-
-Has one of them got you yet?
-Halfway there. Three windows to go.
-
-Number four. Curious.
-What would you like to learn, even badly?
-Ukulele. Sorry, neighbors.
-Number five. Connected.
-Who would you like to write to before the year ends?
-You just thought of someone.
-And number six. Rested.
-What would an easy Tuesday look like in March?
-
-That's all six. Screenshot this page.
-Then choose your window. Write the answer. Underline one line.
-That's the feeling you walk into January with.
-There's a free reflection page at It's My Notebook dot com.
-Pick your window tonight.
+Copy this one line into your habit tracker, and your busiest day still counts.
+The line has three parts.
+Part one is the habit. Not read more. Read two pages.
+Part two is when. After lunch.
+Lunch happens anyway, so lunch reminds you.
+Part three is the tiny version. For a packed day, one paragraph.
+Let's try your line on a busy day. It's Wednesday, and you finish late. Two pages? Not tonight.
+But one paragraph, you can do.
+Mark it down. Small counts.
+And an empty box? Leave it, and mark the next one.
+So here's your line. Read two pages after lunch. Busy day, one paragraph.
+There's a free habit tracker at It's My Notebook dot com.
+Write your line tonight, and your busiest day still counts.
 
 ## On-screen text
-- 0 s: Pick a feeling for January / answer only its question; labels Lighter, Grateful, Proud, Curious, Connected, Rested
-- 12 s: 15 minutes (Remotion number)
-- 15-60 s: 1 Lighter, 2 Grateful, 3 Proud, 4 Curious, 5 Connected, 6 Rested (one per window)
-- 65 s: the page: six feelings, six short questions
-- 69 s: Choose a window / Write the answer / Underline one line (Remotion steps)
-- end: It's My Notebook, itsmynotebook.com (Remotion end)
+- hook: Copy this one line / into your habit tracker / your busiest day still counts
+- 1 Read two pages, 2 after lunch, 3 one paragraph
+- Wed; Small counts; leave it; next one
+- the whole line on one page
+- end card
 
 ## Beats
-| s | line | picture | movement |
-|---|---|---|---|
-| 0-6 | l01 | a tall paper house at night, six lit windows, each with its feeling and its person | snow, a frame hops from window to window, then the shutters close on a question mark |
-| 6-10 | l02 | a kitchen: a tired person, a list that runs off the table | the list keeps unrolling |
-| 10-14 | l03-l04 | the list drops, the dial fills to 15 | number card |
-| 14-21.7 | l05-l06 | camera flies to window 1: a hall, a person under a huge sack | the sack comes down, the person floats up on tiptoe |
-| 21.7-27.8 | l07-l08 | window 2: two people at a table | one hands over a steaming cup |
-| 27.8-36.7 | l09-q10 | window 3: a crooked wardrobe | last screw goes in, arms up, the door swings open |
-| 36.7-41.8 | l11-l12 | back out to the house in the snow | the three open windows glow |
-| 41.8-50.8 | l13-q14 | window 4: a ukulele player | bad notes fly, the cat covers its ears |
-| 50.8-58.5 | l15-q16 | window 5: a writer at a desk by lamplight | the letter folds and flies to a window far away that lights up |
-| 58.5-64.8 | l17-l18 | window 6: an armchair, sun, a blossom branch, a calendar | feet up, petals fall, the cat stretches |
-| 64.8-68.7 | l19 | an open notebook on a windowsill with all six questions | the rows arrive one after another, then it holds |
-| 68.7-78.2 | l20, l22 | steps card, then the page with one line | the line is underlined, the sun comes up behind it |
-| 78.2-88.5 | l23-l24 | end card over the opening house | one window glows brighter: loop |
+hook room > read more tower > lunch > shrinking book > Wednesday night > the week page > the line > same room, line filled in
 
-## Facts
-- "Pick a feeling for January": "Pick the feeling you want for January, then answer two questions."
-- answer only one: "Two or three is plenty. Choose a feeling, answer its two questions, and stop while it still feels easy."
-- "You don't need a perfect year": "you do not need a perfect year to answer any of them."
-- fifteen minutes: "write for fifteen minutes, and stop."
-- six feelings (lighter, grateful, proud, curious, connected, rested): the table "If you want to feel..."
-- stop carrying: "What am I ready to stop carrying into next year?"
-- ordinary day better: "Who made an ordinary day better this year, and how?"
-- finish: "What did I finish this year that I once thought I wouldn't?"
-- learn, even badly: "What would I like to learn, even badly, next year?"
-- write to: "Who would I like to write to before the year ends?"
-- easy Tuesday: "What would an easy Tuesday look like in March?"
-- underline one line: "Read it back and underline one line."
-- the feeling you walk in with: "How do I want to walk into January?"
-- wardrobes and ukulele are jokes, not claims
+## Facts (article new-year-habit-tracker)
+- three parts: "each written as an action with its cue", "The smallest version of each one, for a packed day. Two pages becomes one paragraph."
+- lunch reminds you: "It ties the habit to something that already happens: lunch, coffee, the lamp. That cue saves you from having to remember."
+- Wednesday: "Wed 6: Small. Late finish. Glad the small version exists."
+- small counts: ""Small" counts. Mark it with pride, or give it its own symbol"
+- empty box: "if a box stays empty? Leave it, and mark the next one."
+- free habit tracker: on the homepage, features.json habit_tracker
