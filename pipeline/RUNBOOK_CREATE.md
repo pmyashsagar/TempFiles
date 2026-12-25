@@ -8,7 +8,7 @@ Ten steps, in this order. Each has a GATE. Do not start a step before the gate o
 1. STRAIGHT TO THE POINT: every line has to earn its place, no filler, no time limit.
 2. EASY TO FOLLOW: a strong hook, a clear start, and one line explaining why before any story begins.
 3. REAL VALUE: something the viewer can use the same day.
-4. ONLY TRUE CLAIMS: just the features that are really on the homepage.
+4. ONLY TRUE CLAIMS: just the features that are really on the site (`pipeline/site/features.json`).
 5. LEADS TO ITSMYNOTEBOOK.COM: in the voice, on the end card and in every caption.
 6. LOOK AND SOUND: one style per video, one narrator, a second voice only when a real person in the story speaks as "I". The cover is always a separate image.
 7. EVERY DAY THERE ARE NEW BLOGS: two videos from that day's posts, at least one no matter what. Reels and stories, no carousels.
@@ -19,7 +19,7 @@ Ten steps, in this order. Each has a GATE. Do not start a step before the gate o
 - Free tools only. Firecrawl is off. Films are made only with Lemo Opuscar and Remotion.
 - Facts only from the article.
 - ATTENTION IS THE MOST PRECIOUS THING (owner, 2026-12-25): "Even if we get 10 viewers it should be worth their time." Every line, scene and pause earns its place or goes. NO time limit, neither shortest nor longest: "if the script can be completed in 20 seconds also its okay and worth", and long enough that the viewer really understands it. The four questions for every script: is it STRAIGHT to the point, does it ENGAGE, does it give VALUE they can use, does it lead them to itsmynotebook.com?
-- NOTHING FALSE ABOUT THE SITE (owner, 2026-12-25: "these are fake claims ... Nothing of this sort is there on itsmynotebook.com"; videos had promised a 7-day starter and first lines for kids). What is on the site = the free features in `pipeline/site/features.json`, nothing else. A list, plan, template or example that stands in a blog article is NOT on the site: use it in the video, never promise it there. The site line, end card line and post line are copied word for word from that file; the checker refuses anything else, also with `--best`.
+- NOTHING FALSE ABOUT THE SITE (owner, 2026-12-25: "these are fake claims ... Nothing of this sort is there on itsmynotebook.com"; videos had promised a 7-day starter and first lines for kids). What is on the site = the features in `pipeline/site/features.json` (the owner's own list), nothing else; read its `does_not_exist` and `never_say` too. A list, plan, template or example that stands in a blog article is NOT on the site: use it in the video, never promise it there. The site line, end card line and post line are copied word for word from that file; the checker refuses anything else, also with `--best`.
 - No copied real voice. No other creator's work.
 - Two videos on every day with new posts, one at the very least. Finish video 1 up to its last gate before drawing video 2.
 - A gate that fails: fix it, once more, then take the backup in the table at the end.
@@ -45,7 +45,7 @@ Slow jobs: `setsid nohup ... > x.log 2>&1 < /dev/null &`, then poll the log. Aft
 - Take the two highest, different in feeling. Under 7 is still made, with its single most human or useful angle, and may be shorter. Gear, security, backup and app-comparison posts only when nothing scores higher.
 - Every article looked at goes into state: `considered`, or `staged` and later `posted`. At the end `_last_run` = the newest `pubDate` seen.
 
-GATE: scores of all new posts written in `meta.qa.pick`; `meta.qa.feature` = the ONE free feature of features.json that fits this story best (thanks: gratitude; habits: habit_tracker; next year: future_letter; nothing fits: private or free_words).
+GATE: scores of all new posts written in `meta.qa.pick`; `meta.qa.feature` = the ONE feature of features.json that fits this story best (thanks: gratitude; habits: habit_tracker; short on time: one_line or timer; nothing fits: private or free_words). Free ones first; a `writer` one only when the story is about exactly that thing (a letter to your future self: future_letter), and its line says Writer plan.
 
 ## 2. Write the script with ig-reel
 - Search phrase first: `pipeline/seo/KEYWORDS.md` and `node pipeline/seo/suggest.mjs "phrase one" "phrase two"` give `meta.seo` {main, topic, also, spoken}. Read `pipeline/seo/WHAT_WORKS.md`.

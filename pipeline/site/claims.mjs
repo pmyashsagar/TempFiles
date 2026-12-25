@@ -1,9 +1,9 @@
 // Nothing false about the site (owner, 2026-12-25: "these are fake claims ... Nothing of this sort is there on itsmynotebook.com"). Used by check_run.mjs and check_meta.mjs. Returns a list of faults.
 import fs from 'fs';
-const F = JSON.parse(fs.readFileSync(new URL('./features.json', import.meta.url))).features.filter(f => f.plan === 'free'), n = s => (s || '').toLowerCase().replace(/[’']/g, '').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+const F = JSON.parse(fs.readFileSync(new URL('./features.json', import.meta.url))).features.filter(f => f.say.length), n = s => (s || '').toLowerCase().replace(/[’']/g, '').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
 const PROMISE = /\b(starter|starters|course|challenge|printable|pdf|download|worksheet|is waiting|are waiting|ill tell you where|the other (\w+ )?(questions|prompts|lines)|more (prompts|questions|lines|examples) (at|on)|with a page to copy)\b/;
 export function script(id, lines, endCard) {
-  const f = F.find(x => x.id === id), bad = []; if (!f) return [`meta.qa.feature must be one free feature of pipeline/site/features.json (${F.map(x => x.id).join(', ')})`];
+  const f = F.find(x => x.id === id), bad = []; if (!f) return [`meta.qa.feature must be one feature of pipeline/site/features.json (${F.map(x => x.id).join(', ')})`];
   const S = lines.flatMap(l => (l.text || '').split(/(?<=[.!?])\s+/)), site = S.filter(s => /my notebook/i.test(s)), ok = f.say.map(n);
   if (!site.length) bad.push('no spoken line names the site'); for (const s of site) if (!ok.includes(n(s))) bad.push(`"${s}" is not a true site line. Say exactly: ${f.say.join(' / ')}`);
   for (const s of S) if (!ok.includes(n(s)) && PROMISE.test(n(s))) bad.push(`"${s}" promises something that is not on the site`);
