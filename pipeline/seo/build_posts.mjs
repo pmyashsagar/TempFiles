@@ -8,7 +8,7 @@ const P = {
   instagram_story: ig('', [{ type: 'image', url: cover }], { contentType: 'story' }),
   youtube: { content: y.description, tags: y.tags, mediaItems: [{ type: 'video', url: video, thumbnail: cover, ...(srt && { subtitles: [{ url: raw('captions.srt'), language: 'en' }] }) }],
     platforms: [{ platform: 'youtube', accountId: YT, platformOptions: { title: y.title, visibility: 'public', madeForKids: false, containsSyntheticMedia: true, categoryId: '27', defaultLanguage: 'en', firstComment: y.first_comment } }], publishNow: true },
-  facebook: { page_id: '1526608943860835', video_url: video, title: m.facebook_title, description: m.facebook_description, is_ai_generated: true, first_comment: m.facebook_first_comment, dry_run: false },
+  facebook: { page_id: '1526608943860835', video_url: video, title: m.facebook_title, description: m.facebook_description, is_ai_generated: 'true', first_comment: m.facebook_first_comment, dry_run: 'false' },
 };
 const bad = [], need = (ok, t) => { if (!ok) bad.push(t); }, low = o => JSON.stringify(o || '').toLowerCase();
 const texts = { instagram: [m.instagram_caption, m.instagram_first_comment], youtube: [y.title, y.description, y.first_comment], facebook: [m.facebook_title, m.facebook_description, m.facebook_first_comment] };
