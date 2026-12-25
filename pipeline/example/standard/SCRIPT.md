@@ -1,5 +1,6 @@
 # End of year reflection: six windows
-Written with ig-reel (skill loaded) on the settings of pipeline/script/IG_REEL.md. Angle: choose the feeling first, then answer one question. seo.main: "end of year reflection". Site extra: the other six questions and the 15-minute page to copy.
+**Corrected 2026-12-25: the film itself still says "The other six questions are at It's My Notebook dot com, with a page to copy". That was FALSE and may never be copied. The lines below are the right version.**
+Written with ig-reel (skill loaded) on the settings of pipeline/script/IG_REEL.md. Angle: choose the feeling first, then answer one question. seo.main: "end of year reflection". Site feature: `reflection` (pipeline/site/features.json).
 
 ## Hooks
 1. The steal (choose one, take it): "Pick a feeling for January, and answer only the question behind its window." On screen: "Pick a feeling for January". Length 2, specifics 1, stakes 1, useful words first 2, who it is for 1 = 7. WINNER (something to do and an open question)
@@ -22,7 +23,7 @@ What did you finish that you once thought you wouldn't?
 Flat-pack wardrobes count.
 
 Has one of them got you yet?
-Each window hides a second question, too.
+Halfway there. Three windows to go.
 
 Number four. Curious.
 What would you like to learn, even badly?
@@ -36,14 +37,13 @@ What would an easy Tuesday look like in March?
 That's all six. Screenshot this page.
 Then choose your window. Write the answer. Underline one line.
 That's the feeling you walk into January with.
-The other six questions are at It's My Notebook dot com, with a page to copy.
+There's a free reflection page at It's My Notebook dot com.
 Pick your window tonight.
 
 ## On-screen text
 - 0 s: Pick a feeling for January / answer only its question; labels Lighter, Grateful, Proud, Curious, Connected, Rested
 - 12 s: 15 minutes (Remotion number)
 - 15-60 s: 1 Lighter, 2 Grateful, 3 Proud, 4 Curious, 5 Connected, 6 Rested (one per window)
-- 40 s: +1 ? (a second card behind each window)
 - 65 s: the page: six feelings, six short questions
 - 69 s: Choose a window / Write the answer / Underline one line (Remotion steps)
 - end: It's My Notebook, itsmynotebook.com (Remotion end)
@@ -57,7 +57,7 @@ Pick your window tonight.
 | 14-21.7 | l05-l06 | camera flies to window 1: a hall, a person under a huge sack | the sack comes down, the person floats up on tiptoe |
 | 21.7-27.8 | l07-l08 | window 2: two people at a table | one hands over a steaming cup |
 | 27.8-36.7 | l09-q10 | window 3: a crooked wardrobe | last screw goes in, arms up, the door swings open |
-| 36.7-41.8 | l11-l12 | back out to the house in the snow | a second card slides out behind every window |
+| 36.7-41.8 | l11-l12 | back out to the house in the snow | the three open windows glow |
 | 41.8-50.8 | l13-q14 | window 4: a ukulele player | bad notes fly, the cat covers its ears |
 | 50.8-58.5 | l15-q16 | window 5: a writer at a desk by lamplight | the letter folds and flies to a window far away that lights up |
 | 58.5-64.8 | l17-l18 | window 6: an armchair, sun, a blossom branch, a calendar | feet up, petals fall, the cat stretches |
@@ -67,7 +67,7 @@ Pick your window tonight.
 
 ## Facts
 - "Pick a feeling for January": "Pick the feeling you want for January, then answer two questions."
-- answer only one: "Two or three is plenty. Choose a feeling, answer its two questions, and stop while it still feels easy." The film gives the first idea per feeling and says there is a second.
+- answer only one: "Two or three is plenty. Choose a feeling, answer its two questions, and stop while it still feels easy."
 - "You don't need a perfect year": "you do not need a perfect year to answer any of them."
 - fifteen minutes: "write for fifteen minutes, and stop."
 - six feelings (lighter, grateful, proud, curious, connected, rested): the table "If you want to feel..."
@@ -77,8 +77,6 @@ Pick your window tonight.
 - learn, even badly: "What would I like to learn, even badly, next year?"
 - write to: "Who would I like to write to before the year ends?"
 - easy Tuesday: "What would an easy Tuesday look like in March?"
-- a second question behind every window, the other six: 12 questions, two per feeling
 - underline one line: "Read it back and underline one line."
 - the feeling you walk in with: "How do I want to walk into January?"
-- a page to copy: "A 15-minute format you can copy"
 - wardrobes and ukulele are jokes, not claims

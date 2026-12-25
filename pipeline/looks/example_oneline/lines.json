@@ -122,7 +122,7 @@
   "id": "l10",
   "v": "n",
   "gap": 0.9,
-  "text": "Still blank? There's a seven-day starter. I'll tell you where.",
+  "text": "Still blank? Write down the weather. It always counts.",
   "mood": "A warm, relaxed friend talking to one person across the kitchen table in the evening. Natural conversational tone, steady and even from start to finish, lightly smiling, unhurried."
  },
  {
@@ -159,10 +159,10 @@
   "id": "l15",
   "v": "n",
   "gap": 1.5,
-  "text": "The seven-day starter is at It's My Notebook dot com. Copy your first line tonight.",
+  "text": "Your first page is free at It's My Notebook dot com. Copy your first line tonight.",
   "mood": "A warm, relaxed friend talking to one person across the kitchen table in the evening. Natural conversational tone, steady and even from start to finish, lightly smiling, unhurried.",
   "phrases": [
-   "The seven-day starter|is at It's My Notebook dot com.",
+   "Your first page is free|at It's My Notebook dot com.",
    "Copy your first line tonight."
   ]
  }

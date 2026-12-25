@@ -1,5 +1,5 @@
 // Search check before staging: node pipeline/seo/check_meta.mjs <folder with meta.json>   Exit 1 = fix meta.json, then run again.
-import fs from 'fs';
+import fs from 'fs'; import { posts } from '../site/claims.mjs';
 const D = process.argv[2] || '.', m = JSON.parse(fs.readFileSync(D + '/meta.json')), bad = [], S = m.seo || {}, y = m.youtube || {}, n = s => (s || '').toLowerCase().replace(/[’]/g, "'").replace(/\s+/g, ' ');
 const has = (t, k) => n(t).includes(n(k)), tags = t => (t || '').match(/#[\p{L}\p{N}_]+/gu) || [], need = (ok, msg) => { if (!ok) bad.push(msg); }, first = t => (t || '').split('\n')[0], site = 'https://itsmynotebook.com';
 need(S.main && S.topic && (S.also || []).length >= 2, 'seo: {main, topic, also: [2-4 phrases]} missing (pipeline/seo/KEYWORDS.md)');
@@ -17,4 +17,5 @@ for (const [k, c] of [['instagram_first_comment', m.instagram_first_comment], ['
 const same = (a, b) => first(a) && n(first(a)) === n(first(b)); need(!same(m.instagram_caption, m.facebook_description) && !same(m.instagram_caption, y.description) && !same(y.description, m.facebook_description), 'two platforms share the same first line: write each one for its platform (pipeline/seo/PLATFORMS.md)');
 need((y.title || '').length <= 70, 'YouTube title over 70'); need((m.instagram_caption || '').length <= 900, 'Instagram caption over 900'); need((y.tags || []).length >= 4 && (y.tags || []).length <= 8, 'YouTube: 4-8 tags');
 need(!m.carousel, 'no carousels (owner, 2026-12-24): remove meta.carousel'); need(m.no_subtitles || fs.existsSync(D + '/captions.srt'), 'captions.srt missing (pipeline/seo/srt.mjs)');
+bad.push(...posts(m).map(b => 'SITE CLAIM ' + b));
 console.log(bad.length ? 'FIX\n- ' + bad.join('\n- ') : 'SEARCH CHECK OK'); process.exit(bad.length ? 1 : 0);

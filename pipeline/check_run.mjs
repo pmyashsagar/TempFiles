@@ -1,6 +1,6 @@
 // The gates: node pipeline/check_run.mjs <film folder> script | cast | video      Exit 1 = fix it before the next step.
 // script = step 2, cast = steps 3-4, video = steps 2-8 together; only "video" with no fault writes meta.qa.passed = true. It cannot see or hear: LOOK and LISTEN too (meta.qa.looked).
-import fs from 'fs'; import path from 'path'; import { spawnSync } from 'child_process'; import { fileURLToPath } from 'url';
+import fs from 'fs'; import path from 'path'; import { spawnSync } from 'child_process'; import { fileURLToPath } from 'url'; import { script as claims } from './site/claims.mjs';
 const [, , D, STEP = 'video'] = process.argv, P = path.dirname(fileURLToPath(import.meta.url)), f = n => path.join(D, n), has = n => fs.existsSync(f(n)) && fs.statSync(f(n)).size > 0;
 const J = n => { try { return JSON.parse(fs.readFileSync(f(n))); } catch { return null; } }, T = n => has(n) ? fs.readFileSync(f(n), 'utf8') : '';
 if (!['script', 'cast', 'video'].includes(STEP)) { console.log('steps: script, cast, video'); process.exit(2); }
@@ -10,7 +10,7 @@ const run = (c, a) => { const r = spawnSync(c, a, { encoding: 'utf8', maxBuffer:
 const top = (list, key, name) => Array.isArray(list) && list.length && Math.max(...list.map(x => +x.score)) === +(list.find(x => x[key] === name) || {}).score;
 
 function script() {
-  need(1, /https:\/\/itsmynotebook\.com\/blog\//.test(m.source_url || ''), 'meta.source_url missing'); need(1, q.pick, 'meta.qa.pick (scores) missing'); need(1, (q.site_reason || '').length > 20, 'meta.qa.site_reason: the extra on the site, and where');
+  need(1, /https:\/\/itsmynotebook\.com\/blog\//.test(m.source_url || ''), 'meta.source_url missing'); need(1, q.pick, 'meta.qa.pick (scores) missing'); 
   const S = T('SCRIPT.md'), F = flat(S); need(2, S, 'SCRIPT.md missing (pipeline/script/IG_REEL.md)');
   for (const h of ['Hooks', 'Script', 'On-screen text', 'Beats', 'Facts']) need(2, new RegExp('^## ' + h, 'm').test(S), `SCRIPT.md has no "## ${h}"`);
   need(2, L.length > 4, 'lines.json missing or too short'); if (!L.length) return;
@@ -24,6 +24,7 @@ function script() {
   L.slice(1).forEach(l => need(2, !/^(one|two|three|four|five|six|seven)\.(\s|$)/i.test(l.text), `${l.id}: a bare number, say "Number two."`));
   const words = L.reduce((a, l) => a + nw(l.text), 0); need(2, words <= 175, `${words} words is over 90 s with the pauses (at most 175)`); if (words < 100) note.push(`${words} words: a short video (fine only for a thin article)`);
   need(2, L.slice(-2).some(l => /my notebook dot com/i.test((l.say || '') + l.text)), 'the ending does not say the address'); const key = w => w.length > 3, hw = new Set(flat(L[0].text).split(' ').filter(key)); need(2, L.slice(-3).some(l => flat(l.text).split(' ').some(w => hw.has(w))), 'the ending does not use a word of the hook');
+  for (const b of claims(q.feature, L)) need(2, false, 'SITE CLAIM ' + b);
   const S2 = m.seo || {}; need(2, S2.main && flat(L.map(l => l.text).join(' ')).includes(flat(S2.main)), 'seo.main is never spoken');
 }
 function cast() {
@@ -37,7 +38,7 @@ function cast() {
 function video() {
   const tl = J('timeline.json'), X = (tl || {}).lines || []; need(5, X.length === L.length && L.length, 'timeline.json does not match lines.json: record again');
   if (X.length) { need(5, X[0].t1 <= 7.5, `the hook ends at ${X[0].t1.toFixed(1)} s (7 at most)`); const s = X.find(l => l.id === q.start_line); if (s) need(5, s.t0 >= 7 && s.t0 <= 20, `the story starts at ${s.t0.toFixed(1)} s (7-20)`); X.forEach((l, i) => need(5, flat(l.text) === flat((L[i] || {}).text), `${l.id}: recorded text is not the script text`)); }
-  const plan = J('plan.json') || [], cards = plan.map(c => c.card); need(7, cards.filter(c => c === 'end').length === 1 && cards.length >= 2 && cards.length <= 4, 'plan.json: one end card and 1-3 others'); need(7, !cards.includes('hook') || q.hook_card, 'Remotion hook card: the first scene should have its own title (or say why in meta.qa.hook_card)');
+  const plan = J('plan.json') || [], cards = plan.map(c => c.card); need(7, cards.filter(c => c === 'end').length === 1 && cards.length >= 2 && cards.length <= 4, 'plan.json: one end card and 1-3 others'); { const e = plan.find(c => c.card === 'end'); if (e) for (const b of claims(q.feature, L, (e.props || {}).line || '')) if (/^end card/.test(b)) need(7, false, 'SITE CLAIM ' + b); } need(7, !cards.includes('hook') || q.hook_card, 'Remotion hook card: the first scene should have its own title (or say why in meta.qa.hook_card)');
   need(7, has('video.mp4'), 'video.mp4 missing'); need(7, /PASS/.test(T('sync.txt')) || m.no_subtitles, 'sync.txt lacks PASS (pipeline/finish_film.sh)'); if (!has('video.mp4')) return;
   const V = f('video.mp4'), i = JSON.parse(run('ffprobe', ['-v', 'error', '-show_entries', 'format=duration,size:stream=codec_type,width,height', '-of', 'json', V]) || '{}'), v = (i.streams || []).find(s => s.width) || {}, d = +(i.format || {}).duration;
   need(7, v.width === 1080 && v.height === 1920 && (i.streams || []).some(s => s.codec_type === 'audio'), 'not 1080x1920 with sound'); need(7, d <= 90 && d >= 35, `length ${d} s`); if (d < 50) note.push(`${d.toFixed(0)} s: shorter than usual`); need(7, +i.format.size < 95e6 && +i.format.size > 3e6, `size ${i.format.size}`);
@@ -49,7 +50,7 @@ function video() {
   const c = run('node', [path.join(P, 'seo/check_meta.mjs'), D]); need(8, /SEARCH CHECK OK/.test(c), 'texts: ' + c.trim().replace(/\n/g, ' '));
 }
 script(); if (STEP !== 'script') cast(); if (STEP === 'video') video();
-const hard = bad.filter(b => /^step [78]:|OPENS ON THE COVER|does not match lines|recorded text|site_reason|source_url|not in SCRIPT|"## Facts"/.test(b)), best = STEP === 'video' && process.argv.includes('--best') && bad.length && !hard.length;   // --best: only when nothing else passed that day
+const hard = bad.filter(b => /^step [78]:|OPENS ON THE COVER|does not match lines|recorded text|SITE CLAIM|source_url|not in SCRIPT|"## Facts"/.test(b)), best = STEP === 'video' && process.argv.includes('--best') && bad.length && !hard.length;   // --best: only when nothing else passed that day
 if (STEP === 'video' && m.qa) { m.qa.passed = !bad.length || !!best; m.qa.gates = best ? 'BEST OF THE DAY, missed: ' + bad.join(' | ') : bad.length ? bad : 'ALL GATES OK'; fs.writeFileSync(f('meta.json'), JSON.stringify(m, null, 1)); }
 note.forEach(n => console.log('note: ' + n)); if (best) { console.log('BEST OF THE DAY, missed:\n- ' + bad.join('\n- ')); process.exit(0); }
 console.log(bad.length ? `NOT YET (${bad.length})\n- ` + bad.join('\n- ') : { script: 'SCRIPT OK', cast: 'CAST OK', video: 'ALL GATES OK' }[STEP]); process.exit(bad.length ? 1 : 0);

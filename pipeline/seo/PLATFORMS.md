@@ -11,19 +11,19 @@ What decides reach is how people react (watch, send, save, choose to view). Meta
 - Line 1 (all a viewer sees before "more"): `main`, at most 125 characters, with a feeling or a problem in it.
 - 2-4 short lines worth saving (the steps, not a summary of the video).
 - ONE ask, naming a person: "Send this to the friend who bought a journal and never opened it". Use "Save this" only for a template or a checklist.
-- Link line. Hashtags 3-5: 1 broad, 2 topic, 1-2 exact.
+- Link line: the bare link, or a `post` line of the feature (pipeline/site/features.json) + link + (Link in bio). Hashtags 3-5: 1 broad, 2 topic, 1-2 exact.
 - `instagram_first_comment`: a question that can be answered in under 5 words, with our own true-to-the-video example answer ("Mine: 'Rain, soup, Dad singing.'"). Written as the notebook, never as an invented person or customer.
 - AI label: `isAiGenerated: true` ALWAYS (realistic AI voice). Since 2026-12-02 Instagram stops recommending unlabelled realistic AI video or audio; Meta says the label itself does not lower reach.
 
 ## YouTube Shorts: made to be FOUND
 - Title: `main` first, then the number or the payoff, 40-60 characters before #Shorts. A question or how-to, no riddle.
-- Description: line 1 = `main` in a full sentence; 2-3 useful sentences; plain links; 2-3 hashtags. Tags 4-8. `captions.srt`. Category 27, language en, AI label.
+- Description: line 1 = `main` in a full sentence; 2-3 useful sentences; plain links (site: bare or with the feature's `post` line; article: "In the blog article: ..."); 2-3 hashtags. Tags 4-8. `captions.srt`. Category 27, language en, AI label.
 - `youtube.first_comment`: the same kind of short question, worded differently.
 
 ## Facebook: made to be SHARED with family
 - Title: warm and concrete, about people (family, letters, memories, "do you remember"), at most 60 characters, `main` in the title or line 1.
 - Text: 2-4 sentences like a message to a friend, ending with a question or "Share this with whoever hosts Christmas". Only the plain https://itsmynotebook.com line as a link, 2-3 hashtags.
-- `facebook_first_comment`: what they get + the tracked article link. Links in the caption are said to lower reach; in the comment the link costs nothing.
+- `facebook_first_comment`: "In the blog article: what it holds" + the tracked article link. Links in the caption are said to lower reach; in the comment the link costs nothing.
 - AI label on.
 
 ## What makes videos travel

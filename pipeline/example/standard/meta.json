@@ -17,7 +17,6 @@
  },
  "qa": {
   "pick": "REHEARSAL, one named article. VIDEO PICK 8/10: moment 1 (the feeling you want to walk into January with), tonight 2 (fifteen minutes), bridge 2 (you write the answer), hook 2 (pick a feeling, answer its question), send 1",
-  "site_reason": "The other six questions (12 in all, two per feeling) and the 15-minute format to copy, minute by minute, both in the article. Planted mid-video, given in the last lines.",
   "start_line": "l05",
   "hooks": [
    {
@@ -49,7 +48,8 @@
    "cover": "full size and 216x384: hook, tag, house and brand line readable, nothing cropped or overlapping; not a frame of the opening"
   },
   "passed": true,
-  "gates": "ALL GATES OK"
+  "gates": "ALL GATES OK",
+  "feature": "reflection"
  },
  "style": "lightbox",
  "style_rank": [
@@ -113,11 +113,11 @@
   }
  ],
  "extra_voices": {},
- "instagram_caption": "End of year reflection when you're too tired to look back on a whole year: pick one feeling, answer one question.\n\nLighter: what can I stop carrying?\nGrateful: who made an ordinary day better?\nProud: what did I finish?\nCurious: what would I learn, even badly?\nConnected: who will I write to?\nRested: what is an easy Tuesday in March?\n\nWrite the answer in your journal and underline one line.\n\nSend this to the friend who says they had \"no time for this year at all\".\n\nSix more questions and a 15-minute page to copy: https://itsmynotebook.com (Link in bio)\n\n#journaling #endofyearreflection #journalprompts #newyearjournal",
+ "instagram_caption": "End of year reflection when you're too tired to look back on a whole year: pick one feeling, answer one question.\n\nLighter: what can I stop carrying?\nGrateful: who made an ordinary day better?\nProud: what did I finish?\nCurious: what would I learn, even badly?\nConnected: who will I write to?\nRested: what is an easy Tuesday in March?\n\nWrite the answer in your journal and underline one line.\n\nSend this to the friend who says they had \"no time for this year at all\".\n\nFree reflection template: https://itsmynotebook.com (Link in bio)\n\n#journaling #endofyearreflection #journalprompts #newyearjournal",
  "instagram_first_comment": "Which window is yours? Ours: number six. An easy Tuesday, feet up, tea still hot.",
  "youtube": {
   "title": "End of Year Reflection: 6 Questions, Pick Only One #Shorts",
-  "description": "An end of year reflection does not have to cover the whole year: choose how you want to feel in January, then answer the question that belongs to it.\n\nLighter, grateful, proud, curious, connected or rested. Write the answer in your journal without stopping, read it back and underline one line. Fifteen minutes is enough.\n\nAll 12 end of year reflection questions, two for each feeling, with a 15-minute page to copy: https://itsmynotebook.com/blog/end-of-year-reflection-questions\nWrite yours online, private and encrypted: https://itsmynotebook.com\n\n#journaling #endofyearreflection",
+  "description": "An end of year reflection does not have to cover the whole year: choose how you want to feel in January, then answer the question that belongs to it.\n\nLighter, grateful, proud, curious, connected or rested. Write the answer in your journal without stopping, read it back and underline one line. Fifteen minutes is enough.\n\nIn the blog article, all 12 questions, two for each feeling: https://itsmynotebook.com/blog/end-of-year-reflection-questions\nFree reflection template: https://itsmynotebook.com\n\n#journaling #endofyearreflection",
   "tags": [
    "end of year reflection",
    "end of year reflection questions",
@@ -129,7 +129,7 @@
   "first_comment": "Lighter, grateful, proud, curious, connected or rested: which one do you want for January?"
  },
  "facebook_title": "Who made an ordinary day better this year?",
- "facebook_description": "A small end of year reflection for the dinner table: one person, one question.\n\nWho made an ordinary day better? What did you finish that you once thought you wouldn't? Who would you still like to write to? Read the answers aloud, and let somebody keep them in a journal for next December.\n\nWho comes to mind first for you?\n\nSix more questions are waiting at https://itsmynotebook.com\n\n#journaling #familytime",
- "facebook_first_comment": "All 12 questions, two for each feeling, and a 15-minute page to copy: https://itsmynotebook.com/blog/end-of-year-reflection-questions?utm_source=facebook&utm_medium=social&utm_campaign=end-of-year-reflection-questions",
+ "facebook_description": "A small end of year reflection for the dinner table: one person, one question.\n\nWho made an ordinary day better? What did you finish that you once thought you wouldn't? Who would you still like to write to? Read the answers aloud, and let somebody keep them in a journal for next December.\n\nWho comes to mind first for you?\n\nhttps://itsmynotebook.com\n\n#journaling #familytime",
+ "facebook_first_comment": "In the blog article: all 12 questions, two for each feeling. https://itsmynotebook.com/blog/end-of-year-reflection-questions?utm_source=facebook&utm_medium=social&utm_campaign=end-of-year-reflection-questions",
  "order": 1
 }

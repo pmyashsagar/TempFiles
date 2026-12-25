@@ -1,0 +1,196 @@
+{
+ "_about": "The ONLY things a video or a post may say are on itsmynotebook.com. Taken from the homepage 2026-12-25. `proof` = words on the homepage. `say` = the spoken site line, `card` = the end card line, `post` = the words before the plain site link. Copied word for word. Paid ones are not for endings.",
+ "features": [
+  {
+   "id": "habit_tracker",
+   "plan": "free",
+   "what": "Habit tracker",
+   "proof": "Tap a circle. No streaks, no guilt",
+   "say": [
+    "There's a free habit tracker at It's My Notebook dot com.",
+    "The free habit tracker is at It's My Notebook dot com."
+   ],
+   "card": [
+    "A free habit tracker, no streaks",
+    "Your free habit tracker is waiting"
+   ],
+   "post": [
+    "Free habit tracker, no streaks and no guilt:"
+   ]
+  },
+  {
+   "id": "gratitude",
+   "plan": "free",
+   "what": "Gratitude template",
+   "proof": "Three good things, however small",
+   "say": [
+    "There's a free gratitude page at It's My Notebook dot com.",
+    "The gratitude template is free at It's My Notebook dot com."
+   ],
+   "card": [
+    "A free gratitude template"
+   ],
+   "post": [
+    "Free gratitude template:"
+   ]
+  },
+  {
+   "id": "morning_pages",
+   "plan": "free",
+   "what": "Morning pages template",
+   "proof": "Clear your head before the day begins",
+   "say": [
+    "There's a free morning page at It's My Notebook dot com."
+   ],
+   "card": [
+    "A free morning pages template"
+   ],
+   "post": [
+    "Free morning pages template:"
+   ]
+  },
+  {
+   "id": "future_letter",
+   "plan": "free",
+   "what": "Letter to your future self, sealed until a day you pick",
+   "proof": "Seal a letter today and open it on the day you choose",
+   "say": [
+    "You can seal a letter to future you at It's My Notebook dot com."
+   ],
+   "card": [
+    "Seal a letter to future you"
+   ],
+   "post": [
+    "Write a letter to your future self and seal it until the day you choose:"
+   ]
+  },
+  {
+   "id": "reflection",
+   "plan": "free",
+   "what": "Reflection template",
+   "proof": "Fifteen gentle templates for gratitude journaling, morning pages, reflection, habits and letters",
+   "say": [
+    "There's a free reflection page at It's My Notebook dot com."
+   ],
+   "card": [
+    "A free reflection template"
+   ],
+   "post": [
+    "Free reflection template:"
+   ]
+  },
+  {
+   "id": "writing_ideas",
+   "plan": "free",
+   "what": "Writing ideas (gentle prompts, not about one topic)",
+   "proof": "Gentle prompts for when you don",
+   "say": [
+    "There are free writing ideas at It's My Notebook dot com."
+   ],
+   "card": [
+    "Free writing ideas for blank pages"
+   ],
+   "post": [
+    "Free writing ideas for blank pages:"
+   ]
+  },
+  {
+   "id": "private",
+   "plan": "free",
+   "what": "Encrypted on your device, no AI",
+   "proof": "Every page is encrypted on your device before it is saved",
+   "say": [
+    "Keep it private, at It's My Notebook dot com.",
+    "And keep yours private, at It's My Notebook dot com.",
+    "Write yours in private at It's My Notebook dot com."
+   ],
+   "card": [
+    "Private. Encrypted. No AI."
+   ],
+   "post": [
+    "Write yours in private, encrypted, with no AI:"
+   ]
+  },
+  {
+   "id": "notebooks",
+   "plan": "free",
+   "what": "Separate notebooks, each with its own cover",
+   "proof": "Separate notebooks for journals, trips or a book, each with its own cover",
+   "say": [
+    "Give it its own notebook at It's My Notebook dot com."
+   ],
+   "card": [
+    "A notebook for every story"
+   ],
+   "post": [
+    "Give it its own private notebook:"
+   ]
+  },
+  {
+   "id": "timeline",
+   "plan": "free",
+   "what": "Timeline and calendar of your writing days",
+   "proof": "See your writing days, revisit memories",
+   "say": [
+    "Your pages stay on one calm timeline at It's My Notebook dot com."
+   ],
+   "card": [
+    "See your days on a calm timeline"
+   ],
+   "post": [
+    "Keep your pages on one private timeline:"
+   ]
+  },
+  {
+   "id": "free_words",
+   "plan": "free",
+   "what": "First 20,000 words free, no card",
+   "proof": "Your first 20,000 words are free",
+   "say": [
+    "You can start free at It's My Notebook dot com.",
+    "Your first page is free at It's My Notebook dot com."
+   ],
+   "card": [
+    "Free for your first 20,000 words"
+   ],
+   "post": [
+    "Your first 20,000 words are free, no card needed:"
+   ]
+  },
+  {
+   "id": "guided_gratitude",
+   "plan": "paid",
+   "what": "36-page guided gratitude journal (Writer plan)",
+   "proof": "A 36-page journal with prompts and small activities",
+   "say": [],
+   "card": [],
+   "post": []
+  },
+  {
+   "id": "happiness_tree",
+   "plan": "paid",
+   "what": "Happiness Tree (Writer plan)",
+   "proof": "Plant a leaf for every good moment",
+   "say": [],
+   "card": [],
+   "post": []
+  },
+  {
+   "id": "letters_by_email",
+   "plan": "paid",
+   "what": "Letters to someone by email (Writer plan)",
+   "proof": "Send a heartfelt letter by email",
+   "say": [],
+   "card": [],
+   "post": []
+  }
+ ],
+ "does_not_exist": [
+  "7-day starter, course, challenge or plan",
+  "prompts, starters or templates for kids",
+  "lists of questions, opening lines or example letters as a product feature (they are only text inside a blog article)",
+  "PDF, printable or download (homepage: coming soon)",
+  "phone app in a store",
+  "AI of any kind"
+ ]
+}

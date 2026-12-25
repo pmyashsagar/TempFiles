@@ -8,7 +8,8 @@ Ten steps, in this order. Each has a GATE. Do not start a step before the gate o
 
 **Always**
 - Free tools only. Firecrawl is off. Films are made only with Lemo Opuscar and Remotion.
-- Facts only from the article. About the product, only what the site says (private, encrypted in the browser with your own passphrase, no AI).
+- Facts only from the article.
+- NOTHING FALSE ABOUT THE SITE (owner, 2026-12-25: "these are fake claims ... Nothing of this sort is there on itsmynotebook.com"; videos had promised a 7-day starter and first lines for kids). What is on the site = the free features in `pipeline/site/features.json`, nothing else. A list, plan, template or example that stands in a blog article is NOT on the site: use it in the video, never promise it there. The site line, end card line and post line are copied word for word from that file; the checker refuses anything else, also with `--best`.
 - No carousels. No copied real voice. No other creator's work.
 - Two videos on every day with new posts, one at the very least. Finish video 1 up to its last gate before drawing video 2.
 - A gate that fails: fix it, once more, then take the backup in the table at the end.
@@ -21,7 +22,8 @@ Ten steps, in this order. Each has a GATE. Do not start a step before the gate o
 3. `cd lib && npm install && python3 -m venv .venv && .venv/bin/pip install -r requirements.txt -r requirements-voice.txt -r requirements-music.txt`.
 4. `. pipeline/env.sh` at the start of EVERY command (it sets LIB and PATH; settings are lost between commands).
 5. ffmpeg 7: `uv venv /root/ffmpeg7/.venv && uv pip install --python /root/ffmpeg7/.venv/bin/python imageio-ffmpeg`, link its binary (imageio_ffmpeg/binaries/ffmpeg-linux-x86_64-*) to /root/ffbin/ffmpeg.
-6. `cd pipeline/motion && npm install`; `cd $LIB && .venv/bin/python core/audio/sampler.py --need <repo>/pipeline/engine/mix_gen.py` (instruments, 1.1 GB, once).
+6. `node pipeline/site/check_features.mjs`: a feature that is GONE is not named today.
+7. `cd pipeline/motion && npm install`; `cd $LIB && .venv/bin/python core/audio/sampler.py --need <repo>/pipeline/engine/mix_gen.py` (instruments, 1.1 GB, once).
 
 Time: about 45 minutes a video, 80-90 for two. A gate stops the next step's RESULT, not useful waiting time: draw scenes while the voice records, write cover and texts while the film renders.
 
@@ -33,7 +35,7 @@ Slow jobs: `setsid nohup ... > x.log 2>&1 < /dev/null &`, then poll the log. Aft
 - Take the two highest, different in feeling. Under 7 is still made, with its single most human or useful angle, and may be shorter. Gear, security, backup and app-comparison posts only when nothing scores higher.
 - Every article looked at goes into state: `considered`, or `staged` and later `posted`. At the end `_last_run` = the newest `pubDate` seen.
 
-GATE: scores of all new posts written in `meta.qa.pick`; the site extra for the ending found in the article.
+GATE: scores of all new posts written in `meta.qa.pick`; `meta.qa.feature` = the ONE free feature of features.json that fits this story best (thanks: gratitude; habits: habit_tracker; next year: future_letter; nothing fits: private or free_words).
 
 ## 2. Write the script with ig-reel
 - Search phrase first: `pipeline/seo/KEYWORDS.md` and `node pipeline/seo/suggest.mjs "phrase one" "phrase two"` give `meta.seo` {main, topic, also, spoken}. Read `pipeline/seo/WHAT_WORKS.md`.

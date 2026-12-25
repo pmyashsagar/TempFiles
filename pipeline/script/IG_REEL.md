@@ -3,7 +3,7 @@ The ig-reel skill writes the WHOLE script, not only the hook (owner, 2026-12-24:
 Method adapted from Jakeschincariol/instagram-agent-skill (MIT).
 
 ## Give it
-The article's text, the one angle you chose, `seo.main` (the search phrase), the one extra that is on the site, and the settings below. It must not ask questions (nobody is there) and must not publish.
+The article's text, the one angle you chose, `seo.main` (the search phrase), the one site feature (`meta.qa.feature`, pipeline/site/features.json), and the settings below. It must not ask questions (nobody is there) and must not publish.
 
 ## Settings that replace the skill's own
 | Skill says | We do |
@@ -22,10 +22,10 @@ A warm friend at the kitchen table, talking to one person ("you"). Contractions,
 | 0-6 s | HOOK | ONE sentence: something to use + a question left open. "Copy one of these five lines, and wait till you see what they turn into." Never the first event of the story |
 | next 5-8 s | BRIDGE | a breath, a new scene, one or two short lines: who it is for, what it costs. "They're for the nights you don't know what to write in a journal." |
 | then | START | say it out loud: "Let's start with number one." / "It begins in 1775, with..." The viewer must know the story has begun |
-| middle | BODY | one idea per beat, a new picture every 3-4 s, a surprise or smile about every 10 s, a second small question near the middle. Items are named in full: "Number two. The small win." Plant the site extra once, in half a sentence |
+| middle | BODY | one idea per beat, a new picture every 3-4 s, a surprise or smile about every 10 s, a second small question near the middle. Items are named in full: "Number two. The small win." |
 | near the end | PAYOFF | answers the hook with the hook's own words: "...they turn into a tiny film of your life" |
-| last line | ASK + LOOP | one ask: the site, address said aloud, with the one extra that is really there. The last sentence repeats a word of the hook: "Copy your first line tonight." |
-The viewer can do one thing tonight. The full answer is in the video; the extra is a bonus, never bait.
+| last line | ASK + LOOP | one ask: the site line, WORD FOR WORD a `say` line of the feature in features.json (its own line, right after a sentence that makes it natural). The last sentence repeats a word of the hook: "Copy your first line tonight." |
+The viewer can do one thing tonight. The full answer is in the video. Never hint at more prompts, questions, plans or templates on the site: they are not there.
 
 ## Do it in this order
 1. THREE hooks from three different formulas (the steal, the loss, time collapse, nobody tells you, do not...). Each: spoken line + on-screen line.
@@ -38,5 +38,5 @@ The viewer can do one thing tonight. The full answer is in the video; the extra 
 
 ## Write it down
 `<film>/SCRIPT.md` with exactly these headings: `## Hooks` (three, scores, winner), `## Script` (every spoken line, in order), `## On-screen text` (time + text, 6 words at most each), `## Beats` (time, line, picture, movement), `## Facts`.
-Then copy the lines unchanged into `lines.json` (ids l01, l02... and q01... for sample lines; `gap` .4-.6 s, .7-.8 before the bridge and the start). In `meta.json`: `qa.hooks` = [{"formula","spoken","screen","score","chosen":true on one}], `qa.start_line` = the id that starts the story, `qa.site_reason` = the extra and where it is on the site.
+Then copy the lines unchanged into `lines.json` (ids l01, l02... and q01... for sample lines; `gap` .4-.6 s, .7-.8 before the bridge and the start). In `meta.json`: `qa.hooks` = [{"formula","spoken","screen","score","chosen":true on one}], `qa.start_line` = the id that starts the story, `qa.feature` = the id in features.json.
 GATE: `node pipeline/check_run.mjs <film> script` says SCRIPT OK. Nothing is recorded or drawn before that.
