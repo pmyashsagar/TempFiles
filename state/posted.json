@@ -17,7 +17,7 @@
    "post_id": "1470896674442200"
   }
  },
- "_last_run": "2026-12-24T00:57:18Z",
+ "_last_run": "2026-12-25T00:58:05Z",
  "december-journaling-prompts": {
   "status": "considered",
   "date": "2026-11-27"
@@ -2507,7 +2507,7 @@
   },
   "length_s": 76.0,
   "pick": "VIDEO PICK 10/10: moment 2, tonight 2, bridge 2, hook 2, send 2",
-  "branch": "v-20261225-thank-you-notes-for-kids",
+  "branch": "v-20261225-thank-you-notes-for-kids (not deleted)",
   "instagram": {
    "status": "PUBLISHED",
    "at": "2026-12-25T01:56:07Z",
@@ -2556,7 +2556,7 @@
   "pick": "VIDEO PICK 3/10: app comparison"
  },
  "new-year-habit-tracker": {
-  "status": "staged",
+  "status": "posted",
   "date": "2026-12-25",
   "order": 2,
   "style": "riso",
@@ -2569,18 +2569,41 @@
   },
   "length_s": 75.4,
   "pick": "VIDEO PICK 8/10: moment 1, tonight 2, bridge 2, hook 2, send 1",
-  "branch": "v-20261225-new-year-habit-tracker",
+  "branch": "v-20261225-new-year-habit-tracker (not deleted)",
   "instagram": {
-   "status": "attempted",
-   "at": "2026-12-25T02:17:00Z"
+   "status": "PUBLISHED",
+   "at": "2026-12-25T02:17:52Z",
+   "via": "zernio-v2",
+   "post_id": "6b2dd206effbcd59dab32eb0",
+   "media_id": "18123208490600430",
+   "permalink": "https://www.instagram.com/reel/DhWr0N3hAsh/",
+   "cover": "sent as thumbnailUrl, not seen (image host blocked)",
+   "metadata_checked": true
   },
   "youtube": {
-   "status": "attempted",
-   "at": "2026-12-25T02:17:00Z"
+   "status": "PUBLISHED",
+   "at": "2026-12-25T02:16:50Z",
+   "via": "zernio-v2",
+   "post_id": "6b2dd20b88970ee1112a89a4",
+   "video_id": "sUdTRbAjshI",
+   "url": "https://www.youtube.com/watch?v=sUdTRbAjshI",
+   "ai_label": "containsSyntheticMedia",
+   "thumbnail": "custom thumbnail set (API), not seen",
+   "metadata_checked": true
   },
   "facebook": {
-   "status": "attempted",
-   "at": "2026-12-25T02:17:00Z"
+   "status": "PUBLISHED",
+   "at": "2026-12-25T02:16:47Z",
+   "via": "zapier page_video (post_reel blocked)",
+   "id": "1557232416235647",
+   "url": "https://www.facebook.com/reel/1557232416235647/",
+   "ai_label": "MISSING",
+   "metadata_checked": true
+  },
+  "ig_story": {
+   "status": "posted",
+   "via": "zernio-v2",
+   "post_id": "6b2dd2738b68397ae43d5204"
   }
  }
 }
