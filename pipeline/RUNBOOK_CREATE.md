@@ -4,11 +4,12 @@ Ten steps, in this order. Each has a GATE. Do not start a step before the gate o
 
 **What it is for (owner):** "I want to create great great quality videos which adds value to the viewers so that they engage with it and at the same time it brings users to the platform itsmynotebook.com." In doubt: quality first, then value, then visits.
 
-**THE STANDARD (owner, 2026-12-24: "Yes, use this standard"):** `pipeline/example/standard/`: SCRIPT.md, sheet.jpg (whole film), frame0_and_cover.jpg, meta.json. Look at all four before step 2, and again next to your own contact sheet at step 6. Yours must be as good: a hook with a choice in it, a clear start, every scene a finished place with a person doing something, small jokes, one page worth a screenshot, a separate cover. Match the quality, never the pictures, the house, the hook or the style: each story gets its own. Shorter than its 88 s.
+**THE STANDARD (owner, 2026-12-24: "Yes, use this standard"):** `pipeline/example/standard/`: SCRIPT.md, sheet.jpg (whole film), frame0_and_cover.jpg, meta.json. Look at all four before step 2, and again next to your own contact sheet at step 6. Yours must be as good: a hook with a choice in it, a clear start, every scene a finished place with a person doing something, small jokes, one page worth a screenshot, a separate cover. Match the quality, never the pictures, the house, the hook or the style: each story gets its own. Much tighter than its 88 s: its script still has filler ("Has one of them got you yet?", "That's all six").
 
 **Always**
 - Free tools only. Firecrawl is off. Films are made only with Lemo Opuscar and Remotion.
 - Facts only from the article.
+- ATTENTION IS THE MOST PRECIOUS THING (owner, 2026-12-25): "Even if we get 10 viewers it should be worth their time." Every line, scene and pause earns its place or goes. There is no length to reach.
 - NOTHING FALSE ABOUT THE SITE (owner, 2026-12-25: "these are fake claims ... Nothing of this sort is there on itsmynotebook.com"; videos had promised a 7-day starter and first lines for kids). What is on the site = the free features in `pipeline/site/features.json`, nothing else. A list, plan, template or example that stands in a blog article is NOT on the site: use it in the video, never promise it there. The site line, end card line and post line are copied word for word from that file; the checker refuses anything else, also with `--best`.
 - No carousels. No copied real voice. No other creator's work.
 - Two videos on every day with new posts, one at the very least. Finish video 1 up to its last gate before drawing video 2.
@@ -39,7 +40,7 @@ GATE: scores of all new posts written in `meta.qa.pick`; `meta.qa.feature` = the
 
 ## 2. Write the script with ig-reel
 - Search phrase first: `pipeline/seo/KEYWORDS.md` and `node pipeline/seo/suggest.mjs "phrase one" "phrase two"` give `meta.seo` {main, topic, also, spoken}. Read `pipeline/seo/WHAT_WORKS.md`.
-- Then `pipeline/script/IG_REEL.md`, from top to bottom. ig-reel writes the entire script.
+- Then `pipeline/script/IG_REEL.md`, from top to bottom. ig-reel writes the entire script, then the CUT pass takes out every line the viewer would not miss.
 
 GATE: `node pipeline/check_run.mjs work/<slug> script` says SCRIPT OK, and the stranger test.
 
