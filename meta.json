@@ -1,0 +1,165 @@
+{
+ "slug": "woody-guthrie-new-years-resolutions",
+ "source_url": "https://itsmynotebook.com/blog/woody-guthrie-new-years-resolutions",
+ "article_title": "Woody Guthrie's New Year's Resolutions of 1943",
+ "cover": "cover.jpg",
+ "topic_type": "story",
+ "hook_type": "steal",
+ "seo": {
+  "main": "new year resolution ideas",
+  "topic": "journal",
+  "also": [
+   "new year journal ideas",
+   "new year resolutions 2027",
+   "woody guthrie resolutions"
+  ],
+  "spoken": "Steal these New Year resolution ideas from 1943, and start with the one about teeth."
+ },
+ "order": 2,
+ "style": "silkscreen-poster",
+ "voice": "narrator-man",
+ "extra_voices": {
+  "q": "Woody Guthrie's own written words, read from his 1943 journal page; an invented voice, not a copy of his"
+ },
+ "style_rank": [
+  {
+   "style": "silkscreen-poster",
+   "score": 7,
+   "why": "mood 2: flat printed posters belong to the 1940s; picture 2: city, page, socks, bicycle as bold shapes; fresh 2; safe 1"
+  },
+  {
+   "style": "woodcut",
+   "score": 6,
+   "why": "history and proverbs, but slow and dark for the jokes"
+  },
+  {
+   "style": "oneline",
+   "score": 6,
+   "why": "a list as one thread, READY, but thin rooms"
+  },
+  {
+   "style": "stick-explainer",
+   "score": 5,
+   "why": "humour, but no period feeling"
+  },
+  {
+   "style": "halftone-dossier",
+   "score": 5,
+   "why": "a real document, but cold"
+  }
+ ],
+ "voice_rank": [
+  {
+   "voice": "narrator-man",
+   "score": 18,
+   "why": "feeling 5 dry humour, world 3 (British, story is American), topic 5 history, fresh 5"
+  },
+  {
+   "voice": "Aiden",
+   "score": 15,
+   "why": "feeling 5, world 5, topic 5, fresh 0 (last posted film)"
+  },
+  {
+   "voice": "Ryan",
+   "score": 15,
+   "why": "feeling 3, world 4, topic 3, fresh 5"
+  },
+  {
+   "voice": "narrator-woman",
+   "score": 13,
+   "why": "feeling 3, world 2, topic 3, fresh 5"
+  },
+  {
+   "voice": "Serena",
+   "score": 9,
+   "why": "feeling 2, world 3, topic 3, fresh 1"
+  }
+ ],
+ "qa": {
+  "pick": "love-letter 9 (moment 2, tonight 2, bridge 2, hook 1, send 2) | woody-guthrie 9 (moment 2, tonight 2, bridge 2, hook 2, send 1) | slow-journaling 7 (moment 1, tonight 2, bridge 2, hook 1, send 1) | microsoft-journal-vs-onenote 2 (tonight 1, bridge 1; app comparison)",
+  "start_line": "l03",
+  "feature": "habit_tracker",
+  "what_works": "real words from a real page, a joke, and a page of five lines worth a screenshot",
+  "jobs": {
+   "l01": "hook",
+   "l02": "bridge",
+   "l03": "start",
+   "l04": "fact",
+   "q01": "example",
+   "l05": "fact",
+   "q02": "example",
+   "l06": "feeling",
+   "l07": "turn",
+   "l08": "step",
+   "l09": "step",
+   "l10": "step",
+   "l11": "step",
+   "l12": "step",
+   "l13": "payoff",
+   "l14": "step",
+   "l15": "site",
+   "l16": "ask"
+  },
+  "cut": {
+   "before": 203,
+   "after": 179,
+   "out": [
+    "Number one is sensible. Work more and better.",
+    "That's the first lesson.",
+    "He drew little pictures in the margins.",
+    "You don't need thirty-three."
+   ]
+  },
+  "hooks": [
+   {
+    "formula": "the steal",
+    "spoken": "Steal these New Year resolution ideas from 1943, and start with the one about teeth.",
+    "screen": "New Year resolution ideas from 1943",
+    "score": 9,
+    "chosen": true,
+    "why": "length 1, specifics 2, stakes 2, useful first 2, who 2"
+   },
+   {
+    "formula": "do not",
+    "spoken": "Don't write a resolution you couldn't finish before breakfast.",
+    "screen": "Too big for breakfast?",
+    "score": 8,
+    "why": "length 2, specifics 1, stakes 2, useful first 2, who 1"
+   },
+   {
+    "formula": "nobody tells you",
+    "spoken": "The best New Year list ever written has socks on it.",
+    "screen": "Put socks on your list",
+    "score": 6,
+    "why": "length 2, specifics 2, stakes 0, useful first 1, who 1"
+   }
+  ],
+  "looked": {
+   "frame0": "finished 1943 room, songwriter with open journal, full title readable small",
+   "scenes": "36 stills over the whole film; fixed text running off the page, an oversized guitar, floating tooth and a second gap-toothed grin",
+   "cards": "end card sits above the head, page with the five lines visible under it",
+   "cover": "separate image, brushing scene, title readable at full and small size",
+   "voice": "recogniser heard hook, start and last line right; second voice only on his own written words"
+  },
+  "passed": true,
+  "gates": "ALL GATES OK"
+ },
+ "instagram_caption": "New Year resolution ideas from a songwriter's journal, 1943. Number three: \"Wash teeth if any.\"\n\nWoody Guthrie wrote 33 of them. Socks sit right beside the big dreams.\n\nYour page needs five:\n1. One that keeps your day going\n2. Something to make\n3. Something to read\n4. A person to call\n5. A way to feel\n\nSend this to the friend who makes a list every January.\n\nTry the habit tracker, no streaks and no guilt: https://itsmynotebook.com (Link in bio)\n\n#newyearresolutions #woodyguthrie #journaling #newyearjournal",
+ "instagram_first_comment": "What's the smallest thing on your list? Ours: fill the water jug before bed.",
+ "youtube": {
+  "title": "New Year Resolution Ideas From a 1943 Journal #Shorts",
+  "description": "New Year resolution ideas from 1943: on January 1, Woody Guthrie numbered 33 of them in his journal, and number three was \"Wash teeth if any.\"\n\nHe put clean socks beside \"Write a song a day\" and \"Keep hoping machine running.\" For your own page, write five small lines: one that keeps your day going, one thing to make, one to read, one person to call, and one way to feel. Make the first small enough to do before breakfast, then circle one to practise in January.\n\nIn the blog article, the story of the page and the five rounds: https://itsmynotebook.com/blog/woody-guthrie-new-years-resolutions\nTry the habit tracker, no streaks and no guilt: https://itsmynotebook.com\n\n#newyearresolutions #journaling",
+  "tags": [
+   "new year resolution ideas",
+   "new year resolutions 2027",
+   "woody guthrie resolutions",
+   "new year journal ideas",
+   "woody guthrie",
+   "journaling ideas"
+  ],
+  "first_comment": "Which of the five lines would you write first?"
+ },
+ "facebook_title": "A 1943 New Year list with teeth, socks and hope on it",
+ "facebook_description": "Looking for New Year resolution ideas that sound like a real person? Woody Guthrie wrote 33 in his journal on January 1, 1943. \"Wash teeth if any\" is number three, and \"Keep hoping machine running\" is there too.\n\nTry five small lines on one page this week, and make one of them a phone call to someone you love.\n\nWho would be on your list?\n\nhttps://itsmynotebook.com\n\n#newyear #family",
+ "facebook_first_comment": "In the blog article: the story of the 1943 page and how to write your own. https://itsmynotebook.com/blog/woody-guthrie-new-years-resolutions?utm_source=facebook&utm_medium=social&utm_campaign=woody-guthrie-new-years-resolutions"
+}
