@@ -2607,7 +2607,7 @@
   }
  },
  "love-letter-ideas-openers": {
-  "status": "staged",
+  "status": "posted",
   "date": "2026-12-26",
   "order": 1,
   "style": "watercolor",
@@ -2622,16 +2622,38 @@
   "pick": "9/10: moment 2, tonight 2, bridge 2, hook 1, send 2",
   "branch": "v-20261226-love-letter-ideas-openers",
   "instagram": {
-   "status": "attempted",
-   "at": "2026-12-26T01:40:31Z"
+   "status": "PUBLISHED",
+   "at": "2026-12-26T01:41:54Z",
+   "via": "zernio-v2",
+   "post_id": "6b2f1b2135c4faf9090376d2",
+   "media_id": "18043508360853540",
+   "permalink": "https://www.instagram.com/reel/DhZMgpTBWzp/",
+   "cover": "sent as thumbnailUrl, not seen (image host blocked)",
+   "metadata_checked": true
   },
   "youtube": {
-   "status": "attempted",
-   "at": "2026-12-26T01:40:31Z"
+   "status": "PUBLISHED",
+   "at": "2026-12-26T01:41:13Z",
+   "via": "zernio-v2",
+   "post_id": "6b2f1b26eff6ad4374719fdb",
+   "video_id": "MhLEkMPP3UM",
+   "url": "https://www.youtube.com/watch?v=MhLEkMPP3UM",
+   "ai_label": "containsSyntheticMedia",
+   "thumbnail": "custom thumbnail set (API), not seen",
+   "metadata_checked": true
   },
   "facebook": {
-   "status": "attempted",
-   "at": "2026-12-26T01:40:31Z"
+   "status": "PUBLISHED",
+   "at": "2026-12-26T01:43:00Z",
+   "via": "zapier page_video (post_reel blocked)",
+   "id": "2632108313931359",
+   "url": "https://www.facebook.com/reel/2632108313931359/",
+   "ai_label": "MISSING"
+  },
+  "ig_story": {
+   "status": "posted",
+   "via": "zernio-v2",
+   "post_id": "6b2f1ba7a008446c2b23f302"
   }
  }
 }
