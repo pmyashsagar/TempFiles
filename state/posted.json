@@ -2620,7 +2620,7 @@
   },
   "length_s": 71.4,
   "pick": "9/10: moment 2, tonight 2, bridge 2, hook 1, send 2",
-  "branch": "v-20261226-love-letter-ideas-openers",
+  "branch": "v-20261226-love-letter-ideas-openers (not deleted)",
   "instagram": {
    "status": "PUBLISHED",
    "at": "2026-12-26T01:41:54Z",
@@ -2648,12 +2648,15 @@
    "via": "zapier page_video (post_reel blocked)",
    "id": "2632108313931359",
    "url": "https://www.facebook.com/reel/2632108313931359/",
-   "ai_label": "MISSING"
+   "ai_label": "MISSING",
+   "metadata_checked": true,
+   "cover": "hook frame, seen"
   },
   "ig_story": {
    "status": "posted",
    "via": "zernio-v2",
-   "post_id": "6b2f1ba7a008446c2b23f302"
+   "post_id": "6b2f1ba7a008446c2b23f302",
+   "media_id": "18151855528587870"
   }
  },
  "slow-journaling-two-pass-method": {
@@ -2667,7 +2670,7 @@
   "pick": "2/10: tonight 1, bridge 1 (app comparison)"
  },
  "woody-guthrie-new-years-resolutions": {
-  "status": "staged",
+  "status": "posted",
   "date": "2026-12-26",
   "order": 2,
   "style": "silkscreen-poster",
@@ -2680,18 +2683,43 @@
   },
   "length_s": 69,
   "pick": "9/10: moment 2, tonight 2, bridge 2, hook 2, send 1",
-  "branch": "v-20261226-woody-guthrie-new-years-resolutions",
+  "branch": "v-20261226-woody-guthrie-new-years-resolutions (not deleted)",
   "instagram": {
-   "status": "attempted",
-   "at": "2026-12-26T01:52:01Z"
+   "status": "PUBLISHED",
+   "at": "2026-12-26T01:54:22Z",
+   "via": "zernio-v2",
+   "post_id": "6b2f1e079174c20673fc91bf",
+   "media_id": "18122449547149448",
+   "permalink": "https://www.instagram.com/reel/DhZN6jtu6O4/",
+   "cover": "sent as thumbnailUrl, not seen (image host blocked)",
+   "metadata_checked": true
   },
   "youtube": {
-   "status": "attempted",
-   "at": "2026-12-26T01:52:01Z"
+   "status": "PUBLISHED",
+   "at": "2026-12-26T01:53:46Z",
+   "via": "zernio-v2",
+   "post_id": "6b2f1e0bb0b5c6e84491746a",
+   "video_id": "heg7a3mI-Ys",
+   "url": "https://www.youtube.com/watch?v=heg7a3mI-Ys",
+   "ai_label": "containsSyntheticMedia",
+   "thumbnail": "custom thumbnail set (API), not seen",
+   "metadata_checked": true
   },
   "facebook": {
-   "status": "attempted",
-   "at": "2026-12-26T01:52:01Z"
+   "status": "PUBLISHED",
+   "at": "2026-12-26T01:53:20Z",
+   "via": "zapier page_video (post_reel blocked)",
+   "id": "1151651367683242",
+   "url": "https://www.facebook.com/reel/1151651367683242/",
+   "ai_label": "MISSING",
+   "cover": "hook frame, seen",
+   "metadata_checked": true
+  },
+  "ig_story": {
+   "status": "posted",
+   "via": "zernio-v2",
+   "post_id": "6b2f1e70b1f681713c1193f5",
+   "media_id": "18443999767194425"
   }
  }
 }
