@@ -2605,5 +2605,33 @@
    "via": "zernio-v2",
    "post_id": "6b2dd2738b68397ae43d5204"
   }
+ },
+ "love-letter-ideas-openers": {
+  "status": "staged",
+  "date": "2026-12-26",
+  "order": 1,
+  "style": "watercolor",
+  "voice": "narrator-woman",
+  "topic_type": "utility",
+  "hook_type": "do not",
+  "seo": {
+   "main": "how to write a love letter",
+   "topic": "letter"
+  },
+  "length_s": 71.4,
+  "pick": "9/10: moment 2, tonight 2, bridge 2, hook 1, send 2",
+  "branch": "v-20261226-love-letter-ideas-openers",
+  "instagram": {
+   "status": "attempted",
+   "at": "2026-12-26T01:40:31Z"
+  },
+  "youtube": {
+   "status": "attempted",
+   "at": "2026-12-26T01:40:31Z"
+  },
+  "facebook": {
+   "status": "attempted",
+   "at": "2026-12-26T01:40:31Z"
+  }
  }
 }
