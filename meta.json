@@ -1,0 +1,163 @@
+{
+ "slug": "love-letter-ideas-openers",
+ "source_url": "https://itsmynotebook.com/blog/love-letter-ideas-openers",
+ "article_title": "Love Letter Ideas: Openers That Sound Like You",
+ "cover": "cover.jpg",
+ "topic_type": "utility",
+ "hook_type": "do not",
+ "seo": {
+  "main": "how to write a love letter",
+  "topic": "letter",
+  "also": [
+   "love letter ideas",
+   "what to write in a love letter",
+   "love letter examples"
+  ],
+  "spoken": "Here's how to write a love letter in three sentences."
+ },
+ "order": 1,
+ "style": "watercolor",
+ "voice": "narrator-woman",
+ "extra_voices": {},
+ "style_rank": [
+  {
+   "style": "watercolor",
+   "score": 8,
+   "why": "mood 2: tender, frost to warm light; picture 2: a car on a cold morning, breath, a letter; fresh 2; safe 2 READY"
+  },
+  {
+   "style": "oneline",
+   "score": 7,
+   "why": "letters and people, but the car and the kitchen need colour for cold and warm"
+  },
+  {
+   "style": "stick-explainer",
+   "score": 6,
+   "why": "relationships, but faceless and cool"
+  },
+  {
+   "style": "isometric-picture-book",
+   "score": 6,
+   "why": "homes, but too far away from the people"
+  },
+  {
+   "style": "papercut-red",
+   "score": 5,
+   "why": "festive rather than quiet"
+  }
+ ],
+ "voice_rank": [
+  {
+   "voice": "narrator-woman",
+   "score": 19,
+   "why": "feeling 5 soft and close, world 4 home, topic 5 letters, fresh 5"
+  },
+  {
+   "voice": "Serena",
+   "score": 16,
+   "why": "feeling 5, world 5, topic 5, fresh 1 (one of the last two posted)"
+  },
+  {
+   "voice": "Aiden",
+   "score": 11,
+   "why": "feeling 3, world 5, topic 3, fresh 0"
+  },
+  {
+   "voice": "narrator-man",
+   "score": 13,
+   "why": "feeling 3, world 3, topic 2, fresh 5"
+  },
+  {
+   "voice": "Ryan",
+   "score": 9,
+   "why": "feeling 1, world 2, topic 1, fresh 5"
+  }
+ ],
+ "qa": {
+  "pick": "love-letter 9 (moment 2, tonight 2, bridge 2, hook 1, send 2) | woody-guthrie 9 (moment 2, tonight 2, bridge 2, hook 2, send 1) | slow-journaling 7 (moment 1, tonight 2, bridge 2, hook 1, send 1) | microsoft-journal-vs-onenote 2 (tonight 1, bridge 1; app comparison)",
+  "start_line": "l03",
+  "feature": "letters_by_email",
+  "what_works": "a finished three-sentence letter to copy the shape of, worth a screenshot",
+  "jobs": {
+   "l01": "hook",
+   "l02": "bridge",
+   "l03": "start",
+   "l04": "example",
+   "l05": "step",
+   "l06": "turn",
+   "l07": "step",
+   "l08": "example",
+   "l09": "step",
+   "l10": "example",
+   "l11": "step",
+   "l12": "example",
+   "l13": "fact",
+   "l14": "step",
+   "l15": "payoff",
+   "l16": "site",
+   "l17": "ask"
+  },
+  "cut": {
+   "before": 201,
+   "after": 179,
+   "out": [
+    "You don't need to be good with words.",
+    "That's a love letter.",
+    "Don't polish it.",
+    "He ordered her to pay in kisses."
+   ]
+  },
+  "hooks": [
+   {
+    "formula": "do not",
+    "spoken": "Don't start a love letter with \"I love you\", start with something they think nobody noticed.",
+    "screen": "Don't start with I love you",
+    "score": 9,
+    "chosen": true,
+    "why": "length 1, specifics 2, stakes 2, useful first 2, who 2"
+   },
+   {
+    "formula": "the steal",
+    "spoken": "Steal this three-sentence love letter, and put their smallest habit in it.",
+    "screen": "A love letter in 3 sentences",
+    "score": 8,
+    "why": "length 2, specifics 2, stakes 0, useful first 2, who 2"
+   },
+   {
+    "formula": "time collapse",
+    "spoken": "You can write a love letter before the kettle boils.",
+    "screen": "A love letter before the kettle boils",
+    "score": 7,
+    "why": "length 2, specifics 1, stakes 1, useful first 2, who 1"
+   }
+  ],
+  "looked": {
+   "frame0": "finished room with window, writer, page and full title; readable small",
+   "scenes": "35 stills over the whole film; fixed dirty texture, a pencil over a word, bodies below the page, an empty 1762 page",
+   "cards": "end card above both heads, covers only wall and the top of the window",
+   "cover": "separate image, car and hook readable at full and small size",
+   "voice": "recogniser heard hook, start and last line right; range 5.6 semitones"
+  },
+  "passed": true,
+  "gates": "ALL GATES OK"
+ },
+ "instagram_caption": "How to write a love letter when \"I love you\" feels too big to start with.\n\n1. Say what you saw\n2. Say what they never said\n3. Tell them you noticed\n\n\"You always warm my side of the car before you go back for your coat. You've never mentioned it. I noticed in November, and I've been noticing every morning since.\"\n\nThen \"I love you\" can go last.\n\nSend this to someone whose small habit you've noticed.\n\nSend someone a sealed letter by email: https://itsmynotebook.com (Link in bio)\n\n#loveletter #letterwriting #journaling #loveletterideas",
+ "instagram_first_comment": "What small thing do they do that nobody else sees? Ours: hums while looking for keys.",
+ "youtube": {
+  "title": "How to Write a Love Letter in 3 Sentences #Shorts",
+  "description": "How to write a love letter in three sentences: say what you saw, say what they never said, and tell them you noticed.\n\nStart with a list of small things they do that nobody else sees, and pick the smallest one. In this example it's a warm car on a cold morning. \"I love you\" goes last, because it lands harder once they know you noticed. For the greeting, use a name only you would use. In 1762 John Adams began a letter with \"Miss Adorable.\"\n\nIn the blog article, openers for a partner, a friend or yourself: https://itsmynotebook.com/blog/love-letter-ideas-openers\nSend someone a sealed letter by email: https://itsmynotebook.com\n\n#loveletter #letterwriting",
+  "tags": [
+   "how to write a love letter",
+   "love letter ideas",
+   "what to write in a love letter",
+   "love letter examples",
+   "love letter for him",
+   "love letter for her",
+   "letter writing"
+  ],
+  "first_comment": "Which small habit would your first sentence be about?"
+ },
+ "facebook_title": "How to write a love letter to someone who warms your car",
+ "facebook_description": "Somebody in your life does a small, kind thing every day and never mentions it.\n\nThat's your letter. Say what you saw, say they never mentioned it, and tell them you noticed. Three sentences, and \"I love you\" at the end.\n\nWho came to mind first?\n\nhttps://itsmynotebook.com\n\n#loveletter #family",
+ "facebook_first_comment": "In the blog article: openers for a partner, a friend or yourself. https://itsmynotebook.com/blog/love-letter-ideas-openers?utm_source=facebook&utm_medium=social&utm_campaign=love-letter-ideas-openers"
+}
