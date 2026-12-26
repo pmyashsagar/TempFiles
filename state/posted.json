@@ -17,7 +17,7 @@
    "post_id": "1470896674442200"
   }
  },
- "_last_run": "2026-12-25T00:58:05Z",
+ "_last_run": "2026-12-26T00:57:14Z",
  "december-journaling-prompts": {
   "status": "considered",
   "date": "2026-11-27"
@@ -2654,6 +2654,44 @@
    "status": "posted",
    "via": "zernio-v2",
    "post_id": "6b2f1ba7a008446c2b23f302"
+  }
+ },
+ "slow-journaling-two-pass-method": {
+  "status": "considered",
+  "date": "2026-12-26",
+  "pick": "7/10: moment 1, tonight 2, bridge 2, hook 1, send 1"
+ },
+ "microsoft-journal-vs-onenote": {
+  "status": "considered",
+  "date": "2026-12-26",
+  "pick": "2/10: tonight 1, bridge 1 (app comparison)"
+ },
+ "woody-guthrie-new-years-resolutions": {
+  "status": "staged",
+  "date": "2026-12-26",
+  "order": 2,
+  "style": "silkscreen-poster",
+  "voice": "narrator-man + quote-list-writer",
+  "topic_type": "story",
+  "hook_type": "steal",
+  "seo": {
+   "main": "new year resolution ideas",
+   "topic": "journal"
+  },
+  "length_s": 69,
+  "pick": "9/10: moment 2, tonight 2, bridge 2, hook 2, send 1",
+  "branch": "v-20261226-woody-guthrie-new-years-resolutions",
+  "instagram": {
+   "status": "attempted",
+   "at": "2026-12-26T01:52:01Z"
+  },
+  "youtube": {
+   "status": "attempted",
+   "at": "2026-12-26T01:52:01Z"
+  },
+  "facebook": {
+   "status": "attempted",
+   "at": "2026-12-26T01:52:01Z"
   }
  }
 }

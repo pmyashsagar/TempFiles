@@ -65,5 +65,16 @@
   "ref": "quote-old-parson.flac",
   "ref_text": "The worst singing I ever heard in a Church.",
   "made_from": "An elderly eighteenth-century English country clergyman, plummy, dry, slow and precise, muttering to himself as he writes in his diary. Appalled, disgusted."
+ },
+ "quote-list-writer": {
+  "kind": "clone",
+  "who": "man about thirty, American plains, dry easy drawl",
+  "energy": "low to medium, dry",
+  "world": "1930s-1950s America",
+  "fits": "quotes from American men: letters, notebooks, lists",
+  "avoid": "narration",
+  "made_from": "A man of about thirty from the American plains in the 1940s. Dry, easygoing, light drawl, plain-spoken, a little husky, friendly.",
+  "ref": "quote-list-writer.flac",
+  "ref_text": "Wash teeth, if any. Shave. Take a bath. Stay glad, and love everybody."
  }
 }
