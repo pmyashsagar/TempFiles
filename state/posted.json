@@ -17,7 +17,7 @@
    "post_id": "1470896674442200"
   }
  },
- "_last_run": "2026-12-26T00:57:14Z",
+ "_last_run": "2026-12-27T00:58:41Z",
  "december-journaling-prompts": {
   "status": "considered",
   "date": "2026-11-27"
@@ -2723,7 +2723,7 @@
   }
  },
  "birthday-letter-to-myself": {
-  "status": "staged",
+  "status": "posted",
   "date": "2026-12-27",
   "order": 1,
   "style": "papercut-red",
@@ -2736,14 +2736,16 @@
   },
   "length_s": 77.0,
   "pick": "9/10: moment 2, tonight 2, bridge 2, hook 2, send 1",
-  "branch": "v-20261227-birthday-letter-to-myself",
+  "branch": "v-20261227-birthday-letter-to-myself (not deleted)",
   "instagram": {
    "status": "PUBLISHED",
    "at": "2026-12-27T01:41:35Z",
    "via": "zernio-v2",
    "post_id": "6b306c8a4c7e91082bf2af91",
    "media_id": "18119192861615826",
-   "permalink": "https://www.instagram.com/reel/DhbxQDdhwMQ/"
+   "permalink": "https://www.instagram.com/reel/DhbxQDdhwMQ/",
+   "cover": "sent as thumbnailUrl, not seen (image host blocked)",
+   "metadata_checked": true
   },
   "youtube": {
    "status": "PUBLISHED",
@@ -2753,7 +2755,8 @@
    "video_id": "K4OUXcvpj7o",
    "url": "https://www.youtube.com/watch?v=K4OUXcvpj7o",
    "thumbnail": "custom thumbnail sent, not seen (image host blocked)",
-   "metadata_checked": true
+   "metadata_checked": true,
+   "ai_label": "containsSyntheticMedia sent, not shown in the API read-back"
   },
   "facebook": {
    "status": "PUBLISHED",
@@ -2783,7 +2786,7 @@
   "pick": "3/10: app comparison"
  },
  "gilbert-white-nature-journal": {
-  "status": "staged",
+  "status": "posted",
   "date": "2026-12-27",
   "order": 2,
   "style": "woodcut",
@@ -2796,18 +2799,43 @@
   },
   "length_s": 70.7,
   "pick": "8/10: moment 2, tonight 2, bridge 2, hook 1, send 1",
-  "branch": "v-20261227-gilbert-white-nature-journal",
+  "branch": "v-20261227-gilbert-white-nature-journal (not deleted)",
   "instagram": {
-   "status": "attempted",
-   "at": "2026-12-27T01:49:59Z"
+   "status": "PUBLISHED",
+   "at": "2026-12-27T01:53:13Z",
+   "via": "zernio-v2",
+   "post_id": "6b306f3731747325d0a47d7b",
+   "media_id": "17971021314231570",
+   "permalink": "https://www.instagram.com/reel/DhbylKCKgAQ/",
+   "cover": "sent as thumbnailUrl, not seen (image host blocked)",
+   "metadata_checked": true
   },
   "youtube": {
-   "status": "attempted",
-   "at": "2026-12-27T01:49:59Z"
+   "status": "PUBLISHED",
+   "at": "2026-12-27T01:52:11Z",
+   "via": "zernio-v2",
+   "post_id": "6b306f3c9bda8835c072e681",
+   "video_id": "3tgm2n-nc3k",
+   "url": "https://www.youtube.com/watch?v=3tgm2n-nc3k",
+   "ai_label": "containsSyntheticMedia sent, not shown in the API read-back",
+   "thumbnail": "custom thumbnail sent, not seen (image host blocked)",
+   "metadata_checked": true
   },
   "facebook": {
-   "status": "attempted",
-   "at": "2026-12-27T01:49:59Z"
+   "status": "PUBLISHED",
+   "at": "2026-12-27T01:53:37Z",
+   "via": "zapier page_video (post_reel blocked)",
+   "id": "1183095187970383",
+   "url": "https://www.facebook.com/reel/1183095187970383/",
+   "ai_label": "MISSING",
+   "cover": "hook frame, seen",
+   "metadata_checked": true
+  },
+  "ig_story": {
+   "status": "posted",
+   "via": "zernio-v2",
+   "post_id": "6b306fbd3161f23e0bf72618",
+   "media_id": "17871679461676008"
   }
  }
 }

@@ -4856,8 +4856,8 @@
    "type": "REEL",
    "slug": "new-year-habit-tracker",
    "style": "riso",
-   "views": 174,
-   "reach": 157,
+   "views": 176,
+   "reach": 160,
    "likes": 3,
    "comments": 1,
    "shares": 0,
@@ -4879,7 +4879,73 @@
    "saves": 1,
    "avgwatch_ms": 12368,
    "skip": 41.2
+  },
+  "18122449547149448": {
+   "id": "18122449547149448",
+   "platform": "instagram",
+   "type": "REEL",
+   "slug": "woody-guthrie-new-years-resolutions",
+   "style": "silkscreen-poster",
+   "views": 308,
+   "reach": 283,
+   "likes": 7,
+   "comments": 1,
+   "shares": 2,
+   "saves": 6
+  },
+  "heg7a3mI-Ys": {
+   "id": "heg7a3mI-Ys",
+   "platform": "youtube",
+   "type": "SHORT",
+   "slug": "woody-guthrie-new-years-resolutions",
+   "style": "silkscreen-poster",
+   "views": 39,
+   "likes": 0,
+   "comments": 1
+  },
+  "18043508360853540": {
+   "id": "18043508360853540",
+   "platform": "instagram",
+   "type": "REEL",
+   "slug": "love-letter-ideas-openers",
+   "style": "watercolor",
+   "views": 2386,
+   "reach": 2044,
+   "likes": 68,
+   "comments": 1,
+   "shares": 40,
+   "saves": 112
+  },
+  "MhLEkMPP3UM": {
+   "id": "MhLEkMPP3UM",
+   "platform": "youtube",
+   "type": "SHORT",
+   "slug": "love-letter-ideas-openers",
+   "style": "watercolor",
+   "views": 33,
+   "likes": 1,
+   "comments": 1
+  },
+  "sUdTRbAjshI": {
+   "id": "sUdTRbAjshI",
+   "platform": "youtube",
+   "type": "SHORT",
+   "slug": "new-year-habit-tracker",
+   "style": "riso",
+   "views": 34,
+   "likes": 0,
+   "comments": 1
+  },
+  "GfRibD0CaPU": {
+   "id": "GfRibD0CaPU",
+   "platform": "youtube",
+   "type": "SHORT",
+   "slug": "thank-you-notes-for-kids",
+   "style": "crayon-book",
+   "views": 21,
+   "likes": 0,
+   "comments": 1
   }
  },
- "_updated": "2026-12-26T01:29:45Z"
+ "_updated": "2026-12-27T01:56:00Z"
 }
