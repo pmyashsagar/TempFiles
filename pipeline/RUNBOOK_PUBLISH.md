@@ -47,6 +47,6 @@ COVER GATE (owner, 2026-12-27: "Covers for all the posts, be it instagram facebo
 ## Close the day
 1. State on main: `posted`, ids, links, via, cover, metadata_checked, length, `_last_run`. Push.
 2. Delete the branch only when all platforms are done: `git push origin --delete <branch>`. Refused: write "(not deleted)" and leave it (a daily job removes it).
-3. Numbers, only logged, never used to choose topics or formats (owner: "there is little data"): `get_post_metrics` of the last 30 days into `state/insights.json`, Facebook `page_video_stats`. At most 3 minutes; skip if it fails.
-4. One line in LEARNINGS.md about anything that broke and its fix.
+3. Numbers: `get_post_metrics` of the last 30 days into `state/insights.json` (always with slug, type REEL or SHORT, publishedAt, views, avgwatch_ms, skip, saves, shares), Facebook `page_video_stats`. Then `python3 pipeline/seo/learn.py`: it links the results to HOW each video was made (style, narrator, second voice, hook, topic type, length) and writes `state/learnings.md`. Push it. At most 4 minutes in all; skip if it fails, posting is never held up for it. What may be done with it: RUNBOOK_CREATE.md, OWN LEARNINGS.
+4. One line in LEARNINGS.md about anything that broke and its fix. When `state/learnings.md` has a new CONFIRMED line, say it in one plain sentence in the notification.
 5. One push notification: titles, links, and for each video the 10 steps with pass or the backup used.

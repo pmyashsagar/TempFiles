@@ -40,6 +40,9 @@ Time: about 45 minutes a video. A gate stops the next step's RESULT, not useful 
 
 Slow jobs: `setsid nohup ... > x.log 2>&1 < /dev/null &`, then poll the log. After a restart continue from the first missing file, never from zero.
 
+## OWN LEARNINGS (owner, 2026-12-27: "keep in mind the video style, voice overs etc used, they can also help in learnings which one works and which doesnt")
+Read `state/learnings.md` once at the start. Only its CONFIRMED lines may change anything, and only this much: in the ranking of styles (step 3) and narrators (step 4), +1 for what is confirmed better and -1 for what is confirmed worse; for hooks, it breaks a tie. A hint changes nothing. It never chooses the topic, never beats what fits the article, never overrules the seven rules or the "not used lately" rule: styles and voices keep changing, or there is nothing to learn from. Watch time and "did not skip" count more than views.
+
 ## 1. Choose the blog
 - Feed: https://itsmynotebook.com/blog/rss.xml. State: `state/posted.json` on main. NEW = `pubDate` after `_last_run` and slug not in state. ONLY these (normally 4), never older posts. None new: stop quietly.
 - Read every new article in full. Score each 0-2 on: MOMENT (a feeling, person or scene, not a keyword or tool), TONIGHT (doable tonight in 10 minutes), BRIDGE (the next step is naturally to write on itsmynotebook.com), HOOK (promise in 6 plain words), SEND (someone would send it to a person).
@@ -107,7 +110,7 @@ GATE: it ends with FILM OK; one frame of every card looked at.
 GATE: `node pipeline/check_run.mjs work/<slug> video` says ALL GATES OK (it runs the search check too and only then writes `qa.passed`).
 
 ## 9. Store on GitHub
-- Branch `v-YYYYMMDD-<slug>` (no slash) with only video.mp4, cover.jpg, captions.srt, meta.json. Push. State on main: `staged`, with style, voice, `seo.main`, length, scores. No videos on main.
+- Branch `v-YYYYMMDD-<slug>` (no slash) with only video.mp4, cover.jpg, captions.srt, meta.json. Push. State on main: `staged`, with `seo.main`, scores, and always these, in the same words every day, for the learnings: `style` (its library name), `voice` (narrator's name, then ` + <quote voice>` only if there is one), `hook_type` (one of: stakes, question, surprise, contrast, steal, do not), `topic_type` (moment, utility, story, practice), `length_s`. No videos on main.
 
 GATE: the raw links of all three files answer 200, the video with its full size. Then step 10: RUNBOOK_PUBLISH.md.
 
