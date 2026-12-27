@@ -11,7 +11,8 @@ Ten steps, in this order. Each has a GATE. Do not start a step before the gate o
 4. ONLY TRUE CLAIMS: just the features that are really on the site (`pipeline/site/features.json`).
 5. LEADS TO ITSMYNOTEBOOK.COM: in the voice, on the end card and in every caption.
 6. LOOK AND SOUND: one style per video, one narrator, a second voice only when a real person in the story speaks as "I". The cover is always a separate image.
-7. EVERY DAY THERE ARE NEW BLOGS: two videos from that day's posts, at least one no matter what. Reels and stories, no carousels.
+7. EVERY DAY THERE ARE NEW BLOGS: ONE video from that day's posts, no matter what. Reels and stories, no carousels.
+   **VIDEOS PER DAY = 1** (owner, 2026-12-27: "reduce my reel number from 2 to 1 for now temporarily"; before: 2). It wins over the routine prompt, which still says "Two videos". Only the owner sets it back to 2.
 
 **THE STANDARD (owner, 2026-12-25: "I loved this one"):** `pipeline/example/standard/`, the habit tracker reel, 58 s: SCRIPT.md, sheet.jpg (whole film), frame0_and_cover.jpg, meta.json, and how it was made: film.js, lines.json, retime.py. Look at the pictures and the script before step 2, and again next to your own contact sheet at step 6. Yours must be as good: ONE idea for the whole film, a hook that gives something and leaves a question, three clear parts, an example that proves the hook, a page worth a screenshot, the first room again at the end with the work done. The same person in finished rooms, a thing that visibly changes (the book shrinks, the light turns on), small jokes. Match the quality, never the pictures, the person, the hook or the style: each story gets its own. Helpers in film.js (paper shapes, person, table, clock, window) may be reused in new drawings.
 
@@ -21,7 +22,7 @@ Ten steps, in this order. Each has a GATE. Do not start a step before the gate o
 - ATTENTION IS THE MOST PRECIOUS THING (owner, 2026-12-25): "Even if we get 10 viewers it should be worth their time." Every line, scene and pause earns its place or goes. NO time limit, neither shortest nor longest: "if the script can be completed in 20 seconds also its okay and worth", and long enough that the viewer really understands it. The four questions for every script: is it STRAIGHT to the point, does it ENGAGE, does it give VALUE they can use, does it lead them to itsmynotebook.com?
 - NOTHING FALSE ABOUT THE SITE (owner, 2026-12-25: "these are fake claims ... Nothing of this sort is there on itsmynotebook.com"; videos had promised a 7-day starter and first lines for kids). What is on the site = the features in `pipeline/site/features.json` (the owner's own list), nothing else; read its `does_not_exist` and `never_say` too. MARKET THE FEATURE, NOT THE PLAN (owner, 2026-12-25: "I want to market my features and not plans ... so that people can click and try the product"): no free, no price, no plan in the voice, on screen or in the posts. End with the invitation: "Try the habit tracker at It's My Notebook dot com." A list, plan, template or example that stands in a blog article is NOT on the site: use it in the video, never promise it there. The site line, end card line and post line are copied word for word from that file; the checker refuses anything else, also with `--best`.
 - No copied real voice. No other creator's work.
-- Two videos on every day with new posts, one at the very least. Finish video 1 up to its last gate before drawing video 2.
+- One video on every day with new posts (VIDEOS PER DAY, rule 7): never none, never a second one. All the time goes into making that one great. (Set to 2: finish video 1 up to its last gate before drawing video 2.)
 - A gate that fails: fix it, once more, then take the backup in the table at the end.
 - NO MISSED DAY (owner, 2026-12-24: "i want great videos yes but I also want the posting consistency"): every day with new posts gets at least one video. If none passes all gates after the backups, take the best one, repair what a viewer would notice, and run `check_run.mjs work/<slug> video --best`: it lets matters of taste go, never a broken film, wrong texts, a voice that does not match, or a film that opens on the cover. Say in the report which gates it missed. A made-up fact is never let through.
 - One folder per film, OUTSIDE the repository's tracked files: `work/<slug>/` (ignored by git).
@@ -35,14 +36,14 @@ Ten steps, in this order. Each has a GATE. Do not start a step before the gate o
 6. `node pipeline/site/check_features.mjs`: a feature that is GONE is not named today.
 7. `cd pipeline/motion && npm install`; `cd $LIB && .venv/bin/python core/audio/sampler.py --need <repo>/pipeline/engine/mix_gen.py` (instruments, 1.1 GB, once).
 
-Time: about 45 minutes a video, 80-90 for two. A gate stops the next step's RESULT, not useful waiting time: draw scenes while the voice records, write cover and texts while the film renders.
+Time: about 45 minutes a video. A gate stops the next step's RESULT, not useful waiting time: draw scenes while the voice records, write cover and texts while the film renders.
 
 Slow jobs: `setsid nohup ... > x.log 2>&1 < /dev/null &`, then poll the log. After a restart continue from the first missing file, never from zero.
 
 ## 1. Choose the blog
 - Feed: https://itsmynotebook.com/blog/rss.xml. State: `state/posted.json` on main. NEW = `pubDate` after `_last_run` and slug not in state. ONLY these (normally 4), never older posts. None new: stop quietly.
 - Read every new article in full. Score each 0-2 on: MOMENT (a feeling, person or scene, not a keyword or tool), TONIGHT (doable tonight in 10 minutes), BRIDGE (the next step is naturally to write on itsmynotebook.com), HOOK (promise in 6 plain words), SEND (someone would send it to a person).
-- Take the two highest, different in feeling. Under 7 is still made, with its single most human or useful angle, and may be shorter. Gear, security, backup and app-comparison posts only when nothing scores higher.
+- Take the highest (set to 2: the two highest, different in feeling). The next-best is only the backup if the first fails; it is not posted as well. Under 7 is still made, with its single most human or useful angle, and may be shorter. Gear, security, backup and app-comparison posts only when nothing scores higher.
 - Every article looked at goes into state: `considered`, or `staged` and later `posted`. At the end `_last_run` = the newest `pubDate` seen.
 
 GATE: scores of all new posts written in `meta.qa.pick`; `meta.qa.feature` = the ONE feature of features.json that fits this story best (thanks: gratitude; habits: habit_tracker; short on time: one_line or timer; nothing fits: private or free_words). Free or writer does not matter, the best fit wins.
