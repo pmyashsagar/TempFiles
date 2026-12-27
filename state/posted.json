@@ -2781,5 +2781,33 @@
   "status": "considered",
   "date": "2026-12-27",
   "pick": "3/10: app comparison"
+ },
+ "gilbert-white-nature-journal": {
+  "status": "staged",
+  "date": "2026-12-27",
+  "order": 2,
+  "style": "woodcut",
+  "voice": "narrator-man",
+  "topic_type": "story",
+  "hook_type": "steal",
+  "seo": {
+   "main": "nature journal",
+   "topic": "journal"
+  },
+  "length_s": 70.7,
+  "pick": "8/10: moment 2, tonight 2, bridge 2, hook 1, send 1",
+  "branch": "v-20261227-gilbert-white-nature-journal",
+  "instagram": {
+   "status": "attempted",
+   "at": "2026-12-27T01:49:59Z"
+  },
+  "youtube": {
+   "status": "attempted",
+   "at": "2026-12-27T01:49:59Z"
+  },
+  "facebook": {
+   "status": "attempted",
+   "at": "2026-12-27T01:49:59Z"
+  }
  }
 }
