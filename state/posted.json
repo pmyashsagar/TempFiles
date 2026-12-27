@@ -2738,16 +2738,38 @@
   "pick": "9/10: moment 2, tonight 2, bridge 2, hook 2, send 1",
   "branch": "v-20261227-birthday-letter-to-myself",
   "instagram": {
-   "status": "attempted",
-   "at": "2026-12-27T01:42:00Z"
+   "status": "PUBLISHED",
+   "at": "2026-12-27T01:41:35Z",
+   "via": "zernio-v2",
+   "post_id": "6b306c8a4c7e91082bf2af91",
+   "media_id": "18119192861615826",
+   "permalink": "https://www.instagram.com/reel/DhbxQDdhwMQ/"
   },
   "youtube": {
-   "status": "attempted",
-   "at": "2026-12-27T01:42:00Z"
+   "status": "PUBLISHED",
+   "at": "2026-12-27T01:40:50Z",
+   "via": "zernio-v2",
+   "post_id": "6b306c8e449a0990c344b960",
+   "video_id": "K4OUXcvpj7o",
+   "url": "https://www.youtube.com/watch?v=K4OUXcvpj7o",
+   "thumbnail": "custom thumbnail sent, not seen (image host blocked)",
+   "metadata_checked": true
   },
   "facebook": {
-   "status": "attempted",
-   "at": "2026-12-27T01:42:00Z"
+   "status": "PUBLISHED",
+   "at": "2026-12-27T01:43:27Z",
+   "via": "zapier page_video (post_reel blocked)",
+   "id": "1043371248813082",
+   "url": "https://www.facebook.com/reel/1043371248813082/",
+   "ai_label": "MISSING",
+   "cover": "hook frame, seen",
+   "metadata_checked": true
+  },
+  "ig_story": {
+   "status": "posted",
+   "via": "zernio-v2",
+   "post_id": "6b306d2b865f122a2376cd46",
+   "media_id": "18121657238520490"
   }
  },
  "national-handwriting-day-ideas": {
