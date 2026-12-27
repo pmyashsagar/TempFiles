@@ -24,7 +24,7 @@ Go to the next one ONLY when the check below shows the one before did not publis
 **Zapier, Facebook** (page `1526608943860835`)
 1. `execute_zapier_write_action`, app FacebookV2CLIAPI, `code_action_facebookv2cliapi__post_reel`, params = the `facebook` body.
 2. Backup `page_video` {page, title, source: video link, description + the article link line}. FIRST run `code_action_facebookv2cliapi__page_video_stats` {page_id, limit: 5} twice, 2 minutes apart: is it there already? Never two copies.
-3. COVER: Facebook takes no cover file; it chooses a frame of the video. Call `code_action_facebookv2cliapi__set_video_cover` {page_id, video_id}, look at the preferred thumbnail; if it is not the hook scene (frame 0) or another clear finished picture, call again with that `thumbnail_id`. Never put the cover in the video for this.
+3. COVER, ALWAYS, for every Facebook post: upload the real `cover.jpg` (found 2026-12-27: Facebook does take a cover file for a published video). Call `code_action_facebookv2cliapi__upload_video_cover` {page_id, video_id, image_url: raw link of cover.jpg}. Good = `upload_response.success` true and the thumbnail with `is_preferred` true is a NEW one (last in the list). Open its `uri` and compare with cover.jpg: only then `"cover": true`. Error or video still processing: again after 2 minutes, up to 3 times. Backup: `code_action_facebookv2cliapi__upload_video_covers_batch` {page_id, video_ids, image_urls} (comma separated; also repairs old posts). A frame of the video (`set_video_cover`) is not a cover: last resort only, state `"cover": false` and say it in the notification. Do this BEFORE the branch is deleted. Never put the cover in the video for this.
 
 **Backups in detail**
 - Windsor: `execute_action` connector instagram, account 17841477130761070, `create_video_post` {video_url, caption, share_to_feed: true, cover_url}; Story `create_story` {image_url}.
@@ -39,7 +39,7 @@ Go to the next one ONLY when the check below shows the one before did not publis
 
 ## Look at every post
 - Read back title and text and compare with posts.json: `"metadata_checked": true|false`. Wrong on YouTube: `createYouTubeVideoEdit`. Wrong on Instagram or Facebook: never repost, tell the owner.
-- Cover: look at the Instagram post and the YouTube thumbnail: is it cover.jpg? `"cover": true` only then. Missing on YouTube: `createYouTubeVideoEdit` {accountId, videoId} with the cover.
+- Cover: look at the Instagram post, the YouTube thumbnail and the Facebook cover: is it cover.jpg? `"cover": true` only then. Missing on YouTube: `createYouTubeVideoEdit` {accountId, videoId} with the cover.
 
 GATE: for each video, Instagram, Story, YouTube and Facebook each have an id and a link, or a named reason.
 
