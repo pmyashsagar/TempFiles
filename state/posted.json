@@ -2721,5 +2721,43 @@
    "post_id": "6b2f1e70b1f681713c1193f5",
    "media_id": "18443999767194425"
   }
+ },
+ "birthday-letter-to-myself": {
+  "status": "staged",
+  "date": "2026-12-27",
+  "order": 1,
+  "style": "papercut-red",
+  "voice": "Serena",
+  "topic_type": "utility",
+  "hook_type": "steal",
+  "seo": {
+   "main": "how to write a letter to yourself",
+   "topic": "letter"
+  },
+  "length_s": 77.0,
+  "pick": "9/10: moment 2, tonight 2, bridge 2, hook 2, send 1",
+  "branch": "v-20261227-birthday-letter-to-myself",
+  "instagram": {
+   "status": "attempted",
+   "at": "2026-12-27T01:42:00Z"
+  },
+  "youtube": {
+   "status": "attempted",
+   "at": "2026-12-27T01:42:00Z"
+  },
+  "facebook": {
+   "status": "attempted",
+   "at": "2026-12-27T01:42:00Z"
+  }
+ },
+ "national-handwriting-day-ideas": {
+  "status": "considered",
+  "date": "2026-12-27",
+  "pick": "7/10: moment 2, tonight 2, bridge 0, hook 2, send 1"
+ },
+ "750-words-alternative": {
+  "status": "considered",
+  "date": "2026-12-27",
+  "pick": "3/10: app comparison"
  }
 }
