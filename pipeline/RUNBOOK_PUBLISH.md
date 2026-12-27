@@ -42,6 +42,7 @@ Go to the next one ONLY when the check below shows the one before did not publis
 - Cover: look at the Instagram post, the YouTube thumbnail and the Facebook cover: is it cover.jpg? `"cover": true` only then. Missing on YouTube: `createYouTubeVideoEdit` {accountId, videoId} with the cover.
 
 GATE: for each video, Instagram, Story, YouTube and Facebook each have an id and a link, or a named reason.
+COVER GATE (owner, 2026-12-27: "Covers for all the posts, be it instagram facebook or youtube"): the real cover.jpg on Instagram, YouTube AND Facebook, every post, also when a backup service posted it. Not confirmed on one of them: repair it (YouTube `createYouTubeVideoEdit`, Facebook `upload_video_cover`) before closing the day. Instagram cannot be repaired after publishing, so before `create_post` check that `thumbnailUrl` is in the body and that the raw cover link answers 200 with a 1080x1920 JPEG. The notification says for each platform: cover yes or no.
 
 ## Close the day
 1. State on main: `posted`, ids, links, via, cover, metadata_checked, length, `_last_run`. Push.
