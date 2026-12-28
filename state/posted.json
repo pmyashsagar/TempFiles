@@ -17,7 +17,7 @@
    "post_id": "1470896674442200"
   }
  },
- "_last_run": "2026-12-27T00:58:41Z",
+ "_last_run": "2026-12-28T00:54:29Z",
  "december-journaling-prompts": {
   "status": "considered",
   "date": "2026-11-27"
@@ -2880,7 +2880,7 @@
   }
  },
  "types-of-journaling": {
-  "status": "staged",
+  "status": "posted",
   "date": "2026-12-28",
   "order": 1,
   "style": "oneline",
@@ -2893,18 +2893,43 @@
   },
   "length_s": 62.6,
   "pick": "9/10: moment 2, tonight 2, bridge 2, hook 2, send 1",
-  "branch": "v-20261228-types-of-journaling",
+  "branch": "v-20261228-types-of-journaling (not deleted)",
   "instagram": {
-   "status": "attempted",
-   "at": "2026-12-28T01:33:40Z"
+   "status": "PUBLISHED",
+   "at": "2026-12-28T01:35:03Z",
+   "via": "zernio-v2",
+   "post_id": "6b31bc7ecf80403096f60e1f",
+   "media_id": "18079806005783323",
+   "permalink": "https://www.instagram.com/reel/DheVTOGhI3r/",
+   "cover": "sent as thumbnailUrl, not seen (image host blocked)",
+   "metadata_checked": true
   },
   "youtube": {
-   "status": "attempted",
-   "at": "2026-12-28T01:33:40Z"
+   "status": "PUBLISHED",
+   "at": "2026-12-28T01:34:01Z",
+   "via": "zernio-v2",
+   "post_id": "6b31bc822ca1615ed97e62b0",
+   "video_id": "Suks0CkfDHk",
+   "url": "https://www.youtube.com/watch?v=Suks0CkfDHk",
+   "ai_label": "containsSyntheticMedia sent, not shown in the API read-back",
+   "cover": "YouTube reports hasCustomThumbnail true; image not seen (host blocked)",
+   "metadata_checked": true
   },
   "facebook": {
-   "status": "attempted",
-   "at": "2026-12-28T01:33:40Z"
+   "status": "PUBLISHED",
+   "at": "2026-12-28T01:36:06Z",
+   "via": "zapier page_video (post_reel blocked)",
+   "id": "2269784910247416",
+   "url": "https://www.facebook.com/reel/2269784910247416/",
+   "ai_label": "MISSING",
+   "cover": true,
+   "metadata_checked": true
+  },
+  "ig_story": {
+   "status": "posted",
+   "via": "zernio-v2",
+   "post_id": "6b31bd0d0008f42df95ecd1e",
+   "media_id": "18104695661451950"
   }
  },
  "february-writing-challenge-letters": {
