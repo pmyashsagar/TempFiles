@@ -2893,7 +2893,19 @@
   },
   "length_s": 62.6,
   "pick": "9/10: moment 2, tonight 2, bridge 2, hook 2, send 1",
-  "branch": "v-20261228-types-of-journaling"
+  "branch": "v-20261228-types-of-journaling",
+  "instagram": {
+   "status": "attempted",
+   "at": "2026-12-28T01:33:40Z"
+  },
+  "youtube": {
+   "status": "attempted",
+   "at": "2026-12-28T01:33:40Z"
+  },
+  "facebook": {
+   "status": "attempted",
+   "at": "2026-12-28T01:33:40Z"
+  }
  },
  "february-writing-challenge-letters": {
   "status": "considered",
