@@ -2878,5 +2878,26 @@
    "post_id": "6b306fbd3161f23e0bf72618",
    "media_id": "17871679461676008"
   }
+ },
+ "types-of-journaling": {
+  "status": "staged",
+  "date": "2026-12-28",
+  "order": 1,
+  "style": "oneline",
+  "voice": "Aiden",
+  "topic_type": "utility",
+  "hook_type": "steal",
+  "seo": {
+   "main": "types of journaling",
+   "topic": "journal"
+  },
+  "length_s": 62.6,
+  "pick": "9/10: moment 2, tonight 2, bridge 2, hook 2, send 1",
+  "branch": "v-20261228-types-of-journaling"
+ },
+ "february-writing-challenge-letters": {
+  "status": "considered",
+  "date": "2026-12-28",
+  "pick": "8/10: moment 1, tonight 2, bridge 1, hook 2, send 2"
  }
 }
