@@ -2951,7 +2951,23 @@
   },
   "length_s": 75.7,
   "pick": "9/10: moment 2, tonight 2, bridge 1, hook 2, send 2",
-  "branch": "v-20261229-new-year-bingo-card"
+  "branch": "v-20261229-new-year-bingo-card",
+  "instagram": {
+   "status": "attempted",
+   "at": "2026-12-29T01:44:54Z"
+  },
+  "youtube": {
+   "status": "attempted",
+   "at": "2026-12-29T01:44:54Z"
+  },
+  "facebook": {
+   "status": "attempted",
+   "at": "2026-12-29T01:44:54Z"
+  },
+  "ig_story": {
+   "status": "attempted",
+   "at": "2026-12-29T01:44:54Z"
+  }
  },
  "digital-journaling-ideas": {
   "status": "considered",
