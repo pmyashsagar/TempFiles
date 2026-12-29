@@ -17,7 +17,7 @@
    "post_id": "1470896674442200"
   }
  },
- "_last_run": "2026-12-28T00:54:29Z",
+ "_last_run": "2026-12-29T00:56:04Z",
  "december-journaling-prompts": {
   "status": "considered",
   "date": "2026-11-27"
@@ -2938,7 +2938,7 @@
   "pick": "8/10: moment 1, tonight 2, bridge 1, hook 2, send 2"
  },
  "new-year-bingo-card": {
-  "status": "staged",
+  "status": "posted",
   "date": "2026-12-29",
   "order": 1,
   "style": "cut-paper",
@@ -2951,22 +2951,43 @@
   },
   "length_s": 75.7,
   "pick": "9/10: moment 2, tonight 2, bridge 1, hook 2, send 2",
-  "branch": "v-20261229-new-year-bingo-card",
+  "branch": "v-20261229-new-year-bingo-card (not deleted)",
   "instagram": {
-   "status": "attempted",
-   "at": "2026-12-29T01:44:54Z"
+   "status": "PUBLISHED",
+   "at": "2026-12-29T01:46:16Z",
+   "via": "zernio-v2",
+   "post_id": "6b33109e7568686e3645fed7",
+   "media_id": "17957069613052645",
+   "permalink": "https://www.instagram.com/reel/Dhg7X7URRP7/",
+   "cover": "sent as thumbnailUrl, not seen (image host blocked)",
+   "metadata_checked": true
   },
   "youtube": {
-   "status": "attempted",
-   "at": "2026-12-29T01:44:54Z"
+   "status": "PUBLISHED",
+   "at": "2026-12-29T01:45:14Z",
+   "via": "zernio-v2",
+   "post_id": "6b3310a2d837292979cff660",
+   "video_id": "NEM7fedAS1k",
+   "url": "https://www.youtube.com/watch?v=NEM7fedAS1k",
+   "ai_label": "containsSyntheticMedia sent, not shown in the API read-back",
+   "cover": "YouTube reports hasCustomThumbnail true; image not seen (host blocked)",
+   "metadata_checked": true
   },
   "facebook": {
-   "status": "attempted",
-   "at": "2026-12-29T01:44:54Z"
+   "status": "PUBLISHED",
+   "at": "2026-12-29T01:47:29Z",
+   "via": "zapier page_video (post_reel blocked)",
+   "id": "1694159308872529",
+   "url": "https://www.facebook.com/reel/1694159308872529/",
+   "ai_label": "MISSING",
+   "cover": true,
+   "metadata_checked": true
   },
   "ig_story": {
-   "status": "attempted",
-   "at": "2026-12-29T01:44:54Z"
+   "status": "posted",
+   "via": "zernio-v2",
+   "post_id": "6b33112db15eda4dcfea6ac2",
+   "media_id": "18440845609194744"
   }
  },
  "digital-journaling-ideas": {
