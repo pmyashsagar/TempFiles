@@ -2936,5 +2936,26 @@
   "status": "considered",
   "date": "2026-12-28",
   "pick": "8/10: moment 1, tonight 2, bridge 1, hook 2, send 2"
+ },
+ "new-year-bingo-card": {
+  "status": "staged",
+  "date": "2026-12-29",
+  "order": 1,
+  "style": "cut-paper",
+  "voice": "Ryan",
+  "topic_type": "utility",
+  "hook_type": "do not",
+  "seo": {
+   "main": "2027 bingo card",
+   "topic": "journal"
+  },
+  "length_s": 75.7,
+  "pick": "9/10: moment 2, tonight 2, bridge 1, hook 2, send 2",
+  "branch": "v-20261229-new-year-bingo-card"
+ },
+ "digital-journaling-ideas": {
+  "status": "considered",
+  "date": "2026-12-29",
+  "pick": "6/10: moment 1, tonight 2, bridge 2, hook 1, send 0"
  }
 }
