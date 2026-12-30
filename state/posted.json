@@ -3014,6 +3014,22 @@
   },
   "length_s": 61.9,
   "pick": "10/10: moment 2, tonight 2, bridge 2, hook 2, send 2",
-  "branch": "v-20261230-lunar-new-year-journal"
+  "branch": "v-20261230-lunar-new-year-journal",
+  "instagram": {
+   "status": "attempted",
+   "at": "2026-12-30T01:41:05Z"
+  },
+  "youtube": {
+   "status": "attempted",
+   "at": "2026-12-30T01:41:05Z"
+  },
+  "facebook": {
+   "status": "attempted",
+   "at": "2026-12-30T01:41:05Z"
+  },
+  "ig_story": {
+   "status": "attempted",
+   "at": "2026-12-30T01:41:05Z"
+  }
  }
 }
