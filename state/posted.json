@@ -3001,7 +3001,7 @@
   "pick": "4/10: moment 1, tonight 2, bridge 1 (app how-to)"
  },
  "lunar-new-year-journal": {
-  "status": "staged",
+  "status": "posted",
   "date": "2026-12-30",
   "order": 1,
   "style": "midcentury",
@@ -3016,20 +3016,41 @@
   "pick": "10/10: moment 2, tonight 2, bridge 2, hook 2, send 2",
   "branch": "v-20261230-lunar-new-year-journal",
   "instagram": {
-   "status": "attempted",
-   "at": "2026-12-30T01:41:05Z"
+   "status": "PUBLISHED",
+   "at": "2026-12-30T01:42:21Z",
+   "via": "zernio-v2",
+   "post_id": "6b346139e373f70647798c0b",
+   "media_id": "18118693802335883",
+   "permalink": "https://www.instagram.com/reel/Dhjfuz3B2LI/",
+   "cover": "sent as thumbnailUrl, not seen (image host blocked)",
+   "metadata_checked": true
   },
   "youtube": {
-   "status": "attempted",
-   "at": "2026-12-30T01:41:05Z"
+   "status": "PUBLISHED",
+   "at": "2026-12-30T01:41:24Z",
+   "via": "zernio-v2",
+   "post_id": "6b34613d051e20a928765a7f",
+   "video_id": "A6-BLR8WqKE",
+   "url": "https://www.youtube.com/watch?v=A6-BLR8WqKE",
+   "ai_label": "containsSyntheticMedia sent, not shown in the API read-back",
+   "cover": "YouTube reports hasCustomThumbnail true; image not seen (host blocked)",
+   "metadata_checked": true
   },
   "facebook": {
-   "status": "attempted",
-   "at": "2026-12-30T01:41:05Z"
+   "status": "PUBLISHED",
+   "at": "2026-12-30T01:43:28Z",
+   "via": "zapier page_video (post_reel blocked)",
+   "id": "1842793103655472",
+   "url": "https://www.facebook.com/reel/1842793103655472/",
+   "ai_label": "MISSING",
+   "cover": true,
+   "metadata_checked": true
   },
   "ig_story": {
-   "status": "attempted",
-   "at": "2026-12-30T01:41:05Z"
+   "status": "posted",
+   "via": "zernio-v2",
+   "post_id": "6b3461cb7d57b5ae0520f74e",
+   "media_id": "17939774910145124"
   }
  }
 }
