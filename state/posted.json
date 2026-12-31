@@ -3059,7 +3059,7 @@
   "pick": "8/10: moment 2, tonight 2, bridge 1, hook 1, send 2"
  },
  "monthly-reset-journal-page": {
-  "status": "staged",
+  "status": "posted",
   "date": "2026-12-31",
   "order": 1,
   "style": "rubber-hose",
@@ -3072,18 +3072,43 @@
   },
   "length_s": 67.9,
   "pick": "9/10: moment 2, tonight 2, bridge 2, hook 2, send 1",
-  "branch": "v-20261231-monthly-reset-journal-page",
+  "branch": "v-20261231-monthly-reset-journal-page (not deleted)",
   "instagram": {
-   "status": "attempted",
-   "at": "2026-12-31T01:34:45Z"
+   "status": "PUBLISHED",
+   "at": "2026-12-31T01:36:15Z",
+   "via": "zernio-v2",
+   "post_id": "6b35b147703dcaa85b66049d",
+   "media_id": "18187231804439953",
+   "permalink": "https://www.instagram.com/reel/DhmD0YkBBba/",
+   "cover": "sent as thumbnailUrl, not seen (image host blocked)",
+   "metadata_checked": true
   },
   "youtube": {
-   "status": "attempted",
-   "at": "2026-12-31T01:34:45Z"
+   "status": "PUBLISHED",
+   "at": "2026-12-31T01:35:17Z",
+   "via": "zernio-v2",
+   "post_id": "6b35b14b4f558fe95f84a5e0",
+   "video_id": "oBvv3FG4TF0",
+   "url": "https://www.youtube.com/watch?v=oBvv3FG4TF0",
+   "ai_label": "containsSyntheticMedia sent, not shown in the API read-back",
+   "cover": "YouTube reports hasCustomThumbnail true; image not seen (host blocked)",
+   "metadata_checked": true
   },
   "facebook": {
-   "status": "attempted",
-   "at": "2026-12-31T01:34:45Z"
+   "status": "PUBLISHED",
+   "at": "2026-12-31T01:37:18Z",
+   "via": "zapier page_video (post_reel blocked)",
+   "id": "4618774865057354",
+   "url": "https://www.facebook.com/reel/4618774865057354/",
+   "ai_label": "MISSING",
+   "cover": true,
+   "metadata_checked": true
+  },
+  "ig_story": {
+   "status": "posted",
+   "via": "zernio-v2",
+   "post_id": "6b35b1d4d0e104f5e5a1be0d",
+   "media_id": "18122999030100797"
   }
  }
 }
