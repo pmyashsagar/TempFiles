@@ -3072,6 +3072,18 @@
   },
   "length_s": 67.9,
   "pick": "9/10: moment 2, tonight 2, bridge 2, hook 2, send 1",
-  "branch": "v-20261231-monthly-reset-journal-page"
+  "branch": "v-20261231-monthly-reset-journal-page",
+  "instagram": {
+   "status": "attempted",
+   "at": "2026-12-31T01:34:45Z"
+  },
+  "youtube": {
+   "status": "attempted",
+   "at": "2026-12-31T01:34:45Z"
+  },
+  "facebook": {
+   "status": "attempted",
+   "at": "2026-12-31T01:34:45Z"
+  }
  }
 }
