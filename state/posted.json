@@ -17,7 +17,7 @@
    "post_id": "1470896674442200"
   }
  },
- "_last_run": "2026-12-30T00:55:13Z",
+ "_last_run": "2026-12-31T00:54:27Z",
  "december-journaling-prompts": {
   "status": "considered",
   "date": "2026-11-27"
@@ -3052,5 +3052,26 @@
    "post_id": "6b3461cb7d57b5ae0520f74e",
    "media_id": "17939774910145124"
   }
+ },
+ "octavia-butler-notebook-goals": {
+  "status": "considered",
+  "date": "2026-12-31",
+  "pick": "8/10: moment 2, tonight 2, bridge 1, hook 1, send 2"
+ },
+ "monthly-reset-journal-page": {
+  "status": "staged",
+  "date": "2026-12-31",
+  "order": 1,
+  "style": "rubber-hose",
+  "voice": "Aiden",
+  "topic_type": "utility",
+  "hook_type": "stakes",
+  "seo": {
+   "main": "monthly reset journal",
+   "topic": "journal"
+  },
+  "length_s": 67.9,
+  "pick": "9/10: moment 2, tonight 2, bridge 2, hook 2, send 1",
+  "branch": "v-20261231-monthly-reset-journal-page"
  }
 }
