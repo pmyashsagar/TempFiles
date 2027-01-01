@@ -3110,5 +3110,26 @@
    "post_id": "6b35b1d4d0e104f5e5a1be0d",
    "media_id": "18122999030100797"
   }
+ },
+ "new-job-journal-first-90-days": {
+  "status": "considered",
+  "date": "2027-01-01",
+  "pick": "8/10: moment 2, tonight 2, bridge 1, hook 1, send 2"
+ },
+ "question-of-the-day-journal": {
+  "status": "staged",
+  "date": "2027-01-01",
+  "order": 1,
+  "style": "riso",
+  "voice": "Serena",
+  "topic_type": "utility",
+  "hook_type": "stakes",
+  "seo": {
+   "main": "question a day journal",
+   "topic": "journal"
+  },
+  "length_s": 92.8,
+  "pick": "9/10: moment 2, tonight 2, bridge 2, hook 2, send 1",
+  "branch": "v-20270101-question-of-the-day-journal"
  }
 }
