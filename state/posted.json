@@ -17,7 +17,7 @@
    "post_id": "1470896674442200"
   }
  },
- "_last_run": "2026-12-31T00:54:27Z",
+ "_last_run": "2027-01-01T00:54:50Z",
  "december-journaling-prompts": {
   "status": "considered",
   "date": "2026-11-27"
@@ -3117,7 +3117,7 @@
   "pick": "8/10: moment 2, tonight 2, bridge 1, hook 1, send 2"
  },
  "question-of-the-day-journal": {
-  "status": "staged",
+  "status": "posted",
   "date": "2027-01-01",
   "order": 1,
   "style": "riso",
@@ -3130,18 +3130,43 @@
   },
   "length_s": 92.8,
   "pick": "9/10: moment 2, tonight 2, bridge 2, hook 2, send 1",
-  "branch": "v-20270101-question-of-the-day-journal",
+  "branch": "v-20270101-question-of-the-day-journal (not deleted)",
   "instagram": {
-   "status": "attempted",
-   "at": "2027-01-01T01:40:25Z"
+   "status": "PUBLISHED",
+   "at": "2027-01-01T01:41:48Z",
+   "via": "zernio-v2",
+   "post_id": "6b37041048881965884be8c7",
+   "media_id": "18161313952489734",
+   "permalink": "https://www.instagram.com/reel/DhopPqeRJKJ/",
+   "cover": "sent as thumbnailUrl, not seen (image host blocked)",
+   "metadata_checked": true
   },
   "youtube": {
-   "status": "attempted",
-   "at": "2027-01-01T01:40:25Z"
+   "status": "PUBLISHED",
+   "at": "2027-01-01T01:40:47Z",
+   "via": "zernio-v2",
+   "post_id": "6b37041463bb991f26fc050e",
+   "video_id": "Ks7lNCu8aW8",
+   "url": "https://www.youtube.com/watch?v=Ks7lNCu8aW8",
+   "ai_label": "containsSyntheticMedia sent, not shown in the API read-back",
+   "cover": "YouTube reports hasCustomThumbnail true; image not seen (host blocked)",
+   "metadata_checked": true
   },
   "facebook": {
-   "status": "attempted",
-   "at": "2027-01-01T01:40:25Z"
+   "status": "PUBLISHED",
+   "at": "2027-01-01T01:43:09Z",
+   "via": "zapier page_video (post_reel blocked)",
+   "id": "1832981104454260",
+   "url": "https://www.facebook.com/reel/1832981104454260/",
+   "ai_label": "MISSING",
+   "cover": true,
+   "metadata_checked": true
+  },
+  "ig_story": {
+   "status": "posted",
+   "via": "zernio-v2",
+   "post_id": "6b3704a9e1433217653c01a3",
+   "media_id": "18111109988364453"
   }
  }
 }
