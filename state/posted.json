@@ -3130,6 +3130,18 @@
   },
   "length_s": 92.8,
   "pick": "9/10: moment 2, tonight 2, bridge 2, hook 2, send 1",
-  "branch": "v-20270101-question-of-the-day-journal"
+  "branch": "v-20270101-question-of-the-day-journal",
+  "instagram": {
+   "status": "attempted",
+   "at": "2027-01-01T01:40:25Z"
+  },
+  "youtube": {
+   "status": "attempted",
+   "at": "2027-01-01T01:40:25Z"
+  },
+  "facebook": {
+   "status": "attempted",
+   "at": "2027-01-01T01:40:25Z"
+  }
  }
 }
