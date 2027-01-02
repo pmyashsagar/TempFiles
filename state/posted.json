@@ -3168,5 +3168,26 @@
    "post_id": "6b3704a9e1433217653c01a3",
    "media_id": "18111109988364453"
   }
+ },
+ "diaro-alternative-private-diary": {
+  "status": "considered",
+  "date": "2027-01-02",
+  "pick": "2/10: tonight 1, bridge 1 (app comparison)"
+ },
+ "couples-journal-hawthorne-notebook": {
+  "status": "staged",
+  "date": "2027-01-02",
+  "order": 1,
+  "style": "stick-explainer",
+  "voice": "narrator-man",
+  "topic_type": "utility",
+  "hook_type": "steal",
+  "seo": {
+   "main": "couples journal",
+   "topic": "journal"
+  },
+  "length_s": 68.9,
+  "pick": "10/10: moment 2, tonight 2, bridge 2, hook 2, send 2",
+  "branch": "v-20270102-couples-journal-hawthorne-notebook"
  }
 }
