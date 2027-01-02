@@ -1,0 +1,164 @@
+{
+ "slug": "couples-journal-hawthorne-notebook",
+ "source_url": "https://itsmynotebook.com/blog/couples-journal-hawthorne-notebook",
+ "article_title": "Couples Journal: Share One Like the Hawthornes",
+ "cover": "cover.jpg",
+ "topic_type": "utility",
+ "hook_type": "steal",
+ "seo": {
+  "main": "couples journal",
+  "topic": "journal",
+  "also": [
+   "journal ideas for couples",
+   "shared journal",
+   "couple journal ideas"
+  ],
+  "spoken": "It's called a couples journal. One notebook, two people, taking turns."
+ },
+ "order": 1,
+ "style": "stick-explainer",
+ "voice": "narrator-man",
+ "extra_voices": {},
+ "style_rank": [
+  {
+   "style": "stick-explainer",
+   "score": 7,
+   "why": "mood 2 (made for relationships and small everyday humour), picture 2 (two people joined by one thing is its native picture), fresh 2 (never used), safe 1 (measured, 80 ms)"
+  },
+  {
+   "style": "isometric-picture-book",
+   "score": 6,
+   "why": "mood 1, picture 2 (bedrooms cut open), fresh 2, safe 1; faceless people seen from behind lose the humour"
+  },
+  {
+   "style": "lightbox",
+   "score": 5,
+   "why": "mood 2, picture 1, fresh 0 (cousin of cut-paper), safe 2"
+  },
+  {
+   "style": "watercolor",
+   "score": 5,
+   "why": "mood 2, picture 1, fresh 0 (26 Dec), safe 2"
+  },
+  {
+   "style": "engraving",
+   "score": 5,
+   "why": "right for 1842, wrong for a pillow tonight; fresh 2, safe 1"
+  },
+  {
+   "style": "instruction-manual",
+   "score": 5,
+   "why": "five numbered lines fit, no warmth; fresh 2, safe 1"
+  }
+ ],
+ "voice_rank": [
+  {
+   "voice": "narrator-man",
+   "score": 18,
+   "why": "feeling 4 (dry humour for the rake), world 5 (true story of the 1840s), topic 4, fresh 5 (last used 27 Dec)"
+  },
+  {
+   "voice": "narrator-woman",
+   "score": 15,
+   "why": "feeling 4, world 5, topic 5, fresh 1 (30 Dec)"
+  },
+  {
+   "voice": "Serena",
+   "score": 13,
+   "why": "feeling 4, world 4, topic 5, fresh 0 (the last one)"
+  },
+  {
+   "voice": "Aiden",
+   "score": 15,
+   "why": "feeling 4, world 4, topic 4, fresh 3"
+  },
+  {
+   "voice": "Ryan",
+   "score": 13,
+   "why": "feeling 2, world 3, topic 3, fresh 5"
+  }
+ ],
+ "qa": {
+  "pick": "couples-journal-hawthorne-notebook 10/10 (moment 2, tonight 2, bridge 2, hook 2, send 2); diaro-alternative-private-diary 2/10 (app comparison: tonight 1, bridge 1)",
+  "feature": "letters_by_email",
+  "start_line": "l03",
+  "jobs": {
+   "l01": "hook",
+   "l02": "bridge",
+   "l03": "start",
+   "l04": "example",
+   "l05": "feeling",
+   "l06": "turn",
+   "l07": "turn",
+   "l08": "step",
+   "l09": "step",
+   "l10": "step",
+   "l11": "step",
+   "l12": "step",
+   "l13": "payoff",
+   "l14": "turn",
+   "l15": "site",
+   "l16": "ask"
+  },
+  "hooks": [
+   {
+    "formula": "the steal",
+    "spoken": "Copy these five lines, leave them on their pillow, and wait for what comes back.",
+    "screen": "Copy these five lines",
+    "score": 9,
+    "chosen": true
+   },
+   {
+    "formula": "nobody tells you",
+    "spoken": "The best line in a couples journal is the last one, because it's a question.",
+    "screen": "The best line is the last",
+    "score": 8
+   },
+   {
+    "formula": "do not",
+    "spoken": "Don't open your couples journal with I love you, open it with the washing up.",
+    "screen": "Not \"I love you\"",
+    "score": 7
+   }
+  ],
+  "cut": {
+   "before": 186,
+   "after": 174,
+   "out": [
+    "in the world (the sunshine line)",
+    "for the two of you",
+    "And line five is",
+    "And if that pillow is"
+   ]
+  },
+  "what_works": "a complete five-line page to copy tonight; a true story with real jokes; one thing to do for one person",
+  "looked": {
+   "frame0": "finished bedroom, woman holding the red book with five numbered lines, both title slips readable small; the 5 was cut by the blanket, fixed",
+   "scenes": "28 stills plus 28 frames of the finished video; removed clutter on Sophia's eyes, a stray arm, a window under the title, longer hold on both pages",
+   "cards": "end card sits over the night sky and the last bedroom, no face or letter covered",
+   "cover": "separate image, hook and red book readable at full size and 216x384",
+   "voice": "recogniser heard every line right, steady at 5.95 semitones after l02-l06 became one take"
+  },
+  "passed": true,
+  "gates": "ALL GATES OK"
+ },
+ "instagram_caption": "A couples journal for two people who never know how to begin: five lines, then their pillow.\n\n1 The date, and where you're sitting\n2 Today, in one plain sentence\n3 One thing you noticed about them\n4 Something for you both\n5 A question, so they know where to begin\n\nNathaniel and Sophia Hawthorne shared a journal in 1842. She used her turn to tease him about a rake.\n\nSend this to the person whose pillow you have in mind.\n\nSend someone a sealed letter by email: https://itsmynotebook.com (Link in bio)\n\n#journaling #couplesjournal #journalideas #lovenotes",
+ "instagram_first_comment": "What would you write on line three? Ours: \"You took the bins out. Thank you.\"",
+ "youtube": {
+  "title": "Couples Journal: 5 Lines to Leave on Their Pillow #Shorts",
+  "description": "A couples journal is one notebook that two people fill by taking turns, and five short lines are enough for a page.\n\nWrite the date and where you're sitting, today in one plain sentence, one thing you noticed about them, something for you both, and a question so they know where to begin. Then leave the book on their pillow.\n\nNewlyweds Nathaniel and Sophia Hawthorne shared one in 1842. Ten years on, their daughter Una, aged eight, took a turn too.\n\nIn the blog article: the Hawthornes' story and ten things to write about: https://itsmynotebook.com/blog/couples-journal-hawthorne-notebook\nSend someone a sealed letter by email: https://itsmynotebook.com\n\n#couplesjournal #journaling",
+  "tags": [
+   "couples journal",
+   "couple journal ideas",
+   "journal ideas for couples",
+   "shared journal",
+   "journal for couples",
+   "couples journal prompts",
+   "Nathaniel Hawthorne"
+  ],
+  "first_comment": "Which question would you leave on line five for them to answer?"
+ },
+ "facebook_title": "A couples journal, left on the pillow",
+ "facebook_description": "In 1842 two newlyweds shared one journal and took turns. He wrote about the sunshine in her eyes. She teased him about holding a rake. Ten years on, their little girl wrote in it too.\n\nYours can be five lines: where you are, how today was, one thing you noticed about them, something for you both, and a question.\n\nWhose pillow would you leave it on?\n\nhttps://itsmynotebook.com\n\n#couplesjournal #marriage",
+ "facebook_first_comment": "In the blog article: the Hawthornes' story, and ten things to write about. https://itsmynotebook.com/blog/couples-journal-hawthorne-notebook?utm_source=facebook&utm_medium=social&utm_campaign=couples-journal-hawthorne-notebook"
+}
