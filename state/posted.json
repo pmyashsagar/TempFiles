@@ -17,7 +17,7 @@
    "post_id": "1470896674442200"
   }
  },
- "_last_run": "2027-01-01T00:54:50Z",
+ "_last_run": "2027-01-02T00:54:23Z",
  "december-journaling-prompts": {
   "status": "considered",
   "date": "2026-11-27"
@@ -3175,7 +3175,7 @@
   "pick": "2/10: tonight 1, bridge 1 (app comparison)"
  },
  "couples-journal-hawthorne-notebook": {
-  "status": "staged",
+  "status": "posted",
   "date": "2027-01-02",
   "order": 1,
   "style": "stick-explainer",
@@ -3188,18 +3188,43 @@
   },
   "length_s": 68.9,
   "pick": "10/10: moment 2, tonight 2, bridge 2, hook 2, send 2",
-  "branch": "v-20270102-couples-journal-hawthorne-notebook",
+  "branch": "v-20270102-couples-journal-hawthorne-notebook (not deleted)",
   "instagram": {
-   "status": "attempted",
-   "at": "2027-01-02T01:46:27Z"
+   "status": "PUBLISHED",
+   "at": "2027-01-02T01:47:45Z",
+   "via": "zernio-v2",
+   "post_id": "6b3856fa95c705d47817c848",
+   "media_id": "17924482797544973",
+   "permalink": "https://www.instagram.com/reel/DhrOuJ4xmTf/",
+   "cover": "sent as thumbnailUrl, not seen (image host blocked)",
+   "metadata_checked": true
   },
   "youtube": {
-   "status": "attempted",
-   "at": "2027-01-02T01:46:27Z"
+   "status": "PUBLISHED",
+   "at": "2027-01-02T01:46:50Z",
+   "via": "zernio-v2",
+   "post_id": "6b3856fe526a38f7c10d5bbc",
+   "video_id": "_rVU6MSxlPo",
+   "url": "https://www.youtube.com/watch?v=_rVU6MSxlPo",
+   "ai_label": "containsSyntheticMedia sent, not shown in the API read-back",
+   "cover": "YouTube reports hasCustomThumbnail true; image not seen (host blocked)",
+   "metadata_checked": true
   },
   "facebook": {
-   "status": "attempted",
-   "at": "2027-01-02T01:46:27Z"
+   "status": "PUBLISHED",
+   "at": "2027-01-02T01:49:00Z",
+   "via": "zapier page_video (post_reel blocked)",
+   "id": "1584349554755825",
+   "url": "https://www.facebook.com/reel/1584349554755825/",
+   "ai_label": "MISSING",
+   "cover": true,
+   "metadata_checked": true
+  },
+  "ig_story": {
+   "status": "posted",
+   "via": "zernio-v2",
+   "post_id": "6b3857899f050b16acca1195",
+   "media_id": "18003426036046550"
   }
  }
 }
