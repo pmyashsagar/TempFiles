@@ -3188,6 +3188,18 @@
   },
   "length_s": 68.9,
   "pick": "10/10: moment 2, tonight 2, bridge 2, hook 2, send 2",
-  "branch": "v-20270102-couples-journal-hawthorne-notebook"
+  "branch": "v-20270102-couples-journal-hawthorne-notebook",
+  "instagram": {
+   "status": "attempted",
+   "at": "2027-01-02T01:46:27Z"
+  },
+  "youtube": {
+   "status": "attempted",
+   "at": "2027-01-02T01:46:27Z"
+  },
+  "facebook": {
+   "status": "attempted",
+   "at": "2027-01-02T01:46:27Z"
+  }
  }
 }
